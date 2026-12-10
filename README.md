@@ -9,7 +9,7 @@ traveling around a circle. The circle stays put. A camera can follow the
 mark, blur it, or lose it entirely. **When can you predict the next picture
 from the picture you have?**
 
-These three connected research drafts turn that question into mathematics.
+These connected research drafts turn that question into mathematics.
 The physical proposal is conjectural. Internal checks are not empirical proof. Some restricted models work; others
 fail for small, exact examples.
 
@@ -18,11 +18,16 @@ Follow one dancer through three different windows, or jump straight from an
 equation to its explanation. Also available: [readable text](docs/papers/TLDR-ELI5.md),
 [grade-by-grade introductions](ELI5_grade_school/README.md) and the [series index](paper/README.md).
 
-| Paper and draft version | Question | Read | Check |
-|---|---|---|---|
-| I. The Divine Blueprint v2.0 | Which original relations need extra assumptions? | [PDF](THE_DIVINE_BLUEPRINT.pdf) / [TeX](paper/THE_DIVINE_BLUEPRINT.tex) | [A01-A07](docs/extensions/SOURCE_RESULTS.md) and [A03](docs/extensions/FORMAL_SPEC.md) |
-| II. Recursive Generative Ontology v1.0 | When can succession continue, even as rules change? | [PDF](RECURSIVE_GENERATIVE_ONTOLOGY.pdf) / [reader](docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md) | [State proofs](docs/extensions/DERIVATIONS.md) and [compatibility matrix](docs/extensions/JOINT_MODELS.md#compatibility-matrix) |
-| III. Invariant-Preserving Translation v1.0 | What survives a change of scale or observation? | [PDF](INVARIANT_PRESERVING_TRANSLATION.pdf) / [reader](docs/papers/INVARIANT_PRESERVING_TRANSLATION.md) | [IPT-001 through IPT-008](code/tests/test_translation.py) and [experiment](artifacts/translation-v1/manifest.json) |
+<!-- series:start -->
+**4 research drafts and one explanatory companion** (5 current documents).
+
+1. **The Divine Blueprint v2.0**. Which original relations need extra assumptions? [PDF](01.%20The%20Divine%20Blueprint.pdf) / [source](paper/THE_DIVINE_BLUEPRINT.tex) / [A01-A07](data/extension_claims.json)
+2. **Recursive Generative Ontology v1.0**. When can succession continue, even as rules change? [PDF](02.%20Recursive%20Generative%20Ontology.pdf) / [source](paper/recursive-generative-ontology/manuscript.md) / [reader](docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md) / [C01-C21](data/extension_claims.json)
+3. **Invariant-Preserving Translation v1.0**. What survives a change of scale or observation? [PDF](03.%20Invariant-Preserving%20Translation.pdf) / [source](paper/invariant-preserving-translation/manuscript.md) / [reader](docs/papers/INVARIANT_PRESERVING_TRANSLATION.md) / [IPT-001 to IPT-008](data/extension_claims.json)
+4. **Recursive Participatory Dynamics v1.0**. When can memory restore prediction, or interaction align two moving states? [PDF](04.%20Recursive%20Participatory%20Dynamics.pdf) / [source](paper/recursive-participatory-dynamics/manuscript.md) / [reader](docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md) / [RPD-001 to RPD-010](data/extension_claims.json)
+
+[TLDR-ELI5 v1.1](TLDR-ELI5.pdf) / [source package](docs/papers/TLDR-ELI5-source.zip) / [reference index](data/publication/references.json)
+<!-- series:end -->
 
 ## The Generative Operator
 
@@ -74,9 +79,9 @@ See also [finite results](docs/extensions/RESULTS.md), [controls](artifacts/exte
 ## Reproduce
 
 <!-- validation:start -->
-Repository-wide validation: 334 passed, 0 skipped, 0 expected failures, 1 warning(s). Active core: 2106 statements, 0 missed, 100.00% statement coverage. These are software checks, not empirical proof.
+Repository-wide validation: 348 passed, 0 skipped, 0 expected failures, 1 warning(s). Active core: 2247 statements, 0 missed, 100.00% statement coverage. These are software checks, not empirical proof.
 
-Snapshot: 11373e70bce3f033530628ec6964c6ec1a18b165bea6f2cce3acd54f57e02909
+Snapshot: 4677a3875c5127abcc63cb40154d7289f1889f0006aa2e0ad8f0dab90e37fd43
 <!-- validation:end -->
 
 The 100% gate covers active core statements only. A passing test can reproduce
@@ -90,7 +95,7 @@ From the project root in the [pinned environment](paper/BUILD.md):
 .venv/bin/python tools/research_publication.py check
 ```
 
-The first command runs the full suite and rebuilds all three editions.
+The first command runs the full suite and rebuilds all current editions.
 The second regenerates in isolation and compares bytes. [Testing](code/docs/testing.md)
 and [API](code/docs/api.md) cover development use.
 

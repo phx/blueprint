@@ -10,7 +10,7 @@ one valid transition. We distinguish three questions: whether a successor
 exists, whether the next transition is possible, and what can be inferred
 from a sequence of successes. Results concern mathematical models only.
 
-## 1. Scope
+## {{section:scope}}. Scope
 
 The motivating contrast is between persistence of form and change of state.
 An individual fixed point, an invariant set and a conserved statistic answer
@@ -18,7 +18,7 @@ different questions. To avoid a definitional success, we specify the domain
 before testing the update and retain failed cases. The title does
 not assert an ontology of nature or scientific priority.
 
-## 2. Source and corrections
+## {{section:audit}}. Source and corrections
 
 The [reconciled paper](../../docs/extensions/THE_DIVINE_BLUEPRINT.corrected.md) reproduces the July
 claims rather than silently correcting their hypotheses. [Source comparison](../../docs/extensions/SOURCE_AUDIT.md)
@@ -27,9 +27,9 @@ distinguishes powers in (21), (30), (35), (40)-(42), (46) from the index in
 additional original equations. [Prior-art notes](../../docs/extensions/PRIOR_ART.md) compare
 standard results and identify searches still required.
 
-## 3. A criterion for succession
+## {{section:succession}}. A criterion for succession
 
-In Paper I v2.0, Section 5, (18), take nonzero complex columns of
+In {{target:I:equation:original-18}}, take nonzero complex columns of
 length $d\ge 2$, with the swap at two an explicit extension. Use
 $\langle x,y\rangle=x^\dagger y$, norm from this product and amplitude
 $s=|\langle x,y\rangle|/(\|x\|\|y\|)$. At equal norm identify vectors
@@ -46,9 +46,9 @@ a nonzero component orthogonal to F. Indeed, orthogonal decomposition
 gives $s^2=\|P_Fg\|^2/\|g\|^2$ when the denominator exists. Restoring R
 does not alter that ratio. Equations (10)-(12) follow precisely when both
 components survive. See [A03](../../docs/extensions/FORMAL_SPEC.md) for the nonlinear gradient,
-finite-precision policy and explicit difference from Theorem 5.1.
+finite-precision policy and explicit difference from {{target:I:theorem:strict-succession-a03}}.
 
-## 4. Exact examples and obstructions
+## {{section:examples}}. Exact examples and obstructions
 
 In two coordinates, opposite-phase mixing with weight 5/9 sends (1,2)
 to (-2,1) after normalization. Both have norm $\sqrt5$, yet the overlap
@@ -75,7 +75,7 @@ $a^j$ at step $j$. Rescaling nonzero columns preserves rank, hence
 cumulative span $\min(n+1,d)$. Relative singular cutoff $10^{-12}$ can
 report a smaller effective rank. Neither is the proxy (45).
 
-## 5. Recursive Generative Closure
+## {{section:circle}}. Recursive Generative Closure
 
 C17-C18. Require a nonempty declared domain $M$ with $W(M)=M$, stronger
 than forward invariance. Strict novelty excludes pointwise fixed rays.
@@ -95,7 +95,7 @@ by the irrational-rotation theorem (see {{ref:rotation}}, Theorem 3.1),
 not by inspection of a plot.
 Eigenrays outside this circle disprove a whole-space extension.
 
-## 6. Combining states and observations
+## {{section:composition}}. Combining states and observations
 
 C06-C09. Composition is an added rule on finite ordered trees: combine
 two disjoint subtrees by the tensor product and retain their two local
@@ -111,7 +111,7 @@ recombine into three vectors and two rays. An observer who sees only the
 present cannot in general identify its history. [Proofs C06-C09](../../docs/extensions/JOINT_MODELS.md)
 make the added operations explicit.
 
-## 7. Changing laws or changing coordinates?
+## {{section:laws}}. Changing laws or changing coordinates?
 
 C13-C16, C19-C20. On linear operators take
 $\langle A,B\rangle=\operatorname{Tr}(A^\dagger B)$ and its induced norm.
@@ -127,7 +127,7 @@ angle advances by $\delta$. Both move strictly for $0<\delta<\pi/2$.
 A nearby question, closure of all initially admissible pairs, fails by
 a two-step example in [C16](../../docs/extensions/JOINT_MODELS.md#c13-c16-laws).
 
-## 8. Stability, scale and capacity
+## {{section:stability}}. Stability, scale and capacity
 
 C10-C12 and C15. A fixed point need not be stable or attracting.
 For a contraction on a nonempty complete metric space,
@@ -163,7 +163,7 @@ the next encoded state. A rule description is not its execution. C20:
 any conserved statistic is constant along iterates by induction. Equal
 spectra need not imply equal fixed-basis probabilities.
 
-## 9. A joint result and its limits
+## {{section:joint}}. A joint result and its limits
 
 C21. Write $J(x,y)=(x,y,x,y)/\sqrt2$ so that $J^\dagger J=I$,
 $JJ^\dagger=T$ and $SJ=JX$. Duplicate each coordinate pair with scale $1/\sqrt2$ and keep the actual
@@ -176,7 +176,7 @@ energy. The projection is not the scaled shift of (15). The
 [compatibility matrix](../../docs/extensions/JOINT_MODELS.md#compatibility-matrix) lists the
 constraints missing from this example, including an entropy mapping.
 
-## 10. Reproducible evidence
+## {{section:evidence}}. Reproducible evidence
 
 Repository: [https://github.com/phx/blueprint](https://github.com/phx/blueprint).
 Series index: [`paper/README.md`](../../paper/README.md).
@@ -208,7 +208,7 @@ Hashes: [`data/publication/build.json`](../../data/publication/build.json).
 
 AI assisted drafting, implementation and audit. Independent review is open.
 
-## 11. Interpretation and open questions
+## {{section:questions}}. Interpretation and open questions
 
 The earlier 0D-9D explanatory ladder, worlds as frequencies, Kether/Malkuth
 octave analogy and singularity as invariant are interpretive prompts only.
@@ -217,18 +217,20 @@ recursive record is not consciousness. Distinct states are not evidence
 of parallel worlds. A finite program describes selected rules, not an
 explanation of the evaluator itself.
 
-A future emergence experiment should first specify interactions between
+{{target:IV:section:interaction}} adds a two-node rule, not a consequence
+of tensor composition. Its local attraction is designed. A stronger
+emergence experiment would still need interactions between
 branches and a collective observable not fixed by the construction. Compare
 the same initial ensemble under coupled, uncoupled and randomized controls,
 with the statistic and rejection rule fixed in advance. The present work
 tests representability and span, not spontaneous collective organization.
 
-## 12. From succession to translation
+## {{section:translation}}. From succession to translation
 
 [Source audit A01-A07](../../docs/extensions/SOURCE_RESULTS.md) and [A03](../../docs/extensions/FORMAL_SPEC.md)
 separate insufficient completeness assumptions, convergence of a series
 versus its integral, and the conflict between additive channels and trace
-one. No numerical anchor has been promoted to a prediction. Paper III v1.0, Sections 5-7, IPT-005 through IPT-007, asks a sharper
+one. No numerical anchor has been promoted to a prediction. {{target:III:section:channels}} and following, IPT-005 through IPT-007, asks a sharper
 question: given two different underlying states with identical readouts,
 must the *next* readouts agree? The answer depends on the observation,
 even when the underlying evolution is unchanged. Independent data, calibrated

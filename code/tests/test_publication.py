@@ -8,6 +8,7 @@ import sys
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]/"tools"))
+import series_references as refs
 import publication_inputs as inputs
 import publication_validation as validation
 import research_publication as pub
@@ -21,23 +22,31 @@ HIST = "paper/archive/original.pdf"
 TEMPLATE = "paper/shared/article.tex"
 
 
+ROOT_PDFS = {"I": "01. First.pdf", "II": "02. Second.pdf", "III": "03. Third.pdf"}
+PUBLIC_PDFS = (*ROOT_PDFS.values(), "TLDR-ELI5.pdf")
+
+
 def sample(root):
-    series = {"papers":[], "companion": dict(
+    series = {"papers":[], "references":"data/publication/references.json", "companion": dict(
+        kind="explanatory_companion", current=True, depends_on=list(ROOT_PDFS),
+        title="TLDR-ELI5", version="1", bundle="docs/papers/TLDR-ELI5-source.zip",
         source="paper/tldr-eli5/guide.json", compatibility="TLDR-ELI5.pdf",
         pdf="docs/papers/TLDR-ELI5.pdf", reader="docs/papers/TLDR-ELI5.md",
         navigation="docs/papers/TLDR-ELI5.build.json")}
     files = {TEST:b"one",CORE:b"unit",CONFIG:b"gate",PROOF:b"x",HIST:b"old",TEMPLATE:b"template"}
-    for roman, name in inputs.ROOT_PDFS.items():
-        p = dict(id=roman, source=f"paper/{roman}.md", pdf=f"docs/papers/{name}",
+    for roman, name in ROOT_PDFS.items():
+        p = dict(id=roman, ordinal=int(name[:2]), title=name[4:-4], kind="research",
+                 status="research draft", version="1", question="Why?", claims="claim",
+                 current=True, depends_on=[], source=f"paper/{roman}.md", pdf=f"docs/papers/{name}",
                  compatibility=name)
         files[p["source"]] = b"authored"
         if roman != "I":
-            p["reader"] = p["pdf"][:-4]+".md"
+            p["reader"] = f"docs/papers/{roman}.md"
         series["papers"].append(p)
     files[series["companion"]["source"]] = b"guide"
     files["paper/papers.json"] = inputs.encoded(series)
     for name in inputs.BLOCKS:
-        files[name] = b"authored\n"+inputs.START+b"\n"+inputs.END+b"\n"
+        files[name] = b"authored\n<!-- series:start -->\n<!-- series:end -->\n"+inputs.START+b"\n"+inputs.END+b"\n"
     for path, data in files.items():
         pub.write(root,path,data)
     return files
@@ -60,7 +69,7 @@ def fixture_outputs(files):
     outputs[inputs.VALIDATION] = inputs.encoded(record)
     outputs[inputs.FRAGMENTS[1]] = tex
     for k in inputs.BLOCKS:
-        outputs[k] = inputs.managed(files[k],md)
+        outputs[k] = inputs.managed(files[k],md,inputs.listing(inputs.current(json.loads(files['paper/papers.json'])),k))
     outputs[inputs.BUILD] = inputs.completion(authored,outputs)
     return outputs
 
@@ -91,9 +100,9 @@ def test_change_removal_same_count_and_nonmutating_check(tmp_path):
     pub.write(tmp_path,"code/tests/test_added.py",b"two")
     fresh = publish(tmp_path)
     assert fresh[HIST] == original[HIST]
-    for name in [*inputs.BLOCKS, *inputs.PUBLIC_PDFS]:
+    for name in [*inputs.BLOCKS, *PUBLIC_PDFS]:
         assert b"2 passed" in fresh[name] and b"1 passed" in original[name]
-    for name in inputs.PUBLIC_PDFS:
+    for name in PUBLIC_PDFS:
         assert fresh[name] == fresh["docs/papers/" + name]
 
 
@@ -110,25 +119,105 @@ def test_companion_inputs_and_navigation_affect_publication_only(tmp_path):
 
 
 def test_companion_index_requires_each_relation_and_claim():
-    series = dict(revision="date", papers=[dict(id="I", version="2")])
+    series = dict(papers=[dict(id=k) for k in ("I","II","III")])
     chapter = dict(id="I01", formula_ids=list(range(1,58)),
+                   targets=[f"I:equation:original-{n}" for n in range(1,58)],
                    items=[dict(label=f"Equation ({n})") for n in range(1,58)])
-    part2 = dict(id="II01", claim_ids=[f"C{i:02}" for i in range(1,22)])
-    part3 = dict(id="III01", claim_ids=[f"IPT-{i:03}" for i in range(1,9)])
-    guide = dict(editions=dict(revision="date", versions={"I":"2"}),
-                 parts={"I":[chapter], "II":[part2], "III":[part3]}, editorial=dict(ending=[]))
-    assert len(pub.companion_chapters(guide, series)) == 3
-    for part in (part2, part3):
-        part["claim_ids"].append(part["claim_ids"][0])
-        with pytest.raises(ValueError, match="claim coverage"):
-            pub.companion_chapters(guide, series)
-        part["claim_ids"].pop()
+    parts = {"I":[chapter]}
+    for owner, claim in (("II","C01"),("III","IPT-001")):
+        parts[owner] = [dict(id=owner+"01",claim_ids=[claim],targets=[owner+":claim:"+claim])]
+    guide = dict(parts=parts, editorial=dict(ending=[],parts=series["papers"]))
+    index = {t:dict(edition="current") for group in parts.values() for sc in group for t in sc["targets"]}
+    assert len(pub.companion_chapters(guide,series,index)) == 3
+    parts["II"][0]["claim_ids"].append("C01")
+    with pytest.raises(ValueError,match="claim coverage"):
+        pub.companion_chapters(guide,series,index)
+    parts["II"][0]["claim_ids"].pop()
+    index["II:claim:C01"]["edition"]="historical"
+    with pytest.raises(ValueError,match="unresolved"):
+        pub.companion_chapters(guide,series,index)
     chapter["items"].pop()
-    with pytest.raises(ValueError, match="formula index"):
-        pub.companion_chapters(guide, series)
-    series["revision"] = "new"
-    with pytest.raises(ValueError, match="review companion"):
-        pub.companion_chapters(guide, series)
+    with pytest.raises(ValueError,match="formula index"):
+        pub.companion_chapters(guide,series,index)
+
+
+def test_series_policy_and_reference_ownership(tmp_path):
+    files = sample(tmp_path)
+    d = json.loads(files["paper/papers.json"])
+    no_guide = dict(d)
+    del no_guide["companion"]
+    before = inputs.listing(inputs.current(no_guide), "README.md")
+    after = inputs.listing(inputs.current(d), "README.md")
+    assert b"3 research drafts" in before and b"3 research drafts" in after
+    assert b"3 current documents" in before and b"4 current documents" in after
+    with pytest.raises(ValueError,match="current TLDR"):
+        inputs.targets({**files,"paper/papers.json":inputs.encoded(no_guide)})
+    for status in ("archived","private"):
+        d["papers"].append(dict(current=False,status=status))
+    assert len(inputs.current(d)["papers"]) == 3
+    d["papers"].append(dict(d["papers"][0], id="IV",title="Fourth",ordinal=4))
+    with pytest.raises(ValueError, match="coverage"):
+        inputs.current(d)
+    d["companion"]["depends_on"].append("IV")
+    listing = inputs.listing(inputs.current(d), "README.md")
+    assert b"4 research drafts" in listing and b"5 current documents" in listing
+    assert listing.index(b"Third") < listing.index(b"Fourth")
+    # Only current research identities have ordinals; formats do not.
+    assert len(inputs.current(d)["papers"]) == 4
+    refs.check_prose("three observers\nHistorical: three papers / 328 tests","history")
+    for text in ("all three papers","{{ref:unknown}}"):
+        with pytest.raises(ValueError):
+            refs.check_prose(text,"bad")
+    papers = {"IV":dict(version="1")}
+    for prefix, label in (("",1), ("{{theorem:early}}",2)):
+        _, index = refs.markers(prefix+"{{theorem:move}}{{equation:new}}","IV")
+        assert refs.resolve("{{target:IV:theorem:move}}", index,papers,"test").endswith(str(label))
+        assert refs.foundation("")["I:equation:original-18"]["number"] == "18"
+        with pytest.raises(ValueError,match="test"):
+            refs.resolve("{{target:IV:theorem:gone}}",index,papers,"test")
+    index["IV:theorem:move"]["version"]="obsolete"
+    with pytest.raises(ValueError,match="wrong edition"):
+        refs.resolve("{{target:IV:theorem:move}}",index,papers,"test")
+    with pytest.raises(ValueError,match="duplicate"):
+        refs.markers("{{section:a}}{{section:a}}","IV")
+
+
+def test_destination_stays_with_heading_after_page_break():
+    body = "\\hypertarget{section-bits}{%\n\\subsection{11. Finite pages}\\label{section-bits}}"
+    fixed = renderer.anchored_headings(body)
+    assert r"\subsection[11. Finite pages]{\hypertarget{section-bits}{}11. Finite pages}" in fixed
+    row = dict(number="11",page=1)
+    pages = ["10. Forecast\n", "11. Finite pages\n"]
+    with pytest.raises(ValueError,match="IV:section:bits"):
+        refs.check_heading_pages("IV", {"IV:section:bits":row}, pages)
+    row["page"] = 2
+    refs.check_heading_pages("IV", {"IV:section:bits":row}, pages)
+
+
+def test_review_impact_and_deterministic_bundle(tmp_path):
+    files = inputs.authored(sample(tmp_path))
+    d = inputs.current(json.loads(files["paper/papers.json"]))
+    d["review"] = "paper/review.json"
+    for p in d["papers"]:
+        p["experiment"] = "v1"
+    guide = d["companion"]
+    guide["assets"] = "paper/tldr-eli5/"
+    sc = dict(id="scene", targets=["I:claim:A01"], story="two ideal records")
+    content = dict(parts={"I":[sc]}, editorial=dict(ending=[]))
+    files[guide["source"]] = inputs.encoded(content)
+    files["artifacts/run.json"] = b"data"
+    record = dict(refs.impact(files,d),outcome="reviewed",reasons=dict.fromkeys(ROOT_PDFS,"ideal only"))
+    files[d["review"]] = inputs.encoded(record)
+    assert refs.reviewed(files,d) == record
+    assert pub.bundle(files) == pub.bundle(dict(reversed(list(files.items()))))
+    for name in ("paper/I.md",PROOF,"artifacts/run.json",CORE,guide["source"]):
+        changed = dict(files)
+        changed[name] = files[name]+b"scope" if name != guide["source"] else files[name].replace(b"ideal",b"sampled")
+        with pytest.raises(ValueError,match="stale"):
+            refs.reviewed(changed,d)
+    files[d["review"]] = inputs.encoded({"reviewed":True})
+    with pytest.raises(ValueError):
+        refs.reviewed(files,d)
 
 
 def test_failed_gate_and_case_classification(tmp_path):
@@ -164,14 +253,14 @@ def test_failed_gate_and_case_classification(tmp_path):
 def test_postbuild_inventory_and_links(tmp_path):
     sample(tmp_path)
     files = publish(tmp_path)
-    for path in [inputs.BUILD, inputs.VALIDATION, *inputs.PUBLIC_PDFS,
+    for path in [inputs.BUILD, inputs.VALIDATION, *PUBLIC_PDFS,
                  "docs/papers/TLDR-ELI5.md", "docs/papers/TLDR-ELI5.build.json",
-                 "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md"]:
+                 "docs/papers/II.md","docs/papers/TLDR-ELI5-source.zip","data/publication/references.json"]:
         bad = files.copy()
         del bad[path]
         with pytest.raises(ValueError):
             inputs.verify(bad)
-    for path in inputs.PUBLIC_PDFS:
+    for path in PUBLIC_PDFS:
         with pytest.raises(ValueError, match="root PDF mismatch"):
             inputs.verify({**files, path: b"stale edition"})
     for path in ["docs/papers/extra.pdf","README.md"]:
@@ -211,7 +300,7 @@ def test_no_partial_promotion(tmp_path,monkeypatch):
     actual = pub.write
 
     def fail(root,name,data):
-        if name == "docs/papers/" + inputs.ROOT_PDFS["II"]:
+        if name == "docs/papers/" + ROOT_PDFS["II"]:
             raise OSError("interrupted")
         actual(root,name,data)
 
@@ -226,6 +315,7 @@ def test_no_partial_promotion(tmp_path,monkeypatch):
     def broken(*args):
         raise RuntimeError("renderer failed")
 
+    monkeypatch.setattr(pub.refs,"catalog",lambda *_:{})
     monkeypatch.setattr(pub,"render",broken)
     with pytest.raises(RuntimeError):
         pub.build(stage,inputs.authored(changed),json.loads(old[inputs.VALIDATION]),tmp_path)
@@ -291,7 +381,7 @@ def test_push_reads_objects_not_working_files(tmp_path,monkeypatch):
     stale = snapshot()
     publish(tmp_path)
     second = snapshot()
-    pub.write(tmp_path,inputs.ROOT_PDFS["III"],b"old edition")
+    pub.write(tmp_path,ROOT_PDFS["III"],b"old edition")
     stale_root = snapshot()
     publish(tmp_path)
     git("tag","-a","-m","annotation","release",second)

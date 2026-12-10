@@ -41,5 +41,7 @@ jobs:
             tmp/publication/*/*.log
             tmp/publication/*/*.stdout
             tmp/publication/*/*.txt
+            tmp/publication/*/stage/data/publication/references.json
+            tmp/publication/*/stage/docs/papers/TLDR-ELI5.build.json
             tmp/publication/*/*.png
           if-no-files-found: warn

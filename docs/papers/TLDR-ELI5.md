@@ -2,21 +2,21 @@
 
 A visual field guide to The Divine Blueprint research series
 
-Explanatory companion v1.0 - December 9, 2026
+Explanatory companion v1.1 - 2026-12-09
 
 > Generated from [guide.json](../../paper/tldr-eli5/guide.json). See the [illustrated PDF](TLDR-ELI5.pdf) for diagrams and navigation.
 
 ## Abstract
 
-Imagine a carousel whose shape stays the same while every rider moves. Now place three windows around it. Through one, you see the motion. Through another, every moment looks identical. Through the third, the same picture can be followed by two different pictures. These are the central ideas of this research series: persistent structure, genuine change, and the information a description keeps or loses. This companion walks through every numbered relation in the foundation paper and the constructions in its two extensions. It uses stories, diagrams, small calculations, and thought experiments. You do not need calculus. You need only a willingness to ask what a rule promises, what it actually does, and what would be required for nature to use it.
+Imagine a carousel whose shape stays the same while every rider moves. Now place three windows around it. Through one, you see the motion. Through another, every moment looks identical. Through the third, the same picture can be followed by two different pictures. These are the central ideas of this research series: persistent structure, genuine change, and the information a description keeps or loses. This companion walks through every numbered relation in the foundation paper and the constructions in the later papers. It uses stories, diagrams, small calculations, and thought experiments. You do not need calculus. You need only a willingness to ask what a rule promises, what it actually does, and what would be required for nature to use it.
 
-### The three-paper journey
+### The journey
 
-Paper I proposes the rules and repairs claims that were too broad. Paper II builds small worlds of numbers that satisfy selected rules. Paper III asks what happens when those worlds are translated or observed. The order matters: first define the machine, then make it run, then ask what its windows reveal.
+Start with a rule. Make it run. Watch through a narrow window. Then keep a second picture and see what you can predict. What happens when the one watching can also steer?
 
 ### How to read the references
 
-I means The Divine Blueprint v2.0. II means Recursive Generative Ontology v1.0. III means Invariant-Preserving Translation v1.0. Equation numbers in parentheses belong to Paper I. C01-C21 are Paper II's claim identifiers; IPT-001-IPT-008 identify Paper III's work. They are not extra original equation numbers. The first three parts cite source sections and PDF pages. The formula index at the back lets you jump directly to any of the 57 original relations.
+I: The Divine Blueprint v2.0. II: Recursive Generative Ontology v1.0. III: Invariant-Preserving Translation v1.0. IV: Recursive Participatory Dynamics v1.0. Each source line identifies the paper, result and first relevant PDF page. The original equation numbers belong to Paper I.
 
 ### A story is a handle, not a hidden proof
 
@@ -32,13 +32,13 @@ MODEL RESULT identifies a deduction or construction under stated assumptions. AD
 
 ### Choose your route
 
-For the shortest story, read the opening of each part, the carousel chapter II.09, the three-windows chapter III.06, and the final implications. For the complete explanation, read in order. For a particular formula, use the index. The glossary translates recurring words such as state, operator, overlap, channel, and invariant.
+For the shortest story, read the opening of each part, the carousel chapter 2.09, the three-windows chapter 3.06, and the final implications. For the complete explanation, read in order. For a particular formula, use the index. The glossary translates recurring words such as state, operator, overlap, channel, and invariant.
 
-# Part I. The rules of the proposed world
+# Part 1. The rules of the proposed world
 
-## I01. A city that keeps its shape while its life keeps changing
+## 1.01  A city that keeps its shape while its life keeps changing
 
-**Source:** Paper I v2.0, Introduction, pp. 1-2; equations (1)-(2).
+**Source:** I Eq. 1 (p. 2); I Eq. 2 (p. 2)
 
 ### Picture this
 
@@ -64,9 +64,9 @@ If one model derived independently confirmed relationships across several physic
 
 Before using the recipe, we need to know what the symbols are allowed to do.
 
-## I02. Three rules for the machinery
+## 1.02  Three rules for the machinery
 
-**Source:** Paper I v2.0, section 2.3, p. 3; equations (3)-(5), audit A04.
+**Source:** I Eq. 3 (p. 3); I Eq. 4 (p. 3); I Eq. 5 (p. 3); I  A04 (p. 9)
 
 ### Picture this
 
@@ -96,9 +96,9 @@ These distinctions let a computer reject a convincing-looking but impossible con
 
 The next requirement asks what happens when the measuring scale changes.
 
-## I03. The same pattern, viewed through a different zoom
+## 1.03  The same pattern, viewed through a different zoom
 
-**Source:** Paper I v2.0, section 3.1, p. 3; equation (6). See also Paper III, section 3, IPT-003.
+**Source:** I Eq. 6 (p. 3); III  IPT-003 (p. 2)
 
 ### Picture this
 
@@ -122,9 +122,9 @@ If a measured field obeyed this exact scaling over a verified range, measurement
 
 A shared pattern across scales is one question. The amount of information available at a scale is another.
 
-## I04. A library whose budget follows its boundary
+## 1.04  A library whose budget follows its boundary
 
-**Source:** Paper I v2.0, section 3.2, p. 4; equation (7). Qualifications in section 6, p. 7, Theorem 6.1. Physical entropy-bound context: [R6].
+**Source:** I Eq. 7 (p. 4); I Th. 6.1 (p. 7)
 
 ### Picture this
 
@@ -148,9 +148,9 @@ If the proposed bound were valid for a specified physical domain and all its acc
 
 The framework next asks whether interaction strengths also change through a layered rule.
 
-## I05. A stack of smaller and smaller adjustments
+## 1.05  A stack of smaller and smaller adjustments
 
-**Source:** Paper I v2.0, section 3.3, p. 4; equation (8). Audit A07 in section 7, p. 7; Appendix A, p. 14.
+**Source:** I Eq. 8 (p. 4)
 
 ### Picture this
 
@@ -172,9 +172,9 @@ If a nontrivial correction law were derived and matched independently measured i
 
 A rule for changing a number is simpler than a rule for changing an entire state.
 
-## I06. A recognizable successor, not a photocopy
+## 1.06  A recognizable successor, not a photocopy
 
-**Source:** Paper I v2.0, section 3.4, p. 4; equations (9)-(13), Definition 3.1.
+**Source:** I Eq. 9 (p. 4); I Eq. 10 (p. 4); I Eq. 11 (p. 4); I Eq. 12 (p. 4); I Eq. 13 (p. 4); I definition 3.1 (p. 4)
 
 ### Picture this
 
@@ -212,9 +212,9 @@ The remarkable mathematical possibility is persistence without exact repetition:
 
 To describe complicated states, the framework next tries to assemble them from simpler layers.
 
-## I07. Building a whole picture from transparent layers
+## 1.07  Building a whole picture from transparent layers
 
-**Source:** Paper I v2.0, section 4, p. 5; equation (14), audit A02.
+**Source:** I Eq. 14 (p. 5)
 
 ### Picture this
 
@@ -236,9 +236,9 @@ A successful field expansion could turn a complicated continuous pattern into a 
 
 Even a convergent stack can miss part of the picture. Completeness is a separate question.
 
-## I08. A complete alphabet, and an infinite story with a finite total
+## 1.08  A complete alphabet, and an infinite story with a finite total
 
-**Source:** Paper I v2.0, section 4, pp. 5-6; equations (15)-(17), Theorems 4.1-4.2, audits A01, A02, A05.
+**Source:** I Eq. 15 (p. 5); I Eq. 16 (p. 5); I Eq. 17 (p. 6); I Th. 4.1 (p. 5); I Th. 4.2 (p. 5)
 
 ### Picture this
 
@@ -272,9 +272,9 @@ These results make controlled approximation possible: when the tail assumptions 
 
 Now we can examine the actual recipe used to propose a successor.
 
-## I09. The successor recipe: keep, shift, adjust, resize
+## 1.09  The successor recipe: keep, shift, adjust, resize
 
-**Source:** Paper I v2.0, section 5, p. 6; equations (18)-(20), Theorem 5.1 and Corollary 5.2.
+**Source:** I Eq. 18 (p. 6); I Eq. 19 (p. 6); I Eq. 20 (p. 6); I Th. 5.1 (p. 6); I corollary 5.2 (p. 6)
 
 ### Picture this
 
@@ -310,9 +310,9 @@ This recipe becomes useful because it includes a reliable failure detector. It c
 
 The remaining foundation equations apply similar layered ideas to proposed physical sectors.
 
-## I10. The size of the wall is not the whole budget
+## 1.10  The size of the wall is not the whole budget
 
-**Source:** Paper I v2.0, section 6, p. 7; equations (21)-(23), Theorem 6.1, audit A06.
+**Source:** I Eq. 21 (p. 7); I Eq. 22 (p. 7); I Eq. 23 (p. 7); I Th. 6.1 (p. 7)
 
 ### Picture this
 
@@ -346,9 +346,9 @@ If the coefficients, accessible states, entropy definition, and physical boundar
 
 A similar distinction appears when three proposed force strengths meet in a numerical model.
 
-## I11. Three roads meeting on a map
+## 1.11  Three roads meeting on a map
 
-**Source:** Paper I v2.0, section 7, pp. 7-8; equations (24)-(29), Theorem 7.1, audit A07.
+**Source:** I Eq. 24 (p. 7); I Eq. 25 (p. 8); I Eq. 26 (p. 8); I Eq. 27 (p. 8); I Eq. 28 (p. 8); I Eq. 29 (p. 8); I Th. 7.1 (p. 8)
 
 ### Picture this
 
@@ -390,9 +390,9 @@ If a single, independently constrained model predicted the scale dependence of s
 
 The next section asks whether layered corrections could also organize particle masses and matter asymmetry.
 
-## I12. Why the universe is not an empty reunion of matter and antimatter
+## 1.12  Why the universe is not an empty reunion of matter and antimatter
 
-**Source:** Paper I v2.0, section 8, pp. 8-9; equations (30)-(34), audit A07.
+**Source:** I Eq. 30 (p. 8); I Eq. 31 (p. 8); I Eq. 32 (p. 8); I Eq. 33 (p. 9); I Eq. 34 (p. 9)
 
 ### Picture this
 
@@ -430,9 +430,9 @@ A successful derivation of particle masses and the observed matter asymmetry fro
 
 Other proposed sectors concern matter and energy whose physical identities remain separate research questions.
 
-## I13. Fainter connections and an invisible-sector sketch
+## 1.13  Fainter connections and an invisible-sector sketch
 
-**Source:** Paper I v2.0, section 9, p. 9; equations (35)-(37), audit A07.
+**Source:** I Eq. 35 (p. 9); I Eq. 36 (p. 9); I Eq. 37 (p. 9)
 
 ### Picture this
 
@@ -462,9 +462,9 @@ If a derived model connected these factors to real particles or fields and predi
 
 Before interpreting any observation physically, the probability accounting must work.
 
-## I14. The probability bucket that overflowed
+## 1.14  The probability bucket that overflowed
 
-**Source:** Paper I v2.0, section 9, p. 9; equations (38)-(39), audit A04. Repair developed in Paper III, section 5, IPT-005.
+**Source:** I Eq. 38 (p. 9); I Eq. 39 (p. 9); III  IPT-005 (p. 2)
 
 ### Picture this
 
@@ -490,9 +490,9 @@ The productive discovery is that the intended recursive observation idea can be 
 
 The same discipline is needed when layered corrections are proposed for gravity.
 
-## I15. A gravity dial with progressively smaller adjustments
+## 1.15  A gravity dial with progressively smaller adjustments
 
-**Source:** Paper I v2.0, section 10, p. 10; equations (40)-(43), audit A07.
+**Source:** I Eq. 40 (p. 10); I Eq. 41 (p. 10); I Eq. 42 (p. 10); I Eq. 43 (p. 10)
 
 ### Picture this
 
@@ -526,9 +526,9 @@ If these scale rules arose from a complete, consistent gravitational theory and 
 
 The next formulas count information-like quantities, where names can be especially misleading.
 
-## I16. A score called dimension is not a new direction you can walk
+## 1.16  A score called dimension is not a new direction you can walk
 
-**Source:** Paper I v2.0, section 10, p. 10; equations (44)-(45), audit A07. Compare Paper II, sections 4 and 8.
+**Source:** I Eq. 44 (p. 10); I Eq. 45 (p. 10)
 
 ### Picture this
 
@@ -554,9 +554,9 @@ Separating these quantities makes the research more informative. A simulation ca
 
 Observable signatures would need similarly precise definitions before they can test the framework.
 
-## I17. A fingerprint must be predicted before it identifies its owner
+## 1.17  A fingerprint must be predicted before it identifies its owner
 
-**Source:** Paper I v2.0, section 11, pp. 10-11; equations (46)-(50), audit A07.
+**Source:** I Eq. 46 (p. 10); I Eq. 47 (p. 11); I Eq. 48 (p. 11); I Eq. 49 (p. 11); I Eq. 50 (p. 11)
 
 ### Picture this
 
@@ -596,9 +596,9 @@ If the framework produced a distinctive spectrum or precision relation using ind
 
 The conclusion compresses the proposal into five relations, bringing us back to the original city.
 
-## I18. Five promises that must fit inside the same machine
+## 1.18  Five promises that must fit inside the same machine
 
-**Source:** Paper I v2.0, conclusion, p. 14; equations (51)-(55).
+**Source:** I Eq. 51 (p. 14); I Eq. 52 (p. 14); I Eq. 53 (p. 14); I Eq. 54 (p. 14); I Eq. 55 (p. 14)
 
 ### Picture this
 
@@ -636,9 +636,9 @@ The restricted joint subsystem is a concrete advance: a specified state family s
 
 One final appendix explains why certain infinite correction lists remain mathematically manageable.
 
-## I19. An infinite sum with a finite error budget
+## 1.19  An infinite sum with a finite error budget
 
-**Source:** Paper I v2.0, Appendix A, p. 14; equations (56)-(57), Theorem A.1. Validation in section 12, pp. 11-12; falsification in section 13, p. 13; Appendix B, pp. 14-15.
+**Source:** I Eq. 56 (p. 14); I Eq. 57 (p. 14); I Th. A.1 (p. 14); I appendix B (p. 15)
 
 ### Picture this
 
@@ -664,9 +664,9 @@ A physical prediction needs a defined observable, parameter choices, uncertainty
 
 ### Thought experiment
 
-If the computer checks 334 cases, has it tested every possible state or proved every physical claim?
+If the computer checks 348 cases, has it tested every possible state or proved every physical claim?
 
-No. The source papers report 334 passing repository tests, 2,106 active-core statements covered, and 1 warning(s). Those are evidence about the implementation and selected examples. A general theorem needs its argument; a physical claim needs a justified model and independent observations.
+No. The source papers report 348 passing repository tests, 2,247 active-core statements covered, and 1 warning(s). Those are evidence about the implementation and selected examples. A general theorem needs its argument; a physical claim needs a justified model and independent observations.
 
 ### What this could mean - Established in the model
 
@@ -674,11 +674,11 @@ A reliable error ceiling is a practical superpower of mathematics: it lets a fin
 
 With the foundation translated, we can walk into the invariant world built in Paper II.
 
-# Part II. How something can stay itself and still change
+# Part 2. How something can stay itself and still change
 
-## II01. When a new picture is really the same picture
+## 2.01  When a new picture is really the same picture
 
-**Source:** Paper II v1.0, Sections 1-4, pp. 1-2; C01-C02. Paper I, Theorem 5.1 and equations (18)-(19).
+**Source:** II  C01 (p. 1); II  C02 (p. 2)
 
 ### Picture this
 
@@ -704,9 +704,9 @@ A system can preserve its size yet lose its ability to produce distinguishable s
 
 Once identity is defined, we can ask how different successors from one parent can be.
 
-## II02. How different can siblings become?
+## 2.02  How different can siblings become?
 
-**Source:** Paper II v1.0, Section 4, p. 2; C03-C04.
+**Source:** II  C03 (p. 2); II  C04 (p. 2)
 
 ### Picture this
 
@@ -734,9 +734,9 @@ Relatedness and difference are not opposites. Two patterns can each inherit a me
 
 Variety can also grow through time as a trajectory visits new directions.
 
-## II03. A piano can use more notes without growing a new room
+## 2.03  A piano can use more notes without growing a new room
 
-**Source:** Paper II v1.0, Section 4, p. 2; C05. Compare Paper I, equation (45).
+**Source:** II  C05 (p. 2)
 
 ### Picture this
 
@@ -764,9 +764,9 @@ A system can unfold a richer history inside a fixed space. That makes a concrete
 
 We can also enlarge a description by combining smaller systems, provided we state the combining rule.
 
-## II04. A choir can change greatly while each singer changes slightly
+## 2.04  A choir can change greatly while each singer changes slightly
 
-**Source:** Paper II v1.0, Section 6, pp. 2-3; C06-C07.
+**Source:** II  C06 (p. 2); II  C07 (p. 2); IV  RPD-006 (p. 3)
 
 ### Picture this
 
@@ -790,17 +790,17 @@ Combining valid local updates does not automatically recreate the original singl
 
 Does fitting two legal building blocks together prove they communicate?
 
-No. Connections and interactions need their own rule. The next emergence experiment would have to specify coupling and compare it with uncoupled and randomized controls.
+No. Paper IV adds a steering rule and compares it with turning alone and changing the sign at random. The grid itself still does no steering.
 
 ### What this could mean - Added modeling rule
 
-The construction makes nested simulations possible and quantifies how modest local changes can create a striking collective difference. It supplies a disciplined route toward emergence experiments. The genuinely new collective behavior would have to be observed after interactions are introduced, rather than inserted by the definition of the combined system.
+We can list the possibilities before we say how the parts influence each other. The later skaters are a separate example with a deliberately chosen link.
 
 Even a complete present-day pattern may leave its history hidden.
 
-## II05. The same photograph can hide different journeys
+## 2.05  The same photograph can hide different journeys
 
-**Source:** Paper II v1.0, Section 6, pp. 2-3; C08-C09.
+**Source:** II  C08 (p. 2); II  C09 (p. 2); IV  RPD-002 (p. 2)
 
 ### Picture this
 
@@ -828,9 +828,9 @@ A perfectly accurate present observation can still be insufficient to reconstruc
 
 To discuss stability, we must also ask what repeated correction does to nearby states.
 
-## II06. A bowl, a table, and a zoom lens
+## 2.06  A bowl, a table, and a zoom lens
 
-**Source:** Paper II v1.0, Section 8, p. 3; C10-C11. Paper I, equations (6) and (13).
+**Source:** II  C10 (p. 3); II  C11 (p. 3)
 
 ### Picture this
 
@@ -858,9 +858,9 @@ The equations turn a vague claim of stability into a measurable guarantee, but o
 
 A space of possible states can also have a capacity limit, if its physical interpretation supplies one.
 
-## II07. A library cannot fit unlimited independent books into a fixed budget
+## 2.07  A library cannot fit unlimited independent books into a fixed budget
 
-**Source:** Paper II v1.0, Section 8, p. 3; C12 and C15. Paper I, equations (7), (21), (41)-(45).
+**Source:** II  C12 (p. 3); II  C15 (p. 3)
 
 ### Picture this
 
@@ -888,9 +888,9 @@ If a real bounded system obeyed the specified entropy limit and physically reali
 
 The next step treats an update rule itself as a mathematical object that can change.
 
-## II08. When the dance changes and the choreographer changes too
+## 2.08  When the dance changes and the choreographer changes too
 
-**Source:** Paper II v1.0, Section 7, p. 3; C13-C14 and C16.
+**Source:** II  C13 (p. 3); II  C14 (p. 3); II  C16 (p. 3)
 
 ### Picture this
 
@@ -922,9 +922,9 @@ The example makes evolving-rule simulations mathematically possible without conf
 
 A rule can also keep an entire family intact while continually moving its members.
 
-## II09. The carousel stays; every rider moves
+## 2.09  The carousel stays; every rider moves
 
-**Source:** Paper II v1.0, Section 5, p. 2; C17-C18. Paper I, equation (18).
+**Source:** II  C17 (p. 2); II  C18 (p. 2)
 
 ### Picture this
 
@@ -956,9 +956,9 @@ Persistence and continual change are mathematically compatible in one explicit c
 
 To describe such a system, we must distinguish a rule from the instructions that name it.
 
-## II10. The recipe cannot cook itself
+## 2.10  The recipe cannot cook itself
 
-**Source:** Paper II v1.0, Sections 7-8, p. 3; C19-C20; interpretation in Section 11, p. 4.
+**Source:** II  C19 (p. 3); II  C20 (p. 3)
 
 ### Picture this
 
@@ -984,9 +984,9 @@ It is possible to construct systems whose changing states remain coordinated wit
 
 The final test is whether several individually sensible pieces can work in the same model.
 
-## II11. Several promises finally meet in one machine
+## 2.11  Several promises finally meet in one machine
 
-**Source:** Paper II v1.0, Sections 9-12, pp. 3-5; C21. Paper III, Section 7, later extends this subsystem.
+**Source:** II  C21 (p. 3)
 
 ### Picture this
 
@@ -1000,9 +1000,9 @@ Encode a pair (x, y) as (x, y, x, y), with a common scale adjustment that preser
 
 A projection leaves the encoded family fixed. A separately chosen operator H commutes with the restricted evolution, which gives conservation of its expectation by its own argument. Norm preservation alone would not prove that. This H is not identified as physical energy, and the projection is not the original scaled shift in equation (15). The distinctions are part of the result.
 
-### Sections 10-12: what the package establishes
+### Evidence and open questions: what the package establishes
 
-The paper supplies a restricted compatible mathematical example and recorded computational checks. Its 334 passing tests are shared repository statistics, not 334 physical discoveries. Entropy mapping, full scale compatibility, interactions that produce new collective organization, and empirical identification remain separate tasks. The next paper asks what different observations retain of this same subsystem.
+The paper supplies a restricted compatible mathematical example and recorded computational checks. Its 348 passing tests are shared repository statistics, not 348 physical discoveries. Entropy mapping, full scale compatibility, interactions that produce new collective organization, and empirical identification remain separate tasks. The next paper asks what different observations retain of this same subsystem.
 
 ### Thought experiment
 
@@ -1016,11 +1016,11 @@ The framework now contains an explicit small world of mathematics where motion, 
 
 Paper III changes the window onto this moving structure and discovers three very different observational outcomes.
 
-# Part III. What survives the window
+# Part 3. What survives the window
 
-## III01. Can a shadow have a rule of its own?
+## 3.01  Can a shadow have a rule of its own?
 
-**Source:** Paper III v1.0, Section 1, IPT-001, p. 1; Paper II, C08.
+**Source:** III  IPT-001 (p. 1)
 
 ### Picture this
 
@@ -1056,9 +1056,9 @@ A system can be perfectly deterministic while its chosen description cannot pred
 
 Even when two descriptions evolve consistently, they may disagree about distances and resemblance.
 
-## III02. A faithful copy must preserve the ruler too
+## 3.02  A faithful copy must preserve the ruler too
 
-**Source:** Paper III v1.0, Section 2, IPT-002, pp. 1-2; Paper I, Section 5, Theorem 5.1 and Equation (18).
+**Source:** III  IPT-002 (p. 1)
 
 ### Picture this
 
@@ -1092,9 +1092,9 @@ Two representations may tell the same update story yet disagree about how much a
 
 A different kind of translation changes the scale at which the same pattern is described.
 
-## III03. Two knobs, one hidden ratio
+## 3.03  Two knobs, one hidden ratio
 
-**Source:** Paper III v1.0, Section 3, IPT-003, p. 2; Paper I, Equation (6).
+**Source:** III  IPT-003 (p. 2)
 
 ### Picture this
 
@@ -1128,9 +1128,9 @@ A two-input description can contain a simpler structure: one input controls over
 
 Exact translations are powerful. Practical models also need a budget for small mistakes.
 
-## III04. How a tiny mistake becomes a large one
+## 3.04  How a tiny mistake becomes a large one
 
-**Source:** Paper III v1.0, Section 4, IPT-004, p. 2.
+**Source:** III  IPT-004 (p. 2)
 
 ### Picture this
 
@@ -1164,9 +1164,9 @@ Approximate agreement can become a quantified guarantee instead of a visual impr
 
 An observation model also needs its probabilities to remain valid at every step.
 
-## III05. The probability budget cannot spend 200 percent
+## 3.05  The probability budget cannot spend 200 percent
 
-**Source:** Paper III v1.0, Section 5, IPT-005, pp. 2-3; Paper I, Equations (4), (38), and (39).
+**Source:** III  IPT-005 (p. 2)
 
 ### Picture this
 
@@ -1206,9 +1206,9 @@ The extension turns an invalid channel reading into a valid, precisely defined f
 
 With a valid observation map in hand, the same moving pattern can now be viewed through three different windows.
 
-## III06. One dance, three windows
+## 3.06  One dance, three windows
 
-**Source:** Paper III v1.0, Section 6, IPT-006, pp. 3-4; Paper II, Section 5, C18; Paper I, Equation (18).
+**Source:** III  IPT-006 (p. 3); IV  RPD-002 (p. 2)
 
 ### Picture this
 
@@ -1228,7 +1228,7 @@ Equal mixing with X-conjugation erases the changing components of this circle co
 
 ### Window 3: identical now, different next
 
-Equal mixing with Z-conjugation makes the opposite Y states look identical: both become I/2. With the half-weight evolution, their next observations instead become opposite Z states. This violates Section 1's fiber condition. The current display alone cannot determine the next display, even though the hidden evolution is deterministic and the example has no numerical error.
+Equal mixing with Z-conjugation makes the opposite Y states look identical: both become I/2. With the half-weight evolution, their next observations instead become opposite Z states. This violates IPT-001's fiber condition. The current display alone cannot determine the next display, even though the hidden evolution is deterministic and the example has no numerical error.
 
 ### Watching a dance differs from repeatedly disturbing it
 
@@ -1252,11 +1252,11 @@ Neither conclusion follows. The second window hides motion, and the third loses 
 
 This is the series' clearest change-of-perspective result: apparent stillness and the ability to predict the next observation can depend on which distinctions the observation retains. If a real measurement system obeyed this model, a static readout could coexist with underlying change, and a richer measurement could recover predictive information. Establishing such a physical application would require identifying and testing that system.
 
-The next step checks that this observation model fits the same larger subsystem used in the ontology paper.
+Keep the earlier height and the answer can change. Paper IV shows how, after we check this window on the larger system.
 
-## III07. The same machine, with the observation window attached
+## 3.07  The same machine, with the observation window attached
 
-**Source:** Paper III v1.0, Section 7, IPT-007, p. 4; Paper II, Section 9, C21.
+**Source:** III  IPT-007 (p. 4)
 
 ### Picture this
 
@@ -1292,9 +1292,9 @@ Persistent structure, continual change, a conserved quantity, and a compatible n
 
 Once a translation preserves something, a final question remains: what exactly did we decide was worth preserving?
 
-## III08. What survives a translation is a choice you must name
+## 3.08  What survives a translation is a choice you must name
 
-**Source:** Paper III v1.0, Section 8, IPT-008, pp. 4-5; Paper II, C19-C20.
+**Source:** III  IPT-008 (p. 4)
 
 ### Picture this
 
@@ -1328,9 +1328,9 @@ A productive approach to meaning is to ask which relationships must survive a ch
 
 The closing evidence section tells us which calculations were checked and what those checks can establish.
 
-## III09. From a checked model to a measured world
+## 3.09  From a checked model to a measured world
 
-**Source:** Paper III v1.0, Section 9, p. 5; Paper I, Section 12, pp. 11-12; shared publication snapshot.
+**Source:** III Sec. 9 (p. 5); I Sec. 12 (p. 11)
 
 ### Picture this
 
@@ -1342,7 +1342,7 @@ Paper III reports 32 steps at each of three weights: 96 finite comparisons invol
 
 ### The shared validation record
 
-All three source papers report 334 passing tests, 0 skipped tests, 1 warning(s), and 100.0 percent statement coverage across 2,106 active-core statements. These are repository-wide figures, not separate totals for each paper or counts of discoveries. A counterexample test can pass precisely because it correctly rejects an overbroad claim. This companion explains the reported snapshot; it does not claim a new repository test run.
+All current papers report 348 passing tests, 0 skipped tests, 1 warning(s), and 100.0 percent statement coverage across 2,247 active-core statements. These are repository-wide figures, not separate totals for each paper or counts of discoveries. A counterexample test can pass precisely because it correctly rejects an overbroad claim. This companion explains the reported snapshot; it does not claim a new repository test run.
 
 ### What 100 percent coverage means
 
@@ -1362,13 +1362,265 @@ Yes. A good test may verify the exact counterexample that exposes the false clai
 
 The current achievement is a connected set of explicit constructions, limitations, and reproducible computational checks. Its clearest results can already be examined as mathematics. The next physical achievement would be a specific measured system whose behavior is accurately constrained by one of these models, with the mapping and comparison made public. That is a concrete research target rather than a conclusion supplied by the test count.
 
-The companion's closing map gathers the established results, conditional possibilities, and unanswered questions in one place.
+What if our observer remembers a picture, shares one or steers the wheel? Each choice changes the question.
 
-# Part IV. Consequences and next questions
+# Part 4. What changes when we remember?
 
-## IV01. The consequences that are already visible in the mathematics
+## 4.01  Does the camera change the ride?
 
-**Source:** II, Sections 4-9, C05-C21; III, Sections 1, 6-8, IPT-001, IPT-006-IPT-008.
+**Source:** IV  RPD-001 (p. 1)
+
+### Picture this
+
+Imagine three ways to find a wheel seat's height. Read a number in a computer. Ask a crowd to check many matching wheels. Or pull a lever that moves the seat every time you look.
+
+### Three different questions
+
+The computer gives the exact average. Each fresh group gives a noisy estimate. In the last model the lever gives just one of two signs and changes what can happen next.
+
+### Thought experiment
+
+Two seats have the same height but are on opposite sides. What if the lever wipes out the side?
+
+The next untouched heights could be opposite. After the lever, even a very long list of signs cannot tell those two starts apart.
+
+### What this could mean - Established in the model
+
+Before you ask what a record means, ask what making it did to the system.
+
+
+
+## 4.02  Which way is the seat going?
+
+**Source:** IV  RPD-002 (p. 2); IV Th. 1 (p. 2); IV Eq. 1 (p. 2)
+
+### Picture this
+
+You see a seat through a slit. It is halfway up. Is it climbing or falling? A friend hands you a picture taken one tick earlier.
+
+### A useful spare picture
+
+Our pretend wheel turns a known amount each tick. At half weight it turns a quarter of the way around in the height picture. The next height is the opposite of the previous height.
+
+**Figure:** Saved half-weight readings. Each height is the negative of the one two ticks earlier. These are averages, not five signs from one specimen.
+
+### Thought experiment
+
+The seat was at the top, then at the middle. Where next?
+
+The bottom. If it had started at the bottom, the same middle picture would be followed by the top.
+
+### What this could mean - Established in the model
+
+Two exact heights can restore the missing side here. Unknown turns, noisy heights or a lever that disturbs the ride change the problem.
+
+
+
+## 4.03  When two clues nearly agree
+
+**Source:** IV  RPD-003 (p. 2); IV Sec. 3 (p. 2)
+
+### Picture this
+
+Close one eye. Move your head the width of a hair. Look again. The two views are different, but it is hard to judge how far away anything is.
+
+### Room for a mistake
+
+If our wheel barely turns, we subtract two nearly equal heights. Then we divide by a tiny number. A tiny reading error can turn into a big mistake about the hidden side.
+
+### Thought experiment
+
+Can a poor map still give a good forecast?
+
+Yes. A screen showing only zero predicts another zero perfectly. It tells us nothing about the rider.
+
+### What this could mean - Established in the model
+
+Finding a rule for the next reading can be easier than finding the whole state. One direction can stay hidden forever.
+
+
+
+## 4.04  Two maps and a missing street
+
+**Source:** IV  RPD-004 (p. 3)
+
+### Picture this
+
+Your map shows Oak and Pine. Mine shows Pine and Lake. We line up Pine. Suddenly we can follow a route that neither map showed alone.
+
+### The shared street counts once
+
+Our two maps give three streets, not four. A second copy of your map might help us check a smudge. It still will not show Lake.
+
+### Thought experiment
+
+One friend measures height. Another measures sideways position, but a quarter turn late. Do we have two clues?
+
+Not necessarily. On our wheel the late sideways reading repeats the earlier height. The clocks matter.
+
+### What this could mean - Established in the model
+
+Shared readings help when they bring genuinely different information about the same moment, with matching labels.
+
+
+
+## 4.05  A dancer who watches the floor
+
+**Source:** IV  RPD-005 (p. 3)
+
+### Picture this
+
+A dancer sees a mark on the floor. At one end she takes a slightly bigger turn. At the other she takes a smaller one. Everywhere between, she changes the turn smoothly.
+
+### Who chose the rule?
+
+We did. The rule reads height and chooses the next turn. We limit it so each step moves, without landing at the completely opposite reading.
+
+### Thought experiment
+
+What if she switches abruptly between two allowed turns?
+
+Each turn can be fine on its own, yet some landing spots may be skipped by every possible starting spot.
+
+### What this could mean - Added modeling rule
+
+The smooth rule in this example can reach every spot. That does not make every rule with safe steps a rule that can reach them all.
+
+
+
+## 4.06  Catch up without stopping
+
+**Source:** IV  RPD-006 (p. 3); IV Th. 2 (p. 3)
+
+### Picture this
+
+Two skaters start close together. Each looks at where both are now. The trailing skater turns a little farther. The leader turns a little less. Both move at the same signal.
+
+### Mind the gap
+
+Watch the space between them shrink. It is the gap that settles down, not the skaters. We put that steering rule into the model.
+
+**Figure:** Saved nearby pair, starting gap pi/8 and gain 1/8. The skaters move at every step. Exactly opposite starts would not close the gap.
+
+### Thought experiment
+
+What if they start on opposite sides of the picture?
+
+There the correction is zero. They can keep the same wide gap forever. The proof covers nearby starts only.
+
+### What this could mean - Established in the model
+
+A group can become better aligned while every member keeps changing. This example shows how a chosen link does it, not that alignment happens by itself.
+
+
+
+## 4.07  The arrow between two arrows
+
+**Source:** IV  RPD-007 (p. 4)
+
+### Picture this
+
+Draw two arrows pointing almost the same way. Add them and keep only the direction. That middle arrow can be easier to follow than either skater.
+
+### The extra turns cancel
+
+One skater gains exactly what the other gives up. Their shared direction turns a steady amount even while the gap changes.
+
+### Thought experiment
+
+Can you tell how far apart they are from that middle arrow?
+
+No. Spread them equally to either side and the middle still points the same way. Exactly opposite arrows cancel, leaving no direction at all.
+
+### What this could mean - Established in the model
+
+A smaller picture can have a reliable rule of its own. Give the skaters different ordinary speeds and even a useful summary can stop predicting the gap.
+
+
+
+## 4.08  A ruler for patterns
+
+**Source:** IV  RPD-008 (p. 4)
+
+### Picture this
+
+Imagine two copies of an arrow drawn at different sizes. We want a ruler that compares their directions and ignores size. Our mathematical ruler also ignores a shared twist of all the parts of one arrow.
+
+### What counts as the same?
+
+In this game the whole family of copies is called a ray. The ruler says zero between copies. A blank arrow has no direction, so we cannot use it.
+
+### Thought experiment
+
+Could you shorten the distance by measuring through a third ray?
+
+No. The two legs together cannot be shorter than the direct distance. Paper IV shows why.
+
+### What this could mean - Established in the model
+
+A ruler for patterns tells us how different patterns are. It does not tell us how many directions there are in physical space.
+
+
+
+## 4.09  Hide the next picture
+
+**Source:** IV  RPD-009 (p. 4)
+
+### Picture this
+
+Give a friend several strips of wheel pictures. Let them find a rule. Then start the wheel somewhere new and cover the next picture with your hand.
+
+### A fair test
+
+Our little predictor gets the last two heights. No clock, no peek at the covered picture, no way to slow down the wheel. We score its guesses on new starts.
+
+### Thought experiment
+
+What if we paint every picture black?
+
+It gets a perfect score guessing black. But it has learned nothing about the moving seat.
+
+### What this could mean - Finite computation
+
+On the ideal strips, two heights beat one. With noisy readings the guesses still miss. That is a test of a small prediction rule, not a test for a mind.
+
+
+
+## 4.10  How much can a notebook hold?
+
+**Source:** IV  RPD-010 (p. 5)
+
+### Picture this
+
+You have eight little boxes. Each can hold a yes or a no. Spend them all on one careful height, or save two rough heights with four boxes each.
+
+### A choice about memory
+
+Four boxes give sixteen labels. Put those labels along a ruler. Two nearby heights can land on the same label, even when you have written it perfectly.
+
+### Which notebook did better?
+
+We tried both on the same wheel. At half weight, the rule using one height scored 0.5. The rule using two rough heights scored about 0.00222. Smaller is better: we squared each miss and took the average. Both notebooks held eight bits of readings, but the second rule itself needed more space.
+
+**Figure:** Eight logical bits either way. Different heights may share a label. This picture does not include space for the prediction rule.
+
+### Thought experiment
+
+Could eight boxes give a different label to each of 257 seats?
+
+No. There are only 256 possible patterns. Even with fewer seats, two could get the same label if you choose a poor rule.
+
+### What this could mean - Established in the model
+
+More detail about now cannot always replace a clue about before. A notebook limit is a choice in our model, not a law about the size of the universe.
+
+
+
+# Part 5. Consequences and next questions
+
+## 5.01  The consequences that are already visible in the mathematics
+
+**Source:** II  C09 (p. 2); III  IPT-006 (p. 3); IV  RPD-007 (p. 4)
 
 ### Picture this
 
@@ -1402,9 +1654,9 @@ The strongest immediate payoff is a language for designing and testing descripti
 
 The more ambitious physical possibilities require a further connection between these mathematical objects and measurements.
 
-## IV02. If nature uses the architecture, what could change?
+## 5.02  If nature uses the architecture, what could change?
 
-**Source:** I, Sections 7-11 and 13; equations (24)-(50); II, Section 11; III, Sections 5-8. Background: CERN, The Standard Model [R4].
+**Source:** I Sec. 13 (p. 13); III  IPT-005 (p. 2)
 
 ### Picture this
 
@@ -1438,9 +1690,9 @@ The ambitious possibility is explanatory compression: a smaller, coherent set of
 
 Some especially tempting conclusions still do not follow, even from correct versions of the current equations.
 
-## IV03. Where imagination can go next without outrunning the proof
+## 5.03  Where imagination can go next without outrunning the proof
 
-**Source:** II, Sections 6-8 and 11-12; III, Sections 1, 6 and 8; I, Section 13 and Appendix B.
+**Source:** II Sec. 11 (p. 4); IV table 1 (p. 5)
 
 ### Picture this
 
@@ -1460,7 +1712,7 @@ Preserving a vector's norm preserves its mathematical size. The joint model sepa
 
 ### A productive next experiment
 
-Paper II suggests adding explicit interactions between branches and choosing a collective statistic not fixed by construction. Compare coupled, uncoupled, and randomized controls from the same starting ensemble. If an independently specified pattern survives that comparison, there is a new result to explain. This is a way to investigate emergence without declaring that every composed object has already emerged spontaneously.
+Paper IV now compares nearby skaters with and without steering and with a random choice of steering sign. We designed the rule to shrink the gap. A stronger test of emergence would look for an effect we did not build in. If an independently specified pattern survives that comparison, there is a new result to explain. This is a way to investigate emergence without declaring that every composed object has already emerged spontaneously.
 
 ### Thought experiment
 
@@ -1554,11 +1806,20 @@ The appendices make it easy to return from the pictures to the exact references 
 
 **Counterexample:** One allowed case that defeats a claim meant to hold in every allowed case.
 
+**Feedback:** Using a reading to choose the next action.
+
+**Conditioning:** How strongly small reading errors can affect an answer.
+
+**Ray:** Nonzero vectors treated as the same when they differ by one nonzero multiplier.
+
+**Bit:** One choice between two labels, such as yes and no.
+
 # Source editions
 
-- [Paper I](THE_DIVINE_BLUEPRINT.pdf): SHA-256 4b51a58fd068c179372eb2321cfd1304d45cfb9ca1f9e20aa9a78ae995e3fffc
-- [Paper II](RECURSIVE_GENERATIVE_ONTOLOGY.pdf): SHA-256 273e7f1dbf8c2cdee18f18b9423a6e2947ea9f3764ea616ec8ad5f72c9480a49
-- [Paper III](INVARIANT_PRESERVING_TRANSLATION.pdf): SHA-256 08c76696462c1fc08323f5a83ad9e83ca3eedf48f47a5b4b1291f212e9842390
+- [Paper I](01.%20The%20Divine%20Blueprint.pdf): SHA-256 32e135aaf4d76df8f95fdc1a26e6edda39005549700709611d886d38fee73e49
+- [Paper II](02.%20Recursive%20Generative%20Ontology.pdf): SHA-256 24a21760640178871bf50ad10740a750657641dac2390b5280caeaa377b5d183
+- [Paper III](03.%20Invariant-Preserving%20Translation.pdf): SHA-256 7b11c7c8e57f5a550f64733754acf54b42cf83706baff061f6c12f1ba0894720
+- [Paper IV](04.%20Recursive%20Participatory%20Dynamics.pdf): SHA-256 55c8d04531d6d3490cab3557db276155f28eae4ecdd1f65e6b9207b0e69f4799
 
 # Source validation snapshot
 
@@ -1566,11 +1827,11 @@ The appendices make it easy to return from the pictures to the exact references 
 {
   "coverage_percent": 100.0,
   "missed": 0,
-  "passed": 334,
+  "passed": 348,
   "provenance": "Shared series run: data/publication/validation.json",
   "skipped": 0,
-  "snapshot": "11373e70bce3f033530628ec6964c6ec1a18b165bea6f2cce3acd54f57e02909",
-  "statements": 2106,
+  "snapshot": "4677a3875c5127abcc63cb40154d7289f1889f0006aa2e0ad8f0dab90e37fd43",
+  "statements": 2247,
   "warnings": 1,
   "xfailed": 0
 }

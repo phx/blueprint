@@ -14,7 +14,7 @@ from the present image alone. The construction uses the restricted dynamics
 of Paper II v1.0, Section 9 (C21), not a postulate that all dynamics are
 quantum channels. Equation numbers below refer to Paper I v2.0.
 
-## 1. When a description can evolve (IPT-001)
+## <a id="section-fiber"></a>1. When a description can evolve (IPT-001)
 
 **Conditional result.** Let each $W_i$ be a self-map on its declared
 domain and $L:X_A\to X_B$. If $LW_A=W_BL$, then $LW_A^n=W_B^nL$:
@@ -45,7 +45,7 @@ equal rank but neither determines the other. The finite reconstruction
 routine fits $BL=LA$ using a pseudoinverse and reports a relative residual
 and conditioning (C08); small singular values make recovery fragile.
 
-## 2. Which geometry survives? (IPT-002)
+## <a id="section-geometry"></a>2. Which geometry survives? (IPT-002)
 
 Take finite complex columns with inner product $x^\dagger y$. If
 $L^\dagger L=cI$ for $c>0$, all inner products scale by $c$, norms by
@@ -58,7 +58,7 @@ N_{Lf}(Lg_A(f))=\frac{\|Lf\|}{\|Lg_A(f)\|}Lg_A(f)=L N_f(g_A(f)).
 $$
 
 Strictness still requires both parallel and perpendicular components
-(Paper I, Section 5, A03). Section 7 supplies a working shift example.
+(Paper I v2.0, Section 5, A03). IPT-007 supplies a working shift example.
 The one-sided gradient stencil does not generally commute with duplication:
 the pair $(1,0)$ has two equal differences, but the duplicated sequence
 has zero interior differences. We set its coefficient to zero.
@@ -69,7 +69,7 @@ but $\|LAf\|^2=0.85$ versus $\|Af\|^2=0.58$, while $\|Lf\|=1$.
 Both normalized overlap and norm restoration therefore disagree.
 Projecting instead onto the first coordinate makes the two rays identical.
 
-## 3. What scale hides (IPT-003)
+## <a id="section-scale"></a>3. What scale hides (IPT-003)
 
 **Deduction from (6).** Hold $x$ fixed and take $t,E,t_0,E_0>0$.
 Write $r=t/t_0$, $q=(E/E_0)/r$ and $\Phi(x,q)=F(x,t_0,E_0q)$.
@@ -88,7 +88,7 @@ $t^2E+E^3$ has degree three; adding a constant one breaks that law.
 The product $tE$ scales by $\lambda^2$. The axes, sign changes and
 physical meaning of the action require separate assumptions.
 
-## 4. Approximation over time (IPT-004)
+## <a id="section-approximation"></a>4. Approximation over time (IPT-004)
 
 **Bound.** Along the entire comparison orbit assume a one-step defect
 $\|LW_Ax-W_BLx\|\le\varepsilon$ and a $K$-Lipschitz observed update
@@ -108,7 +108,7 @@ subtracting one scaled vector and using the reverse triangle inequality.
 At $he_0,he_1$ the distance ratio is $1/h$ for $h>0$. There is no
 uniform bound down to cancellation. This is not a diamond-norm estimate.
 
-## 5. Keeping the trace is not enough (IPT-005)
+## <a id="section-channels"></a>5. Keeping the trace is not enough (IPT-005)
 
 Use finite matrices. States are positive semidefinite of trace one.
 A channel is completely positive and trace preserving (CPTP). A sum
@@ -117,7 +117,7 @@ an identity; $\sum K_j^\dagger K_j=I$ gives trace preservation by
 cyclicity. See [Watrous (2018)](https://cs.uwaterloo.ca/~watrous/TQI/), Chapters 2 and 3, for definitions and trace distance
 $D(\rho,\sigma)=\|\rho-\sigma\|_1/2$, with trace norm the singular-value sum.
 
-Paper I, Section 9, (38) starts with the input and **adds** channel outputs
+Paper I v2.0, Section 9, (38) starts with the input and **adds** channel outputs
 weighted by $\alpha^n$ from $n=1$. Its trace is $1/(1-\alpha)$ for
 $0<\alpha<1$. The original array helper performs finite addition, not a
 positivity test. Even subtracting identity in every term can fail:
@@ -152,9 +152,9 @@ trace distance. With replacement levels after level zero, an identity
 tail and input $P$, equality holds. No outcome register or measurement
 instrument has been derived.
 
-## 6. A moving image and two failures (IPT-006)
+## <a id="section-windows"></a>6. A moving image and two failures (IPT-006)
 
-On the restricted pair of Paper II, Section 5 (C18), use Pauli $X,Y,Z$
+On the restricted pair of Paper II v1.0, Section 5 (C18), use Pauli $X,Y,Z$
 with $Y_{01}=-i$. Put $\theta=\operatorname{atan2}(\alpha,1-\alpha)$.
 Choose the same weight for observation as for generation, an additional
 assumption. The zero-gradient quarter-phase specialization is
@@ -196,8 +196,11 @@ maps the entire circle to $I/2$. Equal mixing with $Z$ conjugation
 also maps both $(I\pm Y)/2$ to $I/2$. Yet at half weight $UYU^\dagger=-Z$,
 so their next observed states are respectively $Q$ and $P$. This
 contradicts the fiber condition, even without numerical error.
+Paper IV v1.0, Section 3 changes the observation to a pair of ideal
+records. This restores prediction on the known circle, not for a sequence
+of projective outcomes on one specimen. Neither protocol is repeated noise.
 
-## 7. Testing the same subsystem (IPT-007)
+## <a id="section-joint"></a>7. Testing the same subsystem (IPT-007)
 
 For the actual four-sample roll $S$, take $Jf=(f,f)/\sqrt2$,
 $T=(I+S^2)/2$, $H=2I+S+S^\dagger$. Then $J^\dagger J=I$,
@@ -228,7 +231,7 @@ preceding identities and the [joint regression](../../code/tests/test_translatio
 - Not modeled: physical energy identification, scale law, entropy budget,
   physical dimension, gravity and gauge dynamics.
 
-## 8. Which meaning? (IPT-008)
+## <a id="section-meaning"></a>8. Which meaning? (IPT-008)
 
 Declare the extracted feature $J_A(\rho)=\operatorname{Tr}(X\rho)$ and
 use the same rule $J_B$ after pair observation. Then
@@ -244,7 +247,7 @@ A conserved statistic supplies neither universal meaning nor evidence
 of subjective experience or physical parallel worlds. AI assisted
 drafting, code and audit. Agreement between assistants is not independent evidence.
 
-## 9. Reproducible evidence
+## <a id="section-evidence"></a>9. Reproducible evidence
 
 Repository: [https://github.com/phx/blueprint](https://github.com/phx/blueprint).
 Series index: [`paper/README.md`](../../paper/README.md).
@@ -275,9 +278,9 @@ not establish a universal mechanism.
 Suite: [`data/publication/validation.json`](../../data/publication/validation.json).
 Hashes: [`data/publication/build.json`](../../data/publication/build.json).
 
-Repository-wide validation: 334 passed, 0 skipped, 0 expected failures, 1 warning(s). Active core: 2106 statements, 0 missed, 100.00% statement coverage. These are software checks, not empirical proof.
+Repository-wide validation: 348 passed, 0 skipped, 0 expected failures, 1 warning(s). Active core: 2247 statements, 0 missed, 100.00% statement coverage. These are software checks, not empirical proof.
 
-Snapshot: 11373e70bce3f033530628ec6964c6ec1a18b165bea6f2cce3acd54f57e02909
+Snapshot: 4677a3875c5127abcc63cb40154d7289f1889f0006aa2e0ad8f0dab90e37fd43
 
 ## References
 

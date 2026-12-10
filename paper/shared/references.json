@@ -18,5 +18,10 @@
     "Nielsen et al. (2021)",
     "Nielsen, E., Gamble, J. K., Rudinger, K., Scholten, T., Young, K. and Blume-Kohout, R. (2021). Gate set tomography. Quantum 5, 557. arXiv:2009.07301.",
     "https://arxiv.org/abs/2009.07301"
+  ],
+  "boyd": [
+    "Boyd (2008)",
+    "Boyd, S. (2008). Observability and state estimation. EE263, Lecture 19, Stanford University.",
+    "https://ee263.stanford.edu/archive/observ.pdf"
   ]
 }

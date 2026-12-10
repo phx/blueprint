@@ -181,3 +181,13 @@ preservation is additional) and [Chapter 3](https://cs.uwaterloo.ca/~watrous/TQI
 (state discrimination and trace norm). The mixture and period-two embedding
 are specified models, not results attributed to Watrous. No priority search
 establishes uniqueness of this choice.
+
+## Participation
+
+RPD-003 uses the stacked observation matrix and known-input subtraction of
+[Boyd, EE263 lecture 19](https://ee263.stanford.edu/archive/observ.pdf).
+RPD-001 uses the states, channels and instruments of
+[Watrous, chapter 2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf).
+The ray metric, least squares and counting argument are standard. The contribution
+is a worked comparison on the same restricted orbit with explicit failure cases.
+The added control and pair rules are choices, not claims of priority.

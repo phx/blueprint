@@ -2,6 +2,8 @@
 import hashlib
 import json
 import os
+import re
+from urllib.parse import quote
 from pathlib import Path
 import subprocess
 
@@ -11,18 +13,17 @@ FRAGMENTS = ("paper/generated/validation.md", "paper/generated/validation.tex")
 BLOCKS = ("README.md", "paper/README.md")
 START, END = b"<!-- validation:start -->", b"<!-- validation:end -->"
 GENERATED = ("docs/papers/", "paper/generated/", "data/publication/")
-# Only these public names may be replaced in the root by a publication build.
-ROOT_PDFS = {
-    "I": "THE_DIVINE_BLUEPRINT.pdf",
-    "II": "RECURSIVE_GENERATIVE_ONTOLOGY.pdf",
-    "III": "INVARIANT_PRESERVING_TRANSLATION.pdf",
-}
+# Reject obsolete compatibility copies even when checking another committed tree.
+def public_pdf(name):
+    return bool(re.fullmatch(r"(?:[0-9]{2}\. [^/]+|TLDR-ELI5|THE_DIVINE_BLUEPRINT|"
+                             r"RECURSIVE_GENERATIVE_ONTOLOGY|INVARIANT_PRESERVING_TRANSLATION)\.pdf", name))
+
+
 TREES = ("code", "paper", "tools", "docs", "ELI5_grade_school", "artifacts",
          "experiments", "data", ".github", ".githooks")
-PUBLIC_PDFS = (*ROOT_PDFS.values(), "TLDR-ELI5.pdf")
-FILES = ("README.md", *PUBLIC_PDFS, "requirements.txt", "Pipfile", "Pipfile.lock",
+FILES = ("README.md", "requirements.txt", "Pipfile", "Pipfile.lock",
          "pyproject.toml", "conftest.py", ".coveragerc", "pytest.ini", "setup.cfg",
-         "tox.ini", "CITATION.cff", "AGENTS.md", "LICENSE", "logo.png", ".gitignore")
+         "tox.ini", "CITATION.cff", "LICENSE", "logo.png", ".gitignore")
 SKIP = {"__pycache__", ".pytest_cache", ".hypothesis", ".benchmarks", "htmlcov",
         ".mypy_cache", ".venv", ".DS_Store", ".coverage", ".env"}
 
@@ -48,7 +49,13 @@ def digest(files):
     return sha(encoded(inventory(files)))
 
 
-def managed(data, block=b""):
+def managed(data, block=b"", index=b""):
+    if b"<!-- series:start -->" in data or b"<!-- series:end -->" in data:
+        require(data.count(b"<!-- series:start -->") == data.count(b"<!-- series:end -->") == 1,
+                "ambiguous series index")
+        data, n = re.subn(rb"<!-- series:start -->.*?<!-- series:end -->",
+                          lambda _: b"<!-- series:start -->\n"+index+b"<!-- series:end -->", data, flags=re.S)
+        require(n == 1, "need one series index")
     left, sep, rest = data.partition(START)
     _, end, right = rest.partition(END)
     require(sep and end and data.count(START) == data.count(END) == 1,
@@ -60,14 +67,14 @@ def included(name):
     p = Path(name)
     if name.startswith("code/tests/") and p.suffix == ".py":
         return "__pycache__" not in p.parts
-    return ((name in FILES or p.parts[0] in TREES)
+    return ((public_pdf(name) or name in FILES or p.parts[0] in TREES)
             and not SKIP.intersection(p.parts)
             and not p.name.startswith(".coverage.") and p.suffix not in (".pyc", ".pyo"))
 
 
 def working(root):
     result = {}
-    for name in FILES:
+    for name in (*FILES, *(p.name for p in root.glob("*.pdf") if public_pdf(p.name))):
         path = root / name
         require(not path.is_symlink(), "symlink: " + name)
         if path.is_file():
@@ -112,28 +119,72 @@ def committed(oid, root):
 
 def authored(files):
     return {k: managed(v) if k in BLOCKS else v for k, v in files.items()
-            if not k.startswith(GENERATED) and k not in PUBLIC_PDFS}
+            if not k.startswith(GENERATED) and not public_pdf(k)}
 
 
 def validation_inputs(inputs):
     # Tests read the foundation, claim proofs, educational path and normalized README.
     return {k: v for k, v in inputs.items() if not k.startswith((
         "paper/shared/", "paper/recursive-generative-ontology/", "paper/tldr-eli5/", "paper/README.md",
-        "paper/BUILD.md", "paper/papers.json", "CITATION.cff", "logo.png"))}
+        "paper/review.json", "paper/BUILD.md", "paper/papers.json", "CITATION.cff", "logo.png"))}
+
+
+def current(series):
+    """One identity per current draft, independent of its number of formats."""
+    rows = sorted((p for p in series["papers"] if p["current"] and
+                   p["status"] in {"research draft", "published"}),
+                  key=lambda p: p["ordinal"])
+    seen = set()
+    for n, p in enumerate(rows, 1):
+        require(p["kind"] == "research" and p["ordinal"] == n and p["id"] not in seen
+                and set(p["depends_on"]) <= seen, "series order or dependency: "+p["id"])
+        seen.add(p["id"])
+    guide = series.get("companion")
+    if guide and guide["current"]:
+        require(guide["kind"] == "explanatory_companion" and
+                guide["depends_on"] == [p["id"] for p in rows], "update companion coverage")
+    return {**series, "papers": rows}
+
+
+def listing(series, path):
+    prefix = "../" if path == "paper/README.md" else ""
+    rows = series["papers"]
+    guide = series.get("companion")
+    companions = int(bool(guide and guide["current"]))
+    drafts = sum(p["status"] == "research draft" for p in rows)
+    summary = f'{drafts} research drafts'
+    if drafts < len(rows):
+        summary += f', {len(rows)-drafts} published papers'
+    summary += " and one explanatory companion" if companions else " and no explanatory companion"
+    lines = [f'**{summary}** ({len(rows)+companions} current documents).', ""]
+    for p in rows:
+        links = [f'[PDF]({prefix}{quote(p["compatibility"])})',
+                 f'[source]({prefix}{p["source"]})']
+        if "reader" in p:
+            links.append(f'[reader]({prefix}{p["reader"]})')
+        links.append(f'[{p["claims"]}]({prefix}data/extension_claims.json)')
+        lines.append(f'{p["ordinal"]}. **{p["title"]} v{p["version"]}**. '
+                     + p["question"] + " " + " / ".join(links))
+    if companions:
+        lines.extend(["", f'[{guide["title"]} v{guide["version"]}]({prefix}{guide["compatibility"]})'
+                      f' / [source package]({prefix}{guide["bundle"]})'
+                      f' / [reference index]({prefix}{series["references"]})'])
+    return ("\n".join(lines)+"\n").encode()
 
 
 def targets(inputs):
-    series = json.loads(inputs["paper/papers.json"])
-    require([p["id"] for p in series["papers"]] == ["I","II","III"], "series IDs")
+    series = current(json.loads(inputs["paper/papers.json"]))
+    require(series.get("companion", {}).get("current"), "current TLDR companion is required for publication")
     paths = [*BLOCKS, VALIDATION, *FRAGMENTS]
     for p in series["papers"]:
         require(p["source"] in inputs, "missing manuscript")
-        root_pdf = ROOT_PDFS[p["id"]]
+        root_pdf = f'{p["ordinal"]:02}. {p["title"]}.pdf'
+        require(public_pdf(root_pdf), "unsafe paper title")
         require(p.get("compatibility") == root_pdf and p["pdf"] == "docs/papers/" + root_pdf,
                 "bad PDF paths for paper " + p["id"])
         paths.extend([p["pdf"], root_pdf])
         if p["id"] != "I":
-            require(p["reader"] == p["pdf"][:-4]+".md", "bad reader path")
+            require(re.fullmatch(r"docs/papers/[A-Z_0-9]+\.md", p["reader"]), "bad reader path")
             paths.append(p["reader"])
     guide = series["companion"]
     require(guide["source"] == "paper/tldr-eli5/guide.json" and guide["source"] in inputs,
@@ -143,6 +194,9 @@ def targets(inputs):
             and guide["reader"] == "docs/papers/TLDR-ELI5.md"
             and guide["navigation"] == "docs/papers/TLDR-ELI5.build.json",
             "bad companion paths")
+    require(guide["bundle"] == "docs/papers/TLDR-ELI5-source.zip" and
+            series["references"] == "data/publication/references.json", "bad declared outputs")
+    paths.extend([guide["bundle"], series["references"]])
     paths.extend(guide[k] for k in ("compatibility", "pdf", "reader", "navigation"))
     require(len(set(paths)) == len(paths) and all(".." not in Path(p).parts for p in paths),
             "duplicate or unsafe output")
@@ -158,10 +212,11 @@ def completion(inputs, outputs):
             "validation inputs changed")
     require(evidence["gates"] == dict(test_exit_code=0, coverage_passed=True,
                                       required_checks_passed=True), "failed gate")
-    for name in PUBLIC_PDFS:
+    for name in filter(public_pdf, outputs):
         require(outputs[name] == outputs["docs/papers/" + name], "root PDF mismatch: " + name)
     for name in BLOCKS:
-        require(outputs[name] == managed(inputs[name], outputs[FRAGMENTS[0]]),
+        require(outputs[name] == managed(inputs[name], outputs[FRAGMENTS[0]],
+                                          listing(current(json.loads(inputs["paper/papers.json"])), name)),
                 "edited validation block: " + name)
     return encoded({"schema_version": 1, "snapshot_id": key,
                     "publication_input_digest": digest({**inputs, VALIDATION: outputs[VALIDATION]}),
@@ -170,8 +225,12 @@ def completion(inputs, outputs):
 
 def verify(files):
     inputs = authored(files)
-    outputs = {k: v for k, v in files.items() if k in BLOCKS or k in PUBLIC_PDFS
+    outputs = {k: v for k, v in files.items() if k in BLOCKS or public_pdf(k)
                or k.startswith(GENERATED) and k != BUILD}
+    manifest = current(json.loads(inputs["paper/papers.json"]))
+    if "review" in manifest:
+        from series_references import reviewed
+        reviewed(inputs, manifest)
     require(completion(inputs, outputs) == files.get(BUILD), "stale publication manifest")
 
 

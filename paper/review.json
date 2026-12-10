@@ -1,0 +1,242 @@
+{
+  "science": "81e419e9cd667c7274c933dfd9cdc0f6bd4e5f620e2115397fb13c8574c15f17",
+  "explanations": "14eabc1f7c9cd84b7a0aaae90b2d0312130439cecfcbbeaeaa3165eec0ba1c9f",
+  "targets": {
+    "I01": [
+      "I:equation:original-1",
+      "I:equation:original-2"
+    ],
+    "I02": [
+      "I:equation:original-3",
+      "I:equation:original-4",
+      "I:equation:original-5",
+      "I:claim:A04"
+    ],
+    "I03": [
+      "I:equation:original-6",
+      "III:claim:IPT-003"
+    ],
+    "I04": [
+      "I:equation:original-7",
+      "I:theorem:area-coefficient-a06"
+    ],
+    "I05": [
+      "I:equation:original-8"
+    ],
+    "I06": [
+      "I:equation:original-9",
+      "I:equation:original-10",
+      "I:equation:original-11",
+      "I:equation:original-12",
+      "I:equation:original-13",
+      "I:definition:recursive-and-generative-field-architecture"
+    ],
+    "I07": [
+      "I:equation:original-14"
+    ],
+    "I08": [
+      "I:equation:original-15",
+      "I:equation:original-16",
+      "I:equation:original-17",
+      "I:theorem:conditional-reconstruction-a01",
+      "I:theorem:convergence-of-the-field-expansion"
+    ],
+    "I09": [
+      "I:equation:original-18",
+      "I:equation:original-19",
+      "I:equation:original-20",
+      "I:theorem:strict-succession-a03",
+      "I:corollary:generative-sequence"
+    ],
+    "I10": [
+      "I:equation:original-21",
+      "I:equation:original-22",
+      "I:equation:original-23",
+      "I:theorem:area-coefficient-a06"
+    ],
+    "I11": [
+      "I:equation:original-24",
+      "I:equation:original-25",
+      "I:equation:original-26",
+      "I:equation:original-27",
+      "I:equation:original-28",
+      "I:equation:original-29",
+      "I:theorem:coupling-convergence-proxy"
+    ],
+    "I12": [
+      "I:equation:original-30",
+      "I:equation:original-31",
+      "I:equation:original-32",
+      "I:equation:original-33",
+      "I:equation:original-34"
+    ],
+    "I13": [
+      "I:equation:original-35",
+      "I:equation:original-36",
+      "I:equation:original-37"
+    ],
+    "I14": [
+      "I:equation:original-38",
+      "I:equation:original-39",
+      "III:claim:IPT-005"
+    ],
+    "I15": [
+      "I:equation:original-40",
+      "I:equation:original-41",
+      "I:equation:original-42",
+      "I:equation:original-43"
+    ],
+    "I16": [
+      "I:equation:original-44",
+      "I:equation:original-45"
+    ],
+    "I17": [
+      "I:equation:original-46",
+      "I:equation:original-47",
+      "I:equation:original-48",
+      "I:equation:original-49",
+      "I:equation:original-50"
+    ],
+    "I18": [
+      "I:equation:original-51",
+      "I:equation:original-52",
+      "I:equation:original-53",
+      "I:equation:original-54",
+      "I:equation:original-55"
+    ],
+    "I19": [
+      "I:equation:original-56",
+      "I:equation:original-57",
+      "I:theorem:coupling-evolution-convergence",
+      "I:appendix:validation-boundary"
+    ],
+    "II01": [
+      "II:claim:C01",
+      "II:claim:C02"
+    ],
+    "II02": [
+      "II:claim:C03",
+      "II:claim:C04"
+    ],
+    "II03": [
+      "II:claim:C05"
+    ],
+    "II04": [
+      "II:claim:C06",
+      "II:claim:C07",
+      "IV:claim:RPD-006"
+    ],
+    "II05": [
+      "II:claim:C08",
+      "II:claim:C09",
+      "IV:claim:RPD-002"
+    ],
+    "II06": [
+      "II:claim:C10",
+      "II:claim:C11"
+    ],
+    "II07": [
+      "II:claim:C12",
+      "II:claim:C15"
+    ],
+    "II08": [
+      "II:claim:C13",
+      "II:claim:C14",
+      "II:claim:C16"
+    ],
+    "II09": [
+      "II:claim:C17",
+      "II:claim:C18"
+    ],
+    "II10": [
+      "II:claim:C19",
+      "II:claim:C20"
+    ],
+    "II11": [
+      "II:claim:C21"
+    ],
+    "III01": [
+      "III:claim:IPT-001"
+    ],
+    "III02": [
+      "III:claim:IPT-002"
+    ],
+    "III03": [
+      "III:claim:IPT-003"
+    ],
+    "III04": [
+      "III:claim:IPT-004"
+    ],
+    "III05": [
+      "III:claim:IPT-005"
+    ],
+    "III06": [
+      "III:claim:IPT-006",
+      "IV:claim:RPD-002"
+    ],
+    "III07": [
+      "III:claim:IPT-007"
+    ],
+    "III08": [
+      "III:claim:IPT-008"
+    ],
+    "III09": [
+      "III:section:evidence",
+      "I:section:executable-validation"
+    ],
+    "participation-records": [
+      "IV:claim:RPD-001"
+    ],
+    "participation-memory": [
+      "IV:claim:RPD-002",
+      "IV:theorem:two-records",
+      "IV:equation:recurrence"
+    ],
+    "participation-prediction": [
+      "IV:claim:RPD-003",
+      "IV:section:memory"
+    ],
+    "participation-sensors": [
+      "IV:claim:RPD-004"
+    ],
+    "participation-feedback": [
+      "IV:claim:RPD-005"
+    ],
+    "participation-interaction": [
+      "IV:claim:RPD-006",
+      "IV:theorem:local-pair"
+    ],
+    "participation-heading": [
+      "IV:claim:RPD-007"
+    ],
+    "participation-distance": [
+      "IV:claim:RPD-008"
+    ],
+    "participation-learning": [
+      "IV:claim:RPD-009"
+    ],
+    "participation-bits": [
+      "IV:claim:RPD-010"
+    ],
+    "end-01": [
+      "II:claim:C09",
+      "III:claim:IPT-006",
+      "IV:claim:RPD-007"
+    ],
+    "end-02": [
+      "I:section:falsification-criteria",
+      "III:claim:IPT-005"
+    ],
+    "end-03": [
+      "II:section:questions",
+      "IV:table:scope"
+    ]
+  },
+  "outcome": "reviewed",
+  "reasons": {
+    "I": "Retain the July displays and narrowed A03. The coda and guide separate the additional memory and steering assumptions from the unchanged raw rule.",
+    "II": "Tensor slots still have no intrinsic interaction. The composition scene and future-work paragraph distinguish deliberately engineered alignment from Q03.",
+    "III": "Preserve the instantaneous fiber failure and repeated-noise comparison. Two independent means are not two outcomes on the same specimen.",
+    "IV": "Checked causal signs, local interval, phase gauge, singular heading, noisy versus clean targets and logical versus machine bits. Guide traces show only the indicated quarter cycle and local start; no empirical claim. Checked the equal eight-bit record comparison against the two different coefficient costs and the guide memory diagram. Linked the conditioning example to the inversion proof and distinguished the measured notebook scores from exact recoverability."
+  }
+}

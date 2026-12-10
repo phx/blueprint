@@ -2,18 +2,16 @@
   "editorial": {
     "title": "TLDR-ELI5",
     "subtitle": "A visual field guide to The Divine Blueprint research series",
-    "version": "Explanatory companion v1.0",
-    "date": "December 9, 2026",
     "author": "Companion to the research of James Robert (Jamey) Austin",
-    "abstract": "Imagine a carousel whose shape stays the same while every rider moves. Now place three windows around it. Through one, you see the motion. Through another, every moment looks identical. Through the third, the same picture can be followed by two different pictures. These are the central ideas of this research series: persistent structure, genuine change, and the information a description keeps or loses. This companion walks through every numbered relation in the foundation paper and the constructions in its two extensions. It uses stories, diagrams, small calculations, and thought experiments. You do not need calculus. You need only a willingness to ask what a rule promises, what it actually does, and what would be required for nature to use it.",
+    "abstract": "Imagine a carousel whose shape stays the same while every rider moves. Now place three windows around it. Through one, you see the motion. Through another, every moment looks identical. Through the third, the same picture can be followed by two different pictures. These are the central ideas of this research series: persistent structure, genuine change, and the information a description keeps or loses. This companion walks through every numbered relation in the foundation paper and the constructions in the later papers. It uses stories, diagrams, small calculations, and thought experiments. You do not need calculus. You need only a willingness to ask what a rule promises, what it actually does, and what would be required for nature to use it.",
     "reading": [
       {
-        "title": "The three-paper journey",
-        "text": "Paper I proposes the rules and repairs claims that were too broad. Paper II builds small worlds of numbers that satisfy selected rules. Paper III asks what happens when those worlds are translated or observed. The order matters: first define the machine, then make it run, then ask what its windows reveal."
+        "title": "The journey",
+        "text": "Start with a rule. Make it run. Watch through a narrow window. Then keep a second picture and see what you can predict. What happens when the one watching can also steer?"
       },
       {
         "title": "How to read the references",
-        "text": "I means The Divine Blueprint v2.0. II means Recursive Generative Ontology v1.0. III means Invariant-Preserving Translation v1.0. Equation numbers in parentheses belong to Paper I. C01-C21 are Paper II's claim identifiers; IPT-001-IPT-008 identify Paper III's work. They are not extra original equation numbers. The first three parts cite source sections and PDF pages. The formula index at the back lets you jump directly to any of the 57 original relations."
+        "text": "{editions}"
       },
       {
         "title": "A story is a handle, not a hidden proof",
@@ -29,37 +27,35 @@
       },
       {
         "title": "Choose your route",
-        "text": "For the shortest story, read the opening of each part, the carousel chapter II.09, the three-windows chapter III.06, and the final implications. For the complete explanation, read in order. For a particular formula, use the index. The glossary translates recurring words such as state, operator, overlap, channel, and invariant."
+        "text": "For the shortest story, read the opening of each part, the carousel chapter {scene:II09}, the three-windows chapter {scene:III06}, and the final implications. For the complete explanation, read in order. For a particular formula, use the index. The glossary translates recurring words such as state, operator, overlap, channel, and invariant."
       }
     ],
     "parts": [
       {
         "id": "I",
         "title": "The rules of the proposed world",
-        "subtitle": "The Divine Blueprint, formula by formula",
-        "text": "A blueprint is a set of promises. Some promises are definitions: this is what the symbols mean. Some are theorems: these assumptions force that conclusion. Some are research proposals: perhaps nature works this way. We will separate those promises as we walk through all 57 relations. The important repairs are part of the story, because discovering where a rule fails is how a promising idea becomes a precise one.",
-        "source": "Paper I v2.0, Sections 1-14 and Appendices A-B."
+        "text": "A blueprint is a set of promises. Some promises are definitions: this is what the symbols mean. Some are theorems: these assumptions force that conclusion. Some are research proposals: perhaps nature works this way. We will separate those promises as we walk through all 57 relations. The important repairs are part of the story, because discovering where a rule fails is how a promising idea becomes a precise one."
       },
       {
         "id": "II",
         "title": "How something can stay itself and still change",
-        "subtitle": "Recursive Generative Ontology",
-        "text": "Now we enter the workshop. Instead of asking the entire universe to obey the framework at once, the paper builds explicit small systems. We can turn their knobs, follow their states, and find both successes and failures. A recurring distinction will guide us: the object that stays the same may be a collection, a relationship, or a statistic, even while every visible state changes.",
-        "source": "Paper II v1.0, Sections 1-12, C01-C21."
+        "text": "Now we enter the workshop. Instead of asking the entire universe to obey the framework at once, the paper builds explicit small systems. We can turn their knobs, follow their states, and find both successes and failures. A recurring distinction will guide us: the object that stays the same may be a collection, a relationship, or a statistic, even while every visible state changes."
       },
       {
         "id": "III",
         "title": "What survives the window",
-        "subtitle": "Invariant-Preserving Translation",
-        "text": "A description always chooses what to show. A road map keeps routes and discards the color of every house. A thermometer keeps a temperature and discards most details of the room. This paper asks a sharper question: when does the information that remains still support the same relationships and the right next step? Its answer makes the difference between a faithful smaller description and a screen that hides the very information prediction needs.",
-        "source": "Paper III v1.0, Sections 1-9, IPT-001-IPT-008."
+        "text": "A description always chooses what to show. A road map keeps routes and discards the color of every house. A thermometer keeps a temperature and discards most details of the room. This paper asks a sharper question: when does the information that remains still support the same relationships and the right next step? Its answer makes the difference between a faithful smaller description and a screen that hides the very information prediction needs."
+      },
+      {
+        "id": "IV",
+        "title": "What changes when we remember?",
+        "text": "You see a seat halfway up a Ferris wheel. Is it going up or coming down? We will try a second picture, a second observer and a rule that lets the rider change the next turn. One small wheel lets us ask three very different questions."
       }
     ],
     "ending": [
       {
-        "id": "IV01",
+        "id": "end-01",
         "title": "The consequences that are already visible in the mathematics",
-        "source": "II, Sections 4-9, C05-C21; III, Sections 1, 6-8, IPT-001, IPT-006-IPT-008.",
         "story": "A visitor enters a museum with three exhibits. The first is a circle whose marker never stops moving. The second is a family album with several routes to the same final photograph. The third is a screen that cannot tell two different futures apart. None needs a new particle or a hidden universe to be surprising. Each changes an everyday assumption about sameness, memory, or prediction.",
         "items": [
           {
@@ -89,12 +85,16 @@
         },
         "bridge": "The more ambitious physical possibilities require a further connection between these mathematical objects and measurements.",
         "diagram": "evidence",
-        "figures": []
+        "figures": [],
+        "targets": [
+          "II:claim:C09",
+          "III:claim:IPT-006",
+          "IV:claim:RPD-007"
+        ]
       },
       {
-        "id": "IV02",
+        "id": "end-02",
         "title": "If nature uses the architecture, what could change?",
-        "source": "I, Sections 7-11 and 13; equations (24)-(50); II, Section 11; III, Sections 5-8. Background: CERN, The Standard Model [R4].",
         "story": "Suppose someone hands you a beautifully drawn map of an unknown island. The map may be internally flawless: roads connect, distances add correctly, and every bridge has two ends. A discovery happens when the island is found and the roads are measured. A useful machine becomes possible only when people can travel those roads. The physical questions in these papers are invitations to make that journey.",
         "items": [
           {
@@ -124,12 +124,15 @@
         },
         "bridge": "Some especially tempting conclusions still do not follow, even from correct versions of the current equations.",
         "diagram": null,
-        "figures": []
+        "figures": [],
+        "targets": [
+          "I:section:falsification-criteria",
+          "III:claim:IPT-005"
+        ]
       },
       {
-        "id": "IV03",
+        "id": "end-03",
         "title": "Where imagination can go next without outrunning the proof",
-        "source": "II, Sections 6-8 and 11-12; III, Sections 1, 6 and 8; I, Section 13 and Appendix B.",
         "story": "A child builds a miniature city and discovers that every street forms a loop. That is a real fact about the model. It can inspire a question about actual cities, a navigation algorithm, or a story about endless journeys. The discovery does not force every real city to have that design. Keeping those three kinds of activity distinct allows all three to flourish.",
         "items": [
           {
@@ -146,7 +149,7 @@
           },
           {
             "label": "A productive next experiment",
-            "explanation": "Paper II suggests adding explicit interactions between branches and choosing a collective statistic not fixed by construction. Compare coupled, uncoupled, and randomized controls from the same starting ensemble. If an independently specified pattern survives that comparison, there is a new result to explain. This is a way to investigate emergence without declaring that every composed object has already emerged spontaneously."
+            "explanation": "Paper IV now compares nearby skaters with and without steering and with a random choice of steering sign. We designed the rule to shrink the gap. A stronger test of emergence would look for an effect we did not build in. If an independently specified pattern survives that comparison, there is a new result to explain. This is a way to investigate emergence without declaring that every composed object has already emerged spontaneously."
           }
         ],
         "thought": {
@@ -159,7 +162,11 @@
         },
         "bridge": "The appendices make it easy to return from the pictures to the exact references and numbers.",
         "diagram": null,
-        "figures": []
+        "figures": [],
+        "targets": [
+          "II:section:questions",
+          "IV:table:scope"
+        ]
       }
     ],
     "glossary": [
@@ -318,6 +325,22 @@
       [
         "Counterexample",
         "One allowed case that defeats a claim meant to hold in every allowed case."
+      ],
+      [
+        "Feedback",
+        "Using a reading to choose the next action."
+      ],
+      [
+        "Conditioning",
+        "How strongly small reading errors can affect an answer."
+      ],
+      [
+        "Ray",
+        "Nonzero vectors treated as the same when they differ by one nonzero multiplier."
+      ],
+      [
+        "Bit",
+        "One choice between two labels, such as yes and no."
       ]
     ]
   },
@@ -326,7 +349,6 @@
       {
         "id": "I01",
         "title": "A city that keeps its shape while its life keeps changing",
-        "source": "Paper I v2.0, Introduction, pp. 1-2; equations (1)-(2).",
         "formula_ids": [
           1,
           2
@@ -352,12 +374,15 @@
         },
         "bridge": "Before using the recipe, we need to know what the symbols are allowed to do.",
         "diagram": "A fixed road circle with three cars at time A and the same three cars at new positions at time B; label road structure and changing states separately.",
-        "figures": []
+        "figures": [],
+        "targets": [
+          "I:equation:original-1",
+          "I:equation:original-2"
+        ]
       },
       {
         "id": "I02",
         "title": "Three rules for the machinery",
-        "source": "Paper I v2.0, section 2.3, p. 3; equations (3)-(5), audit A04.",
         "formula_ids": [
           3,
           4,
@@ -388,12 +413,17 @@
         },
         "bridge": "The next requirement asks what happens when the measuring scale changes.",
         "diagram": "Three labeled inspection cards: interchangeable order; non-amplifying branch; self-adjoint correction. Show that no single card is labeled physical proof.",
-        "figures": []
+        "figures": [],
+        "targets": [
+          "I:equation:original-3",
+          "I:equation:original-4",
+          "I:equation:original-5",
+          "I:claim:A04"
+        ]
       },
       {
         "id": "I03",
         "title": "The same pattern, viewed through a different zoom",
-        "source": "Paper I v2.0, section 3.1, p. 3; equation (6). See also Paper III, section 3, IPT-003.",
         "formula_ids": [
           6
         ],
@@ -416,12 +446,15 @@
         "diagram": "Three coordinate cards (t,E), (2t,2E), (3t,3E) with identical ratio badges and amplitude multipliers 1, 2^D, 3^D; x stays unchanged.",
         "figures": [
           "scale"
+        ],
+        "targets": [
+          "I:equation:original-6",
+          "III:claim:IPT-003"
         ]
       },
       {
         "id": "I04",
         "title": "A library whose budget follows its boundary",
-        "source": "Paper I v2.0, section 3.2, p. 4; equation (7). Qualifications in section 6, p. 7, Theorem 6.1. Physical entropy-bound context: [R6].",
         "formula_ids": [
           7
         ],
@@ -444,12 +477,15 @@
         "diagram": "Two similar cubes with side lengths 1 and 2; labels surface factor 4, volume factor 8. A separate arrow marks the proposed budget following surface area.",
         "figures": [
           "area"
+        ],
+        "targets": [
+          "I:equation:original-7",
+          "I:theorem:area-coefficient-a06"
         ]
       },
       {
         "id": "I05",
         "title": "A stack of smaller and smaller adjustments",
-        "source": "Paper I v2.0, section 3.3, p. 4; equation (8). Audit A07 in section 7, p. 7; Appendix A, p. 14.",
         "formula_ids": [
           8
         ],
@@ -470,12 +506,14 @@
         },
         "bridge": "A rule for changing a number is simpler than a rule for changing an entire state.",
         "diagram": "A bar made from segments of length 1/2, 1/4, 1/8, 1/16 approaching a total length of 1; label bounded corrections required.",
-        "figures": []
+        "figures": [],
+        "targets": [
+          "I:equation:original-8"
+        ]
       },
       {
         "id": "I06",
         "title": "A recognizable successor, not a photocopy",
-        "source": "Paper I v2.0, section 3.4, p. 4; equations (9)-(13), Definition 3.1.",
         "formula_ids": [
           9,
           10,
@@ -516,12 +554,19 @@
         },
         "bridge": "To describe complicated states, the framework next tries to assemble them from simpler layers.",
         "diagram": "Three equal-length arrows from one origin: unchanged, acute-angle successor, perpendicular. Mark overlap 1, between 0 and 1, and 0.",
-        "figures": []
+        "figures": [],
+        "targets": [
+          "I:equation:original-9",
+          "I:equation:original-10",
+          "I:equation:original-11",
+          "I:equation:original-12",
+          "I:equation:original-13",
+          "I:definition:recursive-and-generative-field-architecture"
+        ]
       },
       {
         "id": "I07",
         "title": "Building a whole picture from transparent layers",
-        "source": "Paper I v2.0, section 4, p. 5; equation (14), audit A02.",
         "formula_ids": [
           14
         ],
@@ -542,12 +587,14 @@
         },
         "bridge": "Even a convergent stack can miss part of the picture. Completeness is a separate question.",
         "diagram": "Three transparent-looking rectangular layers labeled broad structure, smaller features, fine detail, each with smaller weight; their combination produces one pattern.",
-        "figures": []
+        "figures": [],
+        "targets": [
+          "I:equation:original-14"
+        ]
       },
       {
         "id": "I08",
         "title": "A complete alphabet, and an infinite story with a finite total",
-        "source": "Paper I v2.0, section 4, pp. 5-6; equations (15)-(17), Theorems 4.1-4.2, audits A01, A02, A05.",
         "formula_ids": [
           15,
           16,
@@ -561,14 +608,14 @@
           },
           {
             "label": "Equation (16): reconstruct every allowed state",
-            "explanation": "The sum of weighted projections is supposed to equal the identity operation: take a state apart with these building blocks and put it back without loss. Theorem 4.1 makes the needed completeness and normalization assumptions explicit. A perfectly orderly collection that omits one direction cannot reconstruct a state containing that direction."
+            "explanation": "The sum of weighted projections is supposed to equal the identity operation: take a state apart with these building blocks and put it back without loss. Theorem {number:I:theorem:conditional-reconstruction-a01} makes the needed completeness and normalization assumptions explicit. A perfectly orderly collection that omits one direction cannot reconstruct a state containing that direction."
           },
           {
             "label": "Equation (17): put a ceiling on everything left out",
-            "explanation": "If every layer has norm at most M, the combined size of the omitted tail from level N onward is at most M times alpha-to-N divided by 1 minus alpha. Theorem 4.2 uses this geometric ceiling to establish convergence. With alpha = 1/2, moving the cutoff one level deeper halves this worst-case tail."
+            "explanation": "If every layer has norm at most M, the combined size of the omitted tail from level N onward is at most M times alpha-to-N divided by 1 minus alpha. Theorem {number:I:theorem:convergence-of-the-field-expansion} uses this geometric ceiling to establish convergence. With alpha = 1/2, moving the cutoff one level deeper halves this worst-case tail."
           },
           {
-            "label": "Theorems 4.1 and 4.2: two different promises",
+            "label": "Theorems {number:I:theorem:conditional-reconstruction-a01} and {number:I:theorem:convergence-of-the-field-expansion}: two different promises",
             "explanation": "The reconstruction theorem asks whether the ingredients cover the whole declared space. The convergence theorem asks whether the weighted recipe approaches a finite result. Neither promise supplies the other. Term-by-term integration also needs the appropriate integrability condition from audit A02; a bound in the wrong norm can leave that step unjustified."
           }
         ],
@@ -582,12 +629,18 @@
         },
         "bridge": "Now we can examine the actual recipe used to propose a successor.",
         "diagram": "Left: an alphabet missing one highlighted letter despite many repeated tiles. Right: a geometric tail shrinking as the cutoff moves deeper.",
-        "figures": []
+        "figures": [],
+        "targets": [
+          "I:equation:original-15",
+          "I:equation:original-16",
+          "I:equation:original-17",
+          "I:theorem:conditional-reconstruction-a01",
+          "I:theorem:convergence-of-the-field-expansion"
+        ]
       },
       {
         "id": "I09",
         "title": "The successor recipe: keep, shift, adjust, resize",
-        "source": "Paper I v2.0, section 5, p. 6; equations (18)-(20), Theorem 5.1 and Corollary 5.2.",
         "formula_ids": [
           18,
           19,
@@ -605,10 +658,10 @@
           },
           {
             "label": "Equation (20): repeat only where a valid next step exists",
-            "explanation": "The next state is produced by applying W to the current state. Corollary 5.2 records boundedness over the tested finite sequences with norm restoration. That does not establish that every starting state can continue forever. A sequence may reach a state where the next raw update cancels or fails the strict-overlap condition."
+            "explanation": "The next state is produced by applying W to the current state. Corollary {number:I:corollary:generative-sequence} records boundedness over the tested finite sequences with norm restoration. That does not establish that every starting state can continue forever. A sequence may reach a state where the next raw update cancels or fails the strict-overlap condition."
           },
           {
-            "label": "Theorem 5.1: the exact doorway for a valid step",
+            "label": "Theorem {number:I:theorem:strict-succession-a03}: the exact doorway for a valid step",
             "explanation": "A strict successor requires both a nonzero component along the parent and a nonzero component perpendicular to it. The theorem is a doorway test, not a promise that every proposed input passes. For example, the stated two-coordinate input (1,2) can produce (-2,1), which has the same norm but zero overlap."
           }
         ],
@@ -624,12 +677,18 @@
         "diagram": "A four-stage diagram: original pattern plus shifted phased copy plus optional differences, then raw mixture, then norm restoration, then valid-or-rejected overlap check.",
         "figures": [
           "admissibility"
+        ],
+        "targets": [
+          "I:equation:original-18",
+          "I:equation:original-19",
+          "I:equation:original-20",
+          "I:theorem:strict-succession-a03",
+          "I:corollary:generative-sequence"
         ]
       },
       {
         "id": "I10",
         "title": "The size of the wall is not the whole budget",
-        "source": "Paper I v2.0, section 6, p. 7; equations (21)-(23), Theorem 6.1, audit A06.",
         "formula_ids": [
           21,
           22,
@@ -650,7 +709,7 @@
             "explanation": "At a fixed level, fixed shape, and fixed entropy per effective degree, doubling the radius makes the modeled entropy four times larger. This ratio follows from the square. If the level or correction factors also change, the simple comparison needs rechecking. A matching ratio alone does not certify the absolute information bound."
           },
           {
-            "label": "Theorem 6.1: check the coefficient as well as the exponent",
+            "label": "Theorem {number:I:theorem:area-coefficient-a06}: check the coefficient as well as the exponent",
             "explanation": "Write the area as a shape coefficient times length-squared and the entropy as an entropy-per-degree coefficient times the effective count. The original bound holds exactly when those coefficients and the correction product satisfy the stated inequality. The paper supplies a case where the factor-of-four scaling works while the bound still fails."
           }
         ],
@@ -664,12 +723,17 @@
         },
         "bridge": "A similar distinction appears when three proposed force strengths meet in a numerical model.",
         "diagram": "Two curves proportional to area, one below a marked bound and one above it; both display the same factor-of-four growth when radius doubles.",
-        "figures": []
+        "figures": [],
+        "targets": [
+          "I:equation:original-21",
+          "I:equation:original-22",
+          "I:equation:original-23",
+          "I:theorem:area-coefficient-a06"
+        ]
       },
       {
         "id": "I11",
         "title": "Three roads meeting on a map",
-        "source": "Paper I v2.0, section 7, pp. 7-8; equations (24)-(29), Theorem 7.1, audit A07.",
         "formula_ids": [
           24,
           25,
@@ -701,7 +765,7 @@
             "explanation": "The listed rate for the named proton-decay channel is 1.6 times 10-to-the-minus-36 per year, with a stated uncertainty. Rates and lifetimes can be related only after the process and conventions are fixed. The paper treats this as a reference anchor; it is not a fresh experimental result or proof that this decay occurs."
           },
           {
-            "label": "Equation (29), Theorem 7.1: the implemented strengths nearly meet",
+            "label": "Equation (29), Theorem {number:I:theorem:coupling-convergence-proxy}: the implemented strengths nearly meet",
             "explanation": "The difference between the largest and smallest of the three modeled couplings is less than one-thousandth at the chosen scale. That is a property of the executable proxy. The audit notes that its zero spread is built into the construction. Agreement with a target is useful for software consistency but does not derive a grand-unified theory."
           }
         ],
@@ -715,12 +779,20 @@
         },
         "bridge": "The next section asks whether layered corrections could also organize particle masses and matter asymmetry.",
         "diagram": "Three dotted paths meeting at a labeled target point, with an explicit caption Reference construction; beside it, independent measurement points left unconnected.",
-        "figures": []
+        "figures": [],
+        "targets": [
+          "I:equation:original-24",
+          "I:equation:original-25",
+          "I:equation:original-26",
+          "I:equation:original-27",
+          "I:equation:original-28",
+          "I:equation:original-29",
+          "I:theorem:coupling-convergence-proxy"
+        ]
       },
       {
         "id": "I12",
         "title": "Why the universe is not an empty reunion of matter and antimatter",
-        "source": "Paper I v2.0, section 8, pp. 8-9; equations (30)-(34), audit A07.",
         "formula_ids": [
           30,
           31,
@@ -761,12 +833,18 @@
         },
         "bridge": "Other proposed sectors concern matter and energy whose physical identities remain separate research questions.",
         "diagram": "A recipe card with ingredients on one side and a timed, quantified cooking process on the other; label required ingredients versus demonstrated mechanism.",
-        "figures": []
+        "figures": [],
+        "targets": [
+          "I:equation:original-30",
+          "I:equation:original-31",
+          "I:equation:original-32",
+          "I:equation:original-33",
+          "I:equation:original-34"
+        ]
       },
       {
         "id": "I13",
         "title": "Fainter connections and an invisible-sector sketch",
-        "source": "Paper I v2.0, section 9, p. 9; equations (35)-(37), audit A07.",
         "formula_ids": [
           35,
           36,
@@ -797,12 +875,16 @@
         },
         "bridge": "Before interpreting any observation physically, the probability accounting must work.",
         "diagram": "Baseline inverse-square curve plus a separately labeled correction multiplier; a second strip shows coupling factors 1, 1/2, 1/4, 1/8 for a chosen alpha.",
-        "figures": []
+        "figures": [],
+        "targets": [
+          "I:equation:original-35",
+          "I:equation:original-36",
+          "I:equation:original-37"
+        ]
       },
       {
         "id": "I14",
         "title": "The probability bucket that overflowed",
-        "source": "Paper I v2.0, section 9, p. 9; equations (38)-(39), audit A04. Repair developed in Paper III, section 5, IPT-005.",
         "formula_ids": [
           38,
           39
@@ -828,12 +910,16 @@
         },
         "bridge": "The same discipline is needed when layered corrections are proposed for gravity.",
         "diagram": "Bucket total at alpha 1/2: 1 + 1/2 + 1/4 + ... = 2; beside it a weighted-mixture bucket: 1/2 + 1/4 + ... = 1.",
-        "figures": []
+        "figures": [],
+        "targets": [
+          "I:equation:original-38",
+          "I:equation:original-39",
+          "III:claim:IPT-005"
+        ]
       },
       {
         "id": "I15",
         "title": "A gravity dial with progressively smaller adjustments",
-        "source": "Paper I v2.0, section 10, p. 10; equations (40)-(43), audit A07.",
         "formula_ids": [
           40,
           41,
@@ -869,12 +955,17 @@
         },
         "bridge": "The next formulas count information-like quantities, where names can be especially misleading.",
         "diagram": "A descending staircase that approaches a positive horizontal line rather than zero; label repeated reductions can have a nonzero limit.",
-        "figures": []
+        "figures": [],
+        "targets": [
+          "I:equation:original-40",
+          "I:equation:original-41",
+          "I:equation:original-42",
+          "I:equation:original-43"
+        ]
       },
       {
         "id": "I16",
         "title": "A score called dimension is not a new direction you can walk",
-        "source": "Paper I v2.0, section 10, p. 10; equations (44)-(45), audit A07. Compare Paper II, sections 4 and 8.",
         "formula_ids": [
           44,
           45
@@ -900,12 +991,15 @@
         },
         "bridge": "Observable signatures would need similarly precise definitions before they can test the framework.",
         "diagram": "Three separate gauges: recursion score 4.875; occupied rank an integer; physical spatial dimension requiring geometry. Do not connect them with equality signs.",
-        "figures": []
+        "figures": [],
+        "targets": [
+          "I:equation:original-44",
+          "I:equation:original-45"
+        ]
       },
       {
         "id": "I17",
         "title": "A fingerprint must be predicted before it identifies its owner",
-        "source": "Paper I v2.0, section 11, pp. 10-11; equations (46)-(50), audit A07.",
         "formula_ids": [
           46,
           47,
@@ -948,12 +1042,18 @@
         "diagram": "A simple spectral curve with points at frequency 1 and 8 and heights 1 and 4; label exact proxy ratio, constant correction assumed.",
         "figures": [
           "spectrum"
+        ],
+        "targets": [
+          "I:equation:original-46",
+          "I:equation:original-47",
+          "I:equation:original-48",
+          "I:equation:original-49",
+          "I:equation:original-50"
         ]
       },
       {
         "id": "I18",
         "title": "Five promises that must fit inside the same machine",
-        "source": "Paper I v2.0, conclusion, p. 14; equations (51)-(55).",
         "formula_ids": [
           51,
           52,
@@ -994,12 +1094,18 @@
         },
         "bridge": "One final appendix explains why certain infinite correction lists remain mathematically manageable.",
         "diagram": "Five requirement cards around a single model box; mark the restricted joint model with the specific satisfied requirements and leave unmodeled requirements visibly separate.",
-        "figures": []
+        "figures": [],
+        "targets": [
+          "I:equation:original-51",
+          "I:equation:original-52",
+          "I:equation:original-53",
+          "I:equation:original-54",
+          "I:equation:original-55"
+        ]
       },
       {
         "id": "I19",
         "title": "An infinite sum with a finite error budget",
-        "source": "Paper I v2.0, Appendix A, p. 14; equations (56)-(57), Theorem A.1. Validation in section 12, pp. 11-12; falsification in section 13, p. 13; Appendix B, pp. 14-15.",
         "formula_ids": [
           56,
           57
@@ -1008,18 +1114,18 @@
         "items": [
           {
             "label": "Equation (56): identify the correction series",
-            "explanation": "The expression is the same kind of weighted correction sum used for the couplings. Theorem A.1 assumes a common upper bound on the magnitude of the correction functions at the scale being considered. That assumption is essential. The conclusion concerns convergence of this series; it does not automatically prove a physical interpretation or validity of an integral elsewhere."
+            "explanation": "The expression is the same kind of weighted correction sum used for the couplings. Theorem {number:I:theorem:coupling-evolution-convergence} assumes a common upper bound on the magnitude of the correction functions at the scale being considered. That assumption is essential. The conclusion concerns convergence of this series; it does not automatically prove a physical interpretation or validity of an integral elsewhere."
           },
           {
             "label": "Equation (57): bound the total absolute correction",
             "explanation": "The total magnitude is no larger than M times alpha divided by one minus alpha. At alpha = 1/2, the ceiling is M. After ten weighted terms, the omitted absolute contribution is at most M/1024. This is a worst-case mathematical error bound under the stated assumptions, not an experimental uncertainty estimate."
           },
           {
-            "label": "Theorem A.1: what the proof actually buys",
+            "label": "Theorem {number:I:theorem:coupling-evolution-convergence}: what the proof actually buys",
             "explanation": "Absolute convergence means that the contributions remain controlled even before positive and negative cancellations are counted. That is stronger than merely seeing a plot settle down. It permits a justified finite approximation. It does not erase the need to check parameter ranges, numerical conditioning, scale consistency, or the physical meaning of the quantities being approximated."
           },
           {
-            "label": "Section 13 and Appendix B: let reality disagree",
+            "label": "Section {number:I:section:falsification-criteria} and Appendix {number:I:appendix:validation-boundary}: let reality disagree",
             "explanation": "A physical prediction needs a defined observable, parameter choices, uncertainty, and a rejection rule fixed before comparison with independent data. Otherwise almost any result can be explained afterward. The paper lists candidate tests involving couplings, proton decay, spectra, scaling, and information bounds. Turning those targets into precise predictions remains part of the research program."
           }
         ],
@@ -1035,6 +1141,12 @@
         "diagram": "A finite stack of ten weighted terms and a small shaded remainder labeled at most M/1024 when alpha=1/2.",
         "figures": [
           "geometric"
+        ],
+        "targets": [
+          "I:equation:original-56",
+          "I:equation:original-57",
+          "I:theorem:coupling-evolution-convergence",
+          "I:appendix:validation-boundary"
         ]
       }
     ],
@@ -1042,7 +1154,6 @@
       {
         "id": "II01",
         "title": "When a new picture is really the same picture",
-        "source": "Paper II v1.0, Sections 1-4, pp. 1-2; C01-C02. Paper I, Theorem 5.1 and equations (18)-(19).",
         "claim_ids": [
           "C01",
           "C02"
@@ -1068,12 +1179,15 @@
         },
         "bridge": "Once identity is defined, we can ask how different successors from one parent can be.",
         "diagram": "Three labeled pairs: same vector; sign-flipped vector with same ray; genuinely tilted direction with overlap strictly between zero and one.",
-        "figures": []
+        "figures": [],
+        "targets": [
+          "II:claim:C01",
+          "II:claim:C02"
+        ]
       },
       {
         "id": "II02",
         "title": "How different can siblings become?",
-        "source": "Paper II v1.0, Section 4, p. 2; C03-C04.",
         "claim_ids": [
           "C03",
           "C04"
@@ -1101,12 +1215,15 @@
         "diagram": "One central parent linked to four orthogonal coordinate directions; each link labeled minimum overlap 1/2 and squared budget 1/4.",
         "figures": [
           "budget"
+        ],
+        "targets": [
+          "II:claim:C03",
+          "II:claim:C04"
         ]
       },
       {
         "id": "II03",
         "title": "A piano can use more notes without growing a new room",
-        "source": "Paper II v1.0, Section 4, p. 2; C05. Compare Paper I, equation (45).",
         "claim_ids": [
           "C05"
         ],
@@ -1133,12 +1250,14 @@
         "diagram": "A four-key keyboard with cumulative highlighted independent directions labeled 1, 2, 3, 4, 4; separate small note: room dimensions unchanged.",
         "figures": [
           "span"
+        ],
+        "targets": [
+          "II:claim:C05"
         ]
       },
       {
         "id": "II04",
         "title": "A choir can change greatly while each singer changes slightly",
-        "source": "Paper II v1.0, Section 6, pp. 2-3; C06-C07.",
         "claim_ids": [
           "C06",
           "C07"
@@ -1160,22 +1279,26 @@
         ],
         "thought": {
           "prompt": "Does fitting two legal building blocks together prove they communicate?",
-          "answer": "No. Connections and interactions need their own rule. The next emergence experiment would have to specify coupling and compare it with uncoupled and randomized controls."
+          "answer": "No. Paper IV adds a steering rule and compares it with turning alone and changing the sign at random. The grid itself still does no steering."
         },
         "implication": {
           "status": "Added modeling rule",
-          "text": "The construction makes nested simulations possible and quantifies how modest local changes can create a striking collective difference. It supplies a disciplined route toward emergence experiments. The genuinely new collective behavior would have to be observed after interactions are introduced, rather than inserted by the definition of the combined system."
+          "text": "We can list the possibilities before we say how the parts influence each other. The later skaters are a separate example with a deliberately chosen link."
         },
         "bridge": "Even a complete present-day pattern may leave its history hidden.",
         "diagram": "Three bars labeled local amplitude 0.99, 100-part amplitude 0.366, 1,000-part amplitude 0.0000432; title: product-state comparison, not probabilities.",
         "figures": [
           "tensor"
+        ],
+        "targets": [
+          "II:claim:C06",
+          "II:claim:C07",
+          "IV:claim:RPD-006"
         ]
       },
       {
         "id": "II05",
         "title": "The same photograph can hide different journeys",
-        "source": "Paper II v1.0, Section 6, pp. 2-3; C08-C09.",
         "claim_ids": [
           "C08",
           "C09"
@@ -1203,12 +1326,16 @@
         "diagram": "A two-step plus/minus decision tree with four routes merging into three vector endpoints, followed by two ray classes.",
         "figures": [
           "histories"
+        ],
+        "targets": [
+          "II:claim:C08",
+          "II:claim:C09",
+          "IV:claim:RPD-002"
         ]
       },
       {
         "id": "II06",
         "title": "A bowl, a table, and a zoom lens",
-        "source": "Paper II v1.0, Section 8, p. 3; C10-C11. Paper I, equations (6) and (13).",
         "claim_ids": [
           "C10",
           "C11"
@@ -1236,12 +1363,15 @@
         "diagram": "Three panels: shrinking distances toward one point; projection onto a line of fixed points; scale change of a grid.",
         "figures": [
           "contraction"
+        ],
+        "targets": [
+          "II:claim:C10",
+          "II:claim:C11"
         ]
       },
       {
         "id": "II07",
         "title": "A library cannot fit unlimited independent books into a fixed budget",
-        "source": "Paper II v1.0, Section 8, p. 3; C12 and C15. Paper I, equations (7), (21), (41)-(45).",
         "claim_ids": [
           "C12",
           "C15"
@@ -1269,12 +1399,15 @@
         "diagram": "Nested shelves labeled dimensions 2, 4, 16, 256; capacity line after 16. Caption: requires independent accessibility at every level.",
         "figures": [
           "tower"
+        ],
+        "targets": [
+          "II:claim:C12",
+          "II:claim:C15"
         ]
       },
       {
         "id": "II08",
         "title": "When the dance changes and the choreographer changes too",
-        "source": "Paper II v1.0, Section 7, p. 3; C13-C14 and C16.",
         "claim_ids": [
           "C13",
           "C14",
@@ -1307,12 +1440,16 @@
         "diagram": "Two angle dials: law advances delta, state advances delta/2; beside them a separate rotate-everything diagram labeled coordinate change.",
         "figures": [
           "law_state"
+        ],
+        "targets": [
+          "II:claim:C13",
+          "II:claim:C14",
+          "II:claim:C16"
         ]
       },
       {
         "id": "II09",
         "title": "The carousel stays; every rider moves",
-        "source": "Paper II v1.0, Section 5, p. 2; C17-C18. Paper I, equation (18).",
         "claim_ids": [
           "C17",
           "C18"
@@ -1344,12 +1481,15 @@
         "diagram": "An eight-position circle with arrows advancing one eighth-turn; opposite points share a ray color; full collection outlined as unchanged.",
         "figures": [
           "circle"
+        ],
+        "targets": [
+          "II:claim:C17",
+          "II:claim:C18"
         ]
       },
       {
         "id": "II10",
         "title": "The recipe cannot cook itself",
-        "source": "Paper II v1.0, Sections 7-8, p. 3; C19-C20; interpretation in Section 11, p. 4.",
         "claim_ids": [
           "C19",
           "C20"
@@ -1375,12 +1515,15 @@
         },
         "bridge": "The final test is whether several individually sensible pieces can work in the same model.",
         "diagram": "Three separate boxes labeled description, evaluator, state; evaluator reads description and updates state; invariant meter below multiple distinct states.",
-        "figures": []
+        "figures": [],
+        "targets": [
+          "II:claim:C19",
+          "II:claim:C20"
+        ]
       },
       {
         "id": "II11",
         "title": "Several promises finally meet in one machine",
-        "source": "Paper II v1.0, Sections 9-12, pp. 3-5; C21. Paper III, Section 7, later extends this subsystem.",
         "claim_ids": [
           "C21"
         ],
@@ -1395,7 +1538,7 @@
             "explanation": "A projection leaves the encoded family fixed. A separately chosen operator H commutes with the restricted evolution, which gives conservation of its expectation by its own argument. Norm preservation alone would not prove that. This H is not identified as physical energy, and the projection is not the original scaled shift in equation (15). The distinctions are part of the result."
           },
           {
-            "label": "Sections 10-12: what the package establishes",
+            "label": "Evidence and open questions: what the package establishes",
             "explanation": "The paper supplies a restricted compatible mathematical example and recorded computational checks. Its {validation.passed} passing tests are shared repository statistics, not {validation.passed} physical discoveries. Entropy mapping, full scale compatibility, interactions that produce new collective organization, and empirical identification remain separate tasks. The next paper asks what different observations retain of this same subsystem."
           }
         ],
@@ -1409,14 +1552,16 @@
         },
         "bridge": "Paper III changes the window onto this moving structure and discovers three very different observational outcomes.",
         "diagram": "Two-coordinate pair embedded as four repeating samples, with three checks attached: moving circle, fixed projection, conserved chosen expectation.",
-        "figures": []
+        "figures": [],
+        "targets": [
+          "II:claim:C21"
+        ]
       }
     ],
     "III": [
       {
         "id": "III01",
         "title": "Can a shadow have a rule of its own?",
-        "source": "Paper III v1.0, Section 1, IPT-001, p. 1; Paper II, C08.",
         "claim_ids": [
           "IPT-001"
         ],
@@ -1451,12 +1596,14 @@
         "diagram": "Two different hidden states enter one observed node, then demand different next outputs. Beside it, a commuting square shows update-then-translate agreeing with translate-then-update when the condition holds.",
         "figures": [
           "intertwine"
+        ],
+        "targets": [
+          "III:claim:IPT-001"
         ]
       },
       {
         "id": "III02",
         "title": "A faithful copy must preserve the ruler too",
-        "source": "Paper III v1.0, Section 2, IPT-002, pp. 1-2; Paper I, Section 5, Theorem 5.1 and Equation (18).",
         "claim_ids": [
           "IPT-002"
         ],
@@ -1468,7 +1615,7 @@
           },
           {
             "label": "Normalization and translation can agree",
-            "explanation": "Equation (18) first makes a raw candidate and then restores its length to its parent's length. If the raw updates already translate consistently and L scales all lengths uniformly, the order does not matter: translating the normalized update gives the same answer as normalizing the translated raw update. The raw candidate and parent must remain nonzero. Successful novelty still needs the parallel and perpendicular components identified in Theorem 5.1."
+            "explanation": "Equation (18) first makes a raw candidate and then restores its length to its parent's length. If the raw updates already translate consistently and L scales all lengths uniformly, the order does not matter: translating the normalized update gives the same answer as normalizing the translated raw update. The raw candidate and parent must remain nonzero. Successful novelty still needs the parallel and perpendicular components identified in Theorem {number:I:theorem:strict-succession-a03}."
           },
           {
             "label": "The stretched-axis counterexample",
@@ -1489,12 +1636,14 @@
         },
         "bridge": "A different kind of translation changes the scale at which the same pattern is described.",
         "diagram": "Show one circle, a uniformly enlarged circle, and a vertically stretched ellipse. Label preserved relative geometry versus distorted geometry; identify the pictures as a geometric analogy.",
-        "figures": []
+        "figures": [],
+        "targets": [
+          "III:claim:IPT-002"
+        ]
       },
       {
         "id": "III03",
         "title": "Two knobs, one hidden ratio",
-        "source": "Paper III v1.0, Section 3, IPT-003, p. 2; Paper I, Equation (6).",
         "claim_ids": [
           "IPT-003"
         ],
@@ -1527,12 +1676,14 @@
         },
         "bridge": "Exact translations are powerful. Practical models also need a budget for small mistakes.",
         "diagram": "Plot dimensionless time horizontally and energy vertically. Mark (2,6) and (4,12) on the same ray labeled q=3. A separate note states amplitude changes by 2^D.",
-        "figures": []
+        "figures": [],
+        "targets": [
+          "III:claim:IPT-003"
+        ]
       },
       {
         "id": "III04",
         "title": "How a tiny mistake becomes a large one",
-        "source": "Paper III v1.0, Section 4, IPT-004, p. 2.",
         "claim_ids": [
           "IPT-004"
         ],
@@ -1565,12 +1716,14 @@
         },
         "bridge": "An observation model also needs its probabilities to remain valid at every step.",
         "diagram": "Three small error-envelope plots labeled K<1, K=1, and K>1, with illustrative envelopes generated directly from the stated bound and labeled mathematical examples.",
-        "figures": []
+        "figures": [],
+        "targets": [
+          "III:claim:IPT-004"
+        ]
       },
       {
         "id": "III05",
         "title": "The probability budget cannot spend 200 percent",
-        "source": "Paper III v1.0, Section 5, IPT-005, pp. 2-3; Paper I, Equations (4), (38), and (39).",
         "claim_ids": [
           "IPT-005"
         ],
@@ -1609,12 +1762,14 @@
         "diagram": "Compare probability bars 1 + 1/2 + 1/4 + ... = 2 against 1/2 + 1/4 + 1/8 + ... = 1. Add a negative-bar example labeled invalid despite total one.",
         "figures": [
           "channels"
+        ],
+        "targets": [
+          "III:claim:IPT-005"
         ]
       },
       {
         "id": "III06",
         "title": "One dance, three windows",
-        "source": "Paper III v1.0, Section 6, IPT-006, pp. 3-4; Paper II, Section 5, C18; Paper I, Equation (18).",
         "claim_ids": [
           "IPT-006"
         ],
@@ -1634,7 +1789,7 @@
           },
           {
             "label": "Window 3: identical now, different next",
-            "explanation": "Equal mixing with Z-conjugation makes the opposite Y states look identical: both become I/2. With the half-weight evolution, their next observations instead become opposite Z states. This violates Section 1's fiber condition. The current display alone cannot determine the next display, even though the hidden evolution is deterministic and the example has no numerical error."
+            "explanation": "Equal mixing with Z-conjugation makes the opposite Y states look identical: both become I/2. With the half-weight evolution, their next observations instead become opposite Z states. This violates IPT-001's fiber condition. The current display alone cannot determine the next display, even though the hidden evolution is deterministic and the example has no numerical error."
           },
           {
             "label": "Watching a dance differs from repeatedly disturbing it",
@@ -1653,17 +1808,20 @@
           "status": "Established in the model",
           "text": "This is the series' clearest change-of-perspective result: apparent stillness and the ability to predict the next observation can depend on which distinctions the observation retains. If a real measurement system obeyed this model, a static readout could coexist with underlying change, and a richer measurement could recover predictive information. Establishing such a physical application would require identifying and testing that system."
         },
-        "bridge": "The next step checks that this observation model fits the same larger subsystem used in the ontology paper.",
+        "bridge": "Keep the earlier height and the answer can change. Paper IV shows how, after we check this window on the larger system.",
         "diagram": "One underlying circular orbit feeds three panels: a smaller moving circle, a single constant center point, and two identical present observations with distinct next observations. Add separate one-shot radius 1/3 versus repeated-noise radii 1/3,1/9,1/27.",
         "figures": [
           "observers",
           "noise"
+        ],
+        "targets": [
+          "III:claim:IPT-006",
+          "IV:claim:RPD-002"
         ]
       },
       {
         "id": "III07",
         "title": "The same machine, with the observation window attached",
-        "source": "Paper III v1.0, Section 7, IPT-007, p. 4; Paper II, Section 9, C21.",
         "claim_ids": [
           "IPT-007"
         ],
@@ -1698,12 +1856,14 @@
         "diagram": "Show (x,y) mapping to (x,y,x,y)/sqrt(2), with the pair swap above and four-site roll below. Beside it list the verified compatible properties and the physical sectors not modeled.",
         "figures": [
           "embedding"
+        ],
+        "targets": [
+          "III:claim:IPT-007"
         ]
       },
       {
         "id": "III08",
         "title": "What survives a translation is a choice you must name",
-        "source": "Paper III v1.0, Section 8, IPT-008, pp. 4-5; Paper II, C19-C20.",
         "claim_ids": [
           "IPT-008"
         ],
@@ -1736,12 +1896,14 @@
         },
         "bridge": "The closing evidence section tells us which calculations were checked and what those checks can establish.",
         "diagram": "One state enters an observation map. A selected feature meter shows the same value on both sides, while a second feature meter changes. Label preservation as feature-specific.",
-        "figures": []
+        "figures": [],
+        "targets": [
+          "III:claim:IPT-008"
+        ]
       },
       {
         "id": "III09",
         "title": "From a checked model to a measured world",
-        "source": "Paper III v1.0, Section 9, p. 5; Paper I, Section 12, pp. 11-12; shared publication snapshot.",
         "claim_ids": [],
         "story": "Before opening a model railway to visitors, its builder checks the track, switch controls, timetable, and safety stops. Those checks can establish that the miniature system works as specified. They cannot show that an actual railway uses the same hidden mechanism. Research software has a similar role: it checks calculations, counterexamples, and bookkeeping while experiments must establish the connection to a real physical system.",
         "items": [
@@ -1751,7 +1913,7 @@
           },
           {
             "label": "The shared validation record",
-            "explanation": "All three source papers report {validation.passed} passing tests, {validation.skipped} skipped tests, {validation.warnings} warning(s), and {validation.coverage_percent} percent statement coverage across {validation.statements_formatted} active-core statements. These are repository-wide figures, not separate totals for each paper or counts of discoveries. A counterexample test can pass precisely because it correctly rejects an overbroad claim. This companion explains the reported snapshot; it does not claim a new repository test run."
+            "explanation": "All current papers report {validation.passed} passing tests, {validation.skipped} skipped tests, {validation.warnings} warning(s), and {validation.coverage_percent} percent statement coverage across {validation.statements_formatted} active-core statements. These are repository-wide figures, not separate totals for each paper or counts of discoveries. A counterexample test can pass precisely because it correctly rejects an overbroad claim. This companion explains the reported snapshot; it does not claim a new repository test run."
           },
           {
             "label": "What 100 percent coverage means",
@@ -1770,11 +1932,293 @@
           "status": "Established in the model",
           "text": "The current achievement is a connected set of explicit constructions, limitations, and reproducible computational checks. Its clearest results can already be examined as mathematics. The next physical achievement would be a specific measured system whose behavior is accurately constrained by one of these models, with the mapping and comparison made public. That is a concrete research target rather than a conclusion supplied by the test count."
         },
-        "bridge": "The companion's closing map gathers the established results, conditional possibilities, and unanswered questions in one place.",
+        "bridge": "What if our observer remembers a picture, shares one or steers the wheel? Each choice changes the question.",
         "diagram": "Three distinct columns: derivation checks the mathematical implication; software checks the implementation; experiment checks a physical mapping. Connect them without making one column substitute for another.",
+        "figures": [],
+        "targets": [
+          "III:section:evidence",
+          "I:section:executable-validation"
+        ]
+      }
+    ],
+    "IV": [
+      {
+        "id": "participation-records",
+        "title": "Does the camera change the ride?",
+        "targets": [
+          "IV:claim:RPD-001"
+        ],
+        "claim_ids": [
+          "RPD-001"
+        ],
+        "story": "Imagine three ways to find a wheel seat's height. Read a number in a computer. Ask a crowd to check many matching wheels. Or pull a lever that moves the seat every time you look.",
+        "items": [
+          {
+            "label": "Three different questions",
+            "explanation": "The computer gives the exact average. Each fresh group gives a noisy estimate. In the last model the lever gives just one of two signs and changes what can happen next."
+          }
+        ],
+        "thought": {
+          "prompt": "Two seats have the same height but are on opposite sides. What if the lever wipes out the side?",
+          "answer": "The next untouched heights could be opposite. After the lever, even a very long list of signs cannot tell those two starts apart."
+        },
+        "implication": {
+          "status": "Established in the model",
+          "text": "Before you ask what a record means, ask what making it did to the system."
+        },
         "figures": []
+      },
+      {
+        "id": "participation-memory",
+        "title": "Which way is the seat going?",
+        "targets": [
+          "IV:claim:RPD-002",
+          "IV:theorem:two-records",
+          "IV:equation:recurrence"
+        ],
+        "claim_ids": [
+          "RPD-002"
+        ],
+        "story": "You see a seat through a slit. It is halfway up. Is it climbing or falling? A friend hands you a picture taken one tick earlier.",
+        "items": [
+          {
+            "label": "A useful spare picture",
+            "explanation": "Our pretend wheel turns a known amount each tick. At half weight it turns a quarter of the way around in the height picture. The next height is the opposite of the previous height."
+          }
+        ],
+        "thought": {
+          "prompt": "The seat was at the top, then at the middle. Where next?",
+          "answer": "The bottom. If it had started at the bottom, the same middle picture would be followed by the top."
+        },
+        "implication": {
+          "status": "Established in the model",
+          "text": "Two exact heights can restore the missing side here. Unknown turns, noisy heights or a lever that disturbs the ride change the problem."
+        },
+        "figures": [
+          "height"
+        ],
+        "start_page": true
+      },
+      {
+        "id": "participation-prediction",
+        "title": "When two clues nearly agree",
+        "targets": [
+          "IV:claim:RPD-003",
+          "IV:section:memory"
+        ],
+        "claim_ids": [
+          "RPD-003"
+        ],
+        "story": "Close one eye. Move your head the width of a hair. Look again. The two views are different, but it is hard to judge how far away anything is.",
+        "items": [
+          {
+            "label": "Room for a mistake",
+            "explanation": "If our wheel barely turns, we subtract two nearly equal heights. Then we divide by a tiny number. A tiny reading error can turn into a big mistake about the hidden side."
+          }
+        ],
+        "thought": {
+          "prompt": "Can a poor map still give a good forecast?",
+          "answer": "Yes. A screen showing only zero predicts another zero perfectly. It tells us nothing about the rider."
+        },
+        "implication": {
+          "status": "Established in the model",
+          "text": "Finding a rule for the next reading can be easier than finding the whole state. One direction can stay hidden forever."
+        },
+        "figures": []
+      },
+      {
+        "id": "participation-sensors",
+        "title": "Two maps and a missing street",
+        "targets": [
+          "IV:claim:RPD-004"
+        ],
+        "claim_ids": [
+          "RPD-004"
+        ],
+        "story": "Your map shows Oak and Pine. Mine shows Pine and Lake. We line up Pine. Suddenly we can follow a route that neither map showed alone.",
+        "items": [
+          {
+            "label": "The shared street counts once",
+            "explanation": "Our two maps give three streets, not four. A second copy of your map might help us check a smudge. It still will not show Lake."
+          }
+        ],
+        "thought": {
+          "prompt": "One friend measures height. Another measures sideways position, but a quarter turn late. Do we have two clues?",
+          "answer": "Not necessarily. On our wheel the late sideways reading repeats the earlier height. The clocks matter."
+        },
+        "implication": {
+          "status": "Established in the model",
+          "text": "Shared readings help when they bring genuinely different information about the same moment, with matching labels."
+        },
+        "figures": []
+      },
+      {
+        "id": "participation-feedback",
+        "title": "A dancer who watches the floor",
+        "targets": [
+          "IV:claim:RPD-005"
+        ],
+        "claim_ids": [
+          "RPD-005"
+        ],
+        "story": "A dancer sees a mark on the floor. At one end she takes a slightly bigger turn. At the other she takes a smaller one. Everywhere between, she changes the turn smoothly.",
+        "items": [
+          {
+            "label": "Who chose the rule?",
+            "explanation": "We did. The rule reads height and chooses the next turn. We limit it so each step moves, without landing at the completely opposite reading."
+          }
+        ],
+        "thought": {
+          "prompt": "What if she switches abruptly between two allowed turns?",
+          "answer": "Each turn can be fine on its own, yet some landing spots may be skipped by every possible starting spot."
+        },
+        "implication": {
+          "status": "Added modeling rule",
+          "text": "The smooth rule in this example can reach every spot. That does not make every rule with safe steps a rule that can reach them all."
+        },
+        "figures": []
+      },
+      {
+        "id": "participation-interaction",
+        "title": "Catch up without stopping",
+        "targets": [
+          "IV:claim:RPD-006",
+          "IV:theorem:local-pair"
+        ],
+        "claim_ids": [
+          "RPD-006"
+        ],
+        "story": "Two skaters start close together. Each looks at where both are now. The trailing skater turns a little farther. The leader turns a little less. Both move at the same signal.",
+        "items": [
+          {
+            "label": "Mind the gap",
+            "explanation": "Watch the space between them shrink. It is the gap that settles down, not the skaters. We put that steering rule into the model."
+          }
+        ],
+        "thought": {
+          "prompt": "What if they start on opposite sides of the picture?",
+          "answer": "There the correction is zero. They can keep the same wide gap forever. The proof covers nearby starts only."
+        },
+        "implication": {
+          "status": "Established in the model",
+          "text": "A group can become better aligned while every member keeps changing. This example shows how a chosen link does it, not that alignment happens by itself."
+        },
+        "figures": [
+          "gap"
+        ],
+        "start_page": true
+      },
+      {
+        "id": "participation-heading",
+        "title": "The arrow between two arrows",
+        "targets": [
+          "IV:claim:RPD-007"
+        ],
+        "claim_ids": [
+          "RPD-007"
+        ],
+        "story": "Draw two arrows pointing almost the same way. Add them and keep only the direction. That middle arrow can be easier to follow than either skater.",
+        "items": [
+          {
+            "label": "The extra turns cancel",
+            "explanation": "One skater gains exactly what the other gives up. Their shared direction turns a steady amount even while the gap changes."
+          }
+        ],
+        "thought": {
+          "prompt": "Can you tell how far apart they are from that middle arrow?",
+          "answer": "No. Spread them equally to either side and the middle still points the same way. Exactly opposite arrows cancel, leaving no direction at all."
+        },
+        "implication": {
+          "status": "Established in the model",
+          "text": "A smaller picture can have a reliable rule of its own. Give the skaters different ordinary speeds and even a useful summary can stop predicting the gap."
+        },
+        "figures": []
+      },
+      {
+        "id": "participation-distance",
+        "title": "A ruler for patterns",
+        "targets": [
+          "IV:claim:RPD-008"
+        ],
+        "claim_ids": [
+          "RPD-008"
+        ],
+        "story": "Imagine two copies of an arrow drawn at different sizes. We want a ruler that compares their directions and ignores size. Our mathematical ruler also ignores a shared twist of all the parts of one arrow.",
+        "items": [
+          {
+            "label": "What counts as the same?",
+            "explanation": "In this game the whole family of copies is called a ray. The ruler says zero between copies. A blank arrow has no direction, so we cannot use it."
+          }
+        ],
+        "thought": {
+          "prompt": "Could you shorten the distance by measuring through a third ray?",
+          "answer": "No. The two legs together cannot be shorter than the direct distance. Paper IV shows why."
+        },
+        "implication": {
+          "status": "Established in the model",
+          "text": "A ruler for patterns tells us how different patterns are. It does not tell us how many directions there are in physical space."
+        },
+        "figures": []
+      },
+      {
+        "id": "participation-learning",
+        "title": "Hide the next picture",
+        "targets": [
+          "IV:claim:RPD-009"
+        ],
+        "claim_ids": [
+          "RPD-009"
+        ],
+        "story": "Give a friend several strips of wheel pictures. Let them find a rule. Then start the wheel somewhere new and cover the next picture with your hand.",
+        "items": [
+          {
+            "label": "A fair test",
+            "explanation": "Our little predictor gets the last two heights. No clock, no peek at the covered picture, no way to slow down the wheel. We score its guesses on new starts."
+          }
+        ],
+        "thought": {
+          "prompt": "What if we paint every picture black?",
+          "answer": "It gets a perfect score guessing black. But it has learned nothing about the moving seat."
+        },
+        "implication": {
+          "status": "Finite computation",
+          "text": "On the ideal strips, two heights beat one. With noisy readings the guesses still miss. That is a test of a small prediction rule, not a test for a mind."
+        },
+        "figures": []
+      },
+      {
+        "id": "participation-bits",
+        "title": "How much can a notebook hold?",
+        "targets": [
+          "IV:claim:RPD-010"
+        ],
+        "claim_ids": [
+          "RPD-010"
+        ],
+        "story": "You have eight little boxes. Each can hold a yes or a no. Spend them all on one careful height, or save two rough heights with four boxes each.",
+        "items": [
+          {
+            "label": "A choice about memory",
+            "explanation": "Four boxes give sixteen labels. Put those labels along a ruler. Two nearby heights can land on the same label, even when you have written it perfectly."
+          },
+          {
+            "label": "Which notebook did better?",
+            "explanation": "We tried both on the same wheel. At half weight, the rule using one height scored {single_error}. The rule using two rough heights scored about {pair_error}. Smaller is better: we squared each miss and took the average. Both notebooks held eight bits of readings, but the second rule itself needed more space."
+          }
+        ],
+        "thought": {
+          "prompt": "Could eight boxes give a different label to each of 257 seats?",
+          "answer": "No. There are only 256 possible patterns. Even with fewer seats, two could get the same label if you choose a poor rule."
+        },
+        "implication": {
+          "status": "Established in the model",
+          "text": "More detail about now cannot always replace a clue about before. A notebook limit is a choice in our model, not a law about the size of the universe."
+        },
+        "figures": [
+          "bits"
+        ],
+        "start_page": true
       }
     ]
-  },
-  "editions": {"revision": "2026-12-09", "versions": {"I": "2.0", "II": "1.0", "III": "1.0"}}
+  }
 }

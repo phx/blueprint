@@ -36,3 +36,12 @@ The July original now lives under paper/archive/2026-07-08. P11 stays deferred.
 | PUB-06 | C21 observation extension, reproducible experiments, rendering |
 | PUB-07 | Synchronization regressions, committed-tree hook and CI |
 | PUB-08 | Reader paths, citation, regeneration and inspection |
+
+## Recursive Participatory Dynamics
+
+RPD-P00 reproduce the existing series; P01 bind editions, references and reviews;
+P02 distinguish measurement and history; P03 combine access and add feedback;
+P04 check interactions and factors; P05 audit geometry, learning and bit limits;
+P06 freeze experiments and register claims; P07 write IV and review I-III;
+P08 extend TLDR; P09 test publication failures; P10 rebuild and inspect.
+See status.log for observed checkpoints. Physical identification remains open.

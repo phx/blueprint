@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Render the educational companion from its canonical structured manuscript.
 
-Run via tools/research_publication.py after the three papers have rendered.
+Run via tools/research_publication.py after the papers have rendered.
 The neighboring figures.py supplies precise vector diagrams. No network calls.
 """
 from __future__ import annotations
-import html, json, re, sys
+import html, json, os, re, sys
 from pathlib import Path
 from reportlab.pdfgen import canvas
 from reportlab.pdfbase import pdfmetrics
@@ -17,7 +17,8 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.platypus import (BaseDocTemplate, PageTemplate, Frame, Paragraph,
     Spacer, PageBreak, CondPageBreak, KeepTogether, Table, TableStyle, Flowable)
 from reportlab.platypus.tableofcontents import TableOfContents
-from figures import draw_diagram, CAPTIONS
+from urllib.parse import quote
+from figures import attach_examples, draw_diagram, CAPTIONS
 
 PW, PH = letter
 INK = colors.HexColor('#17334A')
@@ -102,7 +103,7 @@ class GuideDoc(BaseDocTemplate):
     def __init__(self,path,content):
         super().__init__(str(path),pagesize=letter,rightMargin=44,leftMargin=44,topMargin=45,bottomMargin=43,
                          title=content['editorial']['title'],author=content['editorial']['author'],
-                         subject='Illustrated plain-language companion to three mathematical research papers',
+                         subject='Illustrated plain-language companion to mathematical research papers',
                          pageCompression=1,allowSplitting=1)
         self.content=content; self.part_label='START HERE'; self.part_id='A'; self.nav_pages={}
         frame=Frame(44,43,524,704,id='normal',leftPadding=6,rightPadding=6,topPadding=5,bottomPadding=5)
@@ -118,15 +119,15 @@ class GuideDoc(BaseDocTemplate):
         c.drawString(49,739,'THE DIVINE BLUEPRINT  /  EXPLANATORY COMPANION')
         c.setFillColor(colors.white);c.setFont('GuideSans-Bold',49)
         c.drawString(46,661,'TLDR-ELI5')
-        c.setFont('GuideSans',20);c.drawString(49,619,'The rules. The motion. The window.')
+        c.setFont('GuideSans',20);c.drawString(49,619,'The rules. The motion. The observer.')
         st=ParagraphStyle('cover',fontName='GuideSans',fontSize=13,leading=20,textColor=colors.HexColor('#DCE9EF'))
-        pp=Paragraph('A visual, step-by-step guide to all three papers.<br/>Every original formula. Clear pictures. Consequences you can follow.',st)
+        pp=Paragraph(f'A visual guide to {len(self.content["sources"])} research drafts.<br/>Every original formula. Clear pictures. Consequences you can follow.',st)
         _,hh=pp.wrap(490,200);pp.drawOn(c,49,566-hh)
-        lines=[('01','THE PROPOSED RULES','What the formulas actually promise.',colors.HexColor('#70CDD1')),
-               ('02','PERSISTENCE THROUGH CHANGE','How a whole can stay while its states move.',colors.HexColor('#BAA8E4')),
-               ('03','THE OBSERVER\'S WINDOW','What a translation keeps, hides, or loses.',colors.HexColor('#EDC488'))]
-        for i,(n,title,desc,col) in enumerate(lines):
-            yy=430-i*82
+        palette=['#70CDD1','#BAA8E4','#EDC488']
+        for i,part in enumerate(ed['parts']):
+            n,title,desc=f'{i+1:02d}',part['subtitle'].upper(),part['title']
+            col=colors.HexColor(palette[i%len(palette)])
+            yy=455-i*245/max(1,len(ed['parts'])-1)
             c.setFillColor(col);c.setFont('GuideSans-Bold',23);c.drawString(49,yy,n)
             c.setFont('GuideSans-Bold',10);c.drawString(94,yy+4,title)
             c.setFillColor(colors.HexColor('#DCE9EF'));c.setFont('GuideSans',9.3);c.drawString(94,yy-15,desc)
@@ -134,7 +135,7 @@ class GuideDoc(BaseDocTemplate):
         c.setFillColor(colors.white);c.setFont('GuideSans',11);c.drawString(49,153,'Companion to the research of')
         c.setFont('GuideSans-Bold',16);c.drawString(49,128,'James Robert (Jamey) Austin')
         c.setFillColor(colors.HexColor('#BED1DD'));c.setFont('GuideSans',9)
-        c.drawString(49,88,'Based on Paper I v2.0, Paper II v1.0, and Paper III v1.0')
+        c.drawString(49,88,'  |  '.join(e['edition'] for e in self.content['sources']))
         c.drawString(49,68,ed['version']+'  |  '+ed['date'])
         c.drawString(49,48,'Prepared with AI assistance for author review. Research explanations, not new measurements.')
         c.restoreState()
@@ -146,7 +147,7 @@ class GuideDoc(BaseDocTemplate):
         c.setFont('GuideSans-Bold',8);c.drawString(50,PH-29,'TLDR-ELI5')
         c.setFont('GuideSans',8);c.setFillColor(MUTED);c.drawRightString(PW-50,PH-29,self.part_label)
         c.setStrokeColor(colors.HexColor('#DAE3E8'));c.setLineWidth(.4);c.line(50,33,PW-50,33)
-        c.setFont('GuideSans',7.5);c.drawString(50,20,'Explanatory companion v1.0  |  Source editions: 2026-12-09')
+        c.setFont('GuideSans',7.5);c.drawString(50,20,self.content['editorial']['version']+'  |  '+self.content['editorial']['date'])
         c.setFont('GuideSans-Bold',8.5);c.drawRightString(PW-50,20,str(doc.page))
         c.restoreState()
 
@@ -173,11 +174,14 @@ STATUS_MAP={'Established in the model':'MODEL RESULT','Conditional physical poss
             'Added modeling rule':'ADDED RULE','Interpretation':'INTERPRETATION'}
 
 def add_scene(story,scene,part,figure_count):
-    key=scene['id'];num=re.sub(r'^([IV]+)(\d+)$',r'\1.\2',key)
-    story.append(CondPageBreak(220))
+    key=scene['id'];num=scene['display']
+    if scene.get('start_page'):
+        story.append(PageBreak())
+    else:
+        story.append(CondPageBreak(220))
     story.append(heading(num+'  '+scene['title'],key,1))
     story.append(p(scene['source'],'source'))
-    col=PART_COLORS[part]
+    col=PART_COLORS.get(part,TEAL)
     story+=panel('PICTURE THIS',scene['story'],col,GRAY)
     for item in scene['items']:
         label=rich(item['label']);txt=rich(item['explanation'])
@@ -208,7 +212,7 @@ def build_story(content):
     for note in ed['reading'][3:]:
         story.append(p(note['title'],'h3'));story.append(p(note['text']))
     story.append(KeepTogether([Diagram('evidence',174),p('A proof, a physical test, and an application answer different questions. The arrows mark extra work, not automatic progress.','caption')]))
-    story.append(p('This guide explains the supplied December 9, 2026 editions. It adds teaching examples and diagrams, not a new physical experiment or a new repository test run. Standard mathematical ideas are used alongside the papers\' particular constructions; no claim of scientific priority is made.','small'))
+    story.append(p('This guide explains the current editions. It adds teaching examples and diagrams, not a new physical experiment or a new repository test run. Standard mathematical ideas are used alongside the papers\' particular constructions; no claim of scientific priority is made.','small'))
     story.append(PageBreak())
     story.append(heading('Reading map','contents',0,('A','READING MAP')))
     story.append(p('Click a chapter title or use the PDF bookmarks. The formula index at the back provides another route through the same material.','small'))
@@ -217,22 +221,23 @@ def build_story(content):
     story.append(toc)
     for idx,part in enumerate(ed['parts']):
         pid=part['id'];story.append(PageBreak())
-        story.append(p('PART '+pid,'eyebrow'))
+        story.append(p('PART '+str(idx+1),'eyebrow'))
         story.append(heading(part['title'],'part_'+pid,0,(pid,'PAPER '+pid+'  /  '+part['subtitle'].split(',')[0].upper())))
         story.append(p(part['subtitle'],'h3'));story.append(p(part['text']))
         story.append(p(part['source'],'source'))
         for sc in content['parts'][pid]:add_scene(story,sc,pid,fig_count)
     story.append(PageBreak())
-    story.append(p('PART IV','eyebrow'))
-    story.append(heading('The possibilities, with their conditions attached','part_IV',0,('IV','CONSEQUENCES AND NEXT QUESTIONS')))
+    final=ed['closing']
+    story.append(p('PART '+final,'eyebrow'))
+    story.append(heading('The possibilities, with their conditions attached','part_consequences',0,('closing','CONSEQUENCES AND NEXT QUESTIONS')))
     story.append(p('The most exciting implications become clearer when we name the bridge between a model and a world. These chapters collect the strongest results, the possible physical payoffs, and the next questions worth asking.'))
-    for sc in ed['ending']:add_scene(story,sc,'IV',fig_count)
+    for sc in ed['ending']:add_scene(story,sc,'closing',fig_count)
 
     story.append(PageBreak())
     story.append(heading('Appendix A. The numbers behind the pictures','numbers',0,('A','REFERENCE DESK')))
     story.append(p('These are worked consequences of specified mathematical choices. They are not new measurements of nature. Each row names the condition that makes the number true.'))
     rows=[
-      ['A boundary that grows','Double the edge length at fixed shape: area x4; volume x8.','I (21)-(23), Th. 6.1'],
+      ['A boundary that grows','Double the edge length at fixed shape: area x4; volume x8.','I (21)-(23), A06'],
       ['A diminishing tail','At half weight, after the first 10 weighted terms, the remaining tail is at most M/1024.','I (56)-(57)'],
       ['Suppression with depth','At alpha = 1/2, the first two suppression factors multiply to 8/15, about 0.533.','I (41)-(42)'],
       ['A number called dimension','With alpha = 1/2 and N = 3, the proxy in (45) equals 4.875. It is not a measured spatial dimension.','I (44)-(45)'],
@@ -252,7 +257,7 @@ def build_story(content):
     story.append(p('The software snapshot reported by the source papers','h3'))
     v=content['validation']
     story.append(simple_table(['Measure','Reported value','Scope'],[
-        ['Passing tests',str(v['passed']),'One repository-wide suite, shared by all three source papers.'],
+        ['Passing tests',str(v['passed']),'One repository-wide suite, shared by the research papers.'],
         ['Skipped / expected failures',str(v['skipped'])+' / '+str(v['xfailed']),'As printed in the current source editions.'],
         ['Active-core statements',format(v['statements'],','),'The declared active-core coverage scope.'],
         ['Missed / statement coverage',str(v['missed'])+' / '+format(v['coverage_percent'],'.2f')+'%','Execution coverage, not a percentage of nature explained.'],
@@ -278,20 +283,20 @@ def build_story(content):
             rows.append([str(num),desc,sc['id']])
     data=[[p('Equation','tablehead'),p('Plain-language topic','tablehead'),p('Guide chapter','tablehead')]]
     for num,desc,key in rows:
-        dkey=re.sub(r'^([IV]+)(\d+)$',r'\1.\2',key)
+        dkey=next(sc['display'] for sc in content['parts']['I'] if sc['id']==key)
         data.append([p(num,'table'),p(desc,'table'),Paragraph('<link href="#'+key+'" color="#087F8C">'+dkey+'</link>',S['table'])])
     t=Table(data,colWidths=[64,344,104],repeatRows=1)
     t.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),INK),('ROWBACKGROUNDS',(0,1),(-1,-1),[colors.white,GRAY]),('VALIGN',(0,0),(-1,-1),'TOP'),('LEFTPADDING',(0,0),(-1,-1),8),('RIGHTPADDING',(0,0),(-1,-1),8),('TOPPADDING',(0,0),(-1,-1),3.5),('BOTTOMPADDING',(0,0),(-1,-1),3.5)]))
     story.append(t)
     story.append(PageBreak());story.append(p('Named results and extension claims','h2'))
-    story.append(p('Named results in the foundation','h3'))
-    story.append(p('Theorem 4.1: I.08. Theorem 4.2 and its tail bound: I.08. Theorem 5.1 and Corollary 5.2: I.09. Theorem 6.1: I.10. Theorem 7.1: I.11. Theorem A.1: I.19.'))
+    story.append(p('Named results in the series','h3'))
+    story.append(p('; '.join(content['named'])))
     story.append(p('The extension claims','h3'))
     crow=[]
-    for part in ('II','III'):
+    for part in list(content['parts'])[1:]:
         for sc in content['parts'][part]:
             ids=', '.join(sc.get('claim_ids',[])) or 'Reproduction'
-            crow.append([ids,sc['title'],re.sub(r'^([IV]+)(\d+)$',r'\1.\2',sc['id'])])
+            crow.append([ids,sc['title'],sc['display']])
     story.append(simple_table(['Source identifiers','Topic','Guide chapter'],crow,[117,311,84],compact=True))
 
     story.append(PageBreak())
@@ -303,9 +308,9 @@ def build_story(content):
     story.append(heading('References and provenance','references',0,('A','REFERENCES AND PROVENANCE')))
     refs=[(f'R{i}', entry['reference'], None)
           for i, entry in enumerate(content['sources'], 1)] + [
-      ('R4','CERN. The Standard Model. Institutional overview used for the background distinction between established particle physics and questions about gravity, dark matter, antimatter, and mass patterns. Accessed December 9, 2026.','https://home.cern/science/physics/standard-model'),
-      ('R5','John Watrous. The Theory of Quantum Information. Cambridge University Press, 2018. Author-hosted material, especially chapters 2, 3, and 5. Background for channels, distances, and entropy; also cited by the source papers.','https://cs.uwaterloo.ca/~watrous/TQI/'),
-      ('R6','Raphael Bousso. The Holographic Principle. Reviews of Modern Physics 74, 825-874 (2002); arXiv:hep-th/0203101. Background for why a physical entropy bound requires a specified geometric setting.','https://arxiv.org/abs/hep-th/0203101')]
+      ('CERN','CERN. The Standard Model. Institutional overview used for the background distinction between established particle physics and questions about gravity, dark matter, antimatter, and mass patterns. Accessed December 9, 2026.','https://home.cern/science/physics/standard-model'),
+      ('Watrous','John Watrous. The Theory of Quantum Information. Cambridge University Press, 2018. Author-hosted material, especially chapters 2, 3, and 5. Background for channels, distances, and entropy; also cited by the source papers.','https://cs.uwaterloo.ca/~watrous/TQI/'),
+      ('Bousso','Raphael Bousso. The Holographic Principle. Reviews of Modern Physics 74, 825-874 (2002); arXiv:hep-th/0203101. Background for why a physical entropy bound requires a specified geometric setting.','https://arxiv.org/abs/hep-th/0203101')]
     for key,text,url in refs:
         story.append(p('['+key+'] '+text))
         if url:story.append(Paragraph('<link href="'+url+'" color="#087F8C">'+html.escape(url)+'</link>',S['small']))
@@ -322,11 +327,11 @@ def write_markdown(content,path):
         '> Generated from [guide.json](../../paper/tldr-eli5/guide.json). See the [illustrated PDF](TLDR-ELI5.pdf) for diagrams and navigation.','',
         '## Abstract','',ed['abstract'],'']
     for note in ed['reading']:out+=['### '+note['title'],'',note['text'],'']
-    allparts=[(pp['id'],pp['title'],content['parts'][pp['id']]) for pp in ed['parts']]+[('IV','Consequences and next questions',ed['ending'])]
+    allparts=[(str(i),pp['title'],content['parts'][pp['id']]) for i,pp in enumerate(ed['parts'],1)]+[(ed['closing'],'Consequences and next questions',ed['ending'])]
     for pid,title,scenes in allparts:
         out+=['# Part '+pid+'. '+title,'']
         for sc in scenes:
-            out+=['## '+sc['id']+'. '+sc['title'],'','**Source:** '+sc['source'],'','### Picture this','',sc['story'],'']
+            out+=['## '+sc['display']+'  '+sc['title'],'','**Source:** '+sc['source'],'','### Picture this','',sc['story'],'']
             for it in sc['items']:out+=['### '+it['label'],'',it['explanation'],'']
             for kind in sc.get('figures',[]):out+=['**Figure:** '+CAPTIONS[kind],'']
             out+=['### Thought experiment','',sc['thought']['prompt'],'',sc['thought']['answer'],'','### What this could mean - '+sc['implication']['status'],'',sc['implication']['text'],'',sc.get('bridge',''),'']
@@ -334,7 +339,7 @@ def write_markdown(content,path):
     for term,definition in ed['glossary']:out+=['**'+term+':** '+definition,'']
     out+=['# Source editions','']
     for source in content['sources']:
-        out += [f"- [{source['label']}]({source['filename']}): SHA-256 "+source['sha256']]
+        out += [f"- [{source['label']}]({quote(source['filename'])}): SHA-256 "+source['sha256']]
     out+=['','# Source validation snapshot','','```json',json.dumps(content['validation'],indent=2),'```','',
         'The PDF includes the complete formula index, worked-number table, and references. This readable export preserves all explanatory scenes.','']
     path.write_text(norm('\n'.join(out)),encoding='utf-8')
@@ -344,6 +349,8 @@ def main():
     register_fonts()
     S=styles()
     content=json.load(sys.stdin.buffer)
+    os.environ["SOURCE_DATE_EPOCH"] = content["source_date_epoch"]
+    attach_examples(content['examples'])
     paths=content["outputs"]
     v=content['validation'];TOKENS.update({'{validation.'+key+'}':val for key,val in v.items()})
     TOKENS['{validation.statements_formatted}']=format(v['statements'],',')
@@ -351,7 +358,7 @@ def main():
     def canvas_maker(*args,**kw):
         kw['invariant']=1
         return canvas.Canvas(*args,**kw)
-    doc.multiBuild(story,canvasmaker=canvas_maker)
+    doc.multiBuild(story,canvasmaker=canvas_maker,maxPasses=6)
     write_markdown(content,Path(paths["reader"]))
     chapters=sum(map(len,content["parts"].values()))+len(content["editorial"]["ending"])
     report={'pages':doc.page,'figures':count,'chapters':chapters,'nav_pages':doc.nav_pages,

@@ -8,7 +8,7 @@ March image (pdfTeX 1.40.26, Computer Modern, no package update),
 and Poppler tools. Use the macOS Intel binaries or Rosetta for Pandoc.
 Install commands are in the [workflow](../.github/workflows/research-publication.yml).
 There is no separate bibliography executable: the foundation keeps its source
-bibliography and the two extensions cite [shared records](shared/references.json)
+bibliography and the extensions cite [shared records](shared/references.json)
 with the ref token. Authored Markdown uses the double-braced validation token once.
 Generated readers live at the same depth, so relative evidence links work
 in both. Use the readers for local links. UTC, a fixed source epoch, omitted
@@ -58,7 +58,7 @@ SHA-256 values encoded as sorted indented JSON with final LF. The test
 digest covers node names and files, the validation digest covers the
 tested inputs (including manuscripts read by tests), and publication
 also covers rendering, the remaining sources and the result. Only the
-two managed blocks are normalized. Both commands rerun even for print-only
+managed validation and series blocks are normalized. Both commands rerun even for print-only
 changes. The completion marker lists all generated outputs except itself;
 mixed files are hashed in full. Time, base commit and dirty state stay local.
 A hash detects drift, not malicious forgery. Clean CI rebuilds the evidence.
@@ -73,3 +73,27 @@ trees, not working files. Deletions skip; tags must peel to commits.
 Local hooks can be bypassed. Configure research-publication as a required
 check on protected branches separately. The workflow cannot block an
 initial push.
+
+## References and review
+
+[Inventory](papers.json) orders current research drafts by ordinal; hidden
+and archived rows and alternate formats do not add papers. TLDR is a separate
+companion. A new paper must have an editorial part and complete claim coverage.
+Original relation IDs I:equation:original-N are locked by the transcription test.
+Markdown declarations such as `{{section:memory}}` use manuscript order.
+Use `{{target:IV:section:memory}}` for cross-paper references. Guide targets
+are current unless explicitly pinned as archival links. The July archive has
+its own hash checks. Do not reuse retired IDs. Splits require migrating
+callers and editorial review. Poppler confirms named destinations and pages
+before the companion is laid out. See [generated targets](../data/publication/references.json).
+
+[Review](review.json) binds the scientific inputs, evidence, paper text and
+edition identities to all scenes, figures, tables and overview text. The
+scope is deliberately conservative. Validation displays, layout-generated
+numbers, the review itself and administrative logs are excluded from impact
+hashes, not from overall build verification. A stale report requires reading
+the affected material and recording reasons and corrected fingerprints;
+neither sync nor check approves changes. Local ignored AGENTS.md governs
+work practices, not a reproducible input present in clean checkouts.
+The [participation replay](../experiments/participation_run.py) is checked
+before pytest. Preserve the v1 artifacts when introducing a different model.

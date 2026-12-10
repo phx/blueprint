@@ -1,7 +1,7 @@
 {
-  "pages": 71,
-  "figures": 19,
-  "chapters": 42,
+  "pages": 80,
+  "figures": 22,
+  "chapters": 52,
   "nav_pages": {
     "abstract": 2,
     "compass": 3,
@@ -49,33 +49,54 @@
     "III08": 57,
     "III09": 58,
     "part_IV": 60,
-    "IV01": 60,
-    "IV02": 61,
-    "IV03": 62,
-    "numbers": 64,
-    "formula_index": 66,
-    "glossary": 69,
-    "references": 71
+    "participation-records": 60,
+    "participation-memory": 61,
+    "participation-prediction": 62,
+    "participation-sensors": 62,
+    "participation-feedback": 63,
+    "participation-interaction": 64,
+    "participation-heading": 65,
+    "participation-distance": 65,
+    "participation-learning": 66,
+    "participation-bits": 67,
+    "part_consequences": 68,
+    "end-01": 68,
+    "end-02": 69,
+    "end-03": 70,
+    "numbers": 72,
+    "formula_index": 74,
+    "glossary": 78,
+    "references": 80
   },
-  "snapshot_id": "11373e70bce3f033530628ec6964c6ec1a18b165bea6f2cce3acd54f57e02909",
+  "snapshot_id": "4677a3875c5127abcc63cb40154d7289f1889f0006aa2e0ad8f0dab90e37fd43",
   "sources": [
     {
-      "filename": "THE_DIVINE_BLUEPRINT.pdf",
+      "edition": "Paper I v2.0",
+      "filename": "01. The Divine Blueprint.pdf",
       "label": "Paper I",
-      "reference": "James Robert Austin via The Elohim Network. The Divine Blueprint. Paper I v2.0, research draft, 2026-12-09. 15 pages. THE_DIVINE_BLUEPRINT.pdf.",
-      "sha256": "4b51a58fd068c179372eb2321cfd1304d45cfb9ca1f9e20aa9a78ae995e3fffc"
+      "reference": "James Robert Austin via The Elohim Network. The Divine Blueprint. Paper I v2.0, research draft, 2026-12-09. 15 pages. 01. The Divine Blueprint.pdf.",
+      "sha256": "32e135aaf4d76df8f95fdc1a26e6edda39005549700709611d886d38fee73e49"
     },
     {
-      "filename": "RECURSIVE_GENERATIVE_ONTOLOGY.pdf",
+      "edition": "Paper II v1.0",
+      "filename": "02. Recursive Generative Ontology.pdf",
       "label": "Paper II",
-      "reference": "James Robert Austin via The Elohim Network. Recursive Generative Ontology. Paper II v1.0, research draft, 2026-12-09. 5 pages. RECURSIVE_GENERATIVE_ONTOLOGY.pdf.",
-      "sha256": "273e7f1dbf8c2cdee18f18b9423a6e2947ea9f3764ea616ec8ad5f72c9480a49"
+      "reference": "James Robert Austin via The Elohim Network. Recursive Generative Ontology. Paper II v1.0, research draft, 2026-12-09. 5 pages. 02. Recursive Generative Ontology.pdf.",
+      "sha256": "24a21760640178871bf50ad10740a750657641dac2390b5280caeaa377b5d183"
     },
     {
-      "filename": "INVARIANT_PRESERVING_TRANSLATION.pdf",
+      "edition": "Paper III v1.0",
+      "filename": "03. Invariant-Preserving Translation.pdf",
       "label": "Paper III",
-      "reference": "James Robert Austin via The Elohim Network. Invariant-Preserving Translation. Paper III v1.0, research draft, 2026-12-09. 5 pages. INVARIANT_PRESERVING_TRANSLATION.pdf.",
-      "sha256": "08c76696462c1fc08323f5a83ad9e83ca3eedf48f47a5b4b1291f212e9842390"
+      "reference": "James Robert Austin via The Elohim Network. Invariant-Preserving Translation. Paper III v1.0, research draft, 2026-12-09. 5 pages. 03. Invariant-Preserving Translation.pdf.",
+      "sha256": "7b11c7c8e57f5a550f64733754acf54b42cf83706baff061f6c12f1ba0894720"
+    },
+    {
+      "edition": "Paper IV v1.0",
+      "filename": "04. Recursive Participatory Dynamics.pdf",
+      "label": "Paper IV",
+      "reference": "James Robert Austin via The Elohim Network. Recursive Participatory Dynamics. Paper IV v1.0, research draft, 2026-12-09. 6 pages. 04. Recursive Participatory Dynamics.pdf.",
+      "sha256": "55c8d04531d6d3490cab3557db276155f28eae4ecdd1f65e6b9207b0e69f4799"
     }
   ]
 }

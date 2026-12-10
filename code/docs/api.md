@@ -55,3 +55,10 @@ linear readouts. `core.translation.observed_update` applies it to dynamics;
 residual family. `cyclic_observation` is the one-shift mixture; only on
 the swap sector is it also the infinite geometric sum. For domains and
 negative controls see [Paper III](../../docs/papers/INVARIANT_PRESERVING_TRANSLATION.md).
+
+### Participation
+
+`core.participation` separates ideal records, fresh ensembles and selective
+paths. Use `causal(previous, present, alpha)` for a known turn, `access` for
+finite linear models, and `pair` for simultaneous full-feature control.
+Check both statuses before advancing. See [Paper IV](../../paper/recursive-participatory-dynamics/manuscript.md).

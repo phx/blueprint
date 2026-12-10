@@ -7,7 +7,22 @@
     "pdf": "docs/papers/TLDR-ELI5.pdf",
     "reader": "docs/papers/TLDR-ELI5.md",
     "compatibility": "TLDR-ELI5.pdf",
-    "navigation": "docs/papers/TLDR-ELI5.build.json"
+    "navigation": "docs/papers/TLDR-ELI5.build.json",
+    "id": "guide",
+    "kind": "explanatory_companion",
+    "current": true,
+    "status": "explanatory draft",
+    "version": "1.1",
+    "format": "json",
+    "renderer": "paper/tldr-eli5/build_guide.py",
+    "assets": "paper/tldr-eli5/",
+    "depends_on": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "bundle": "docs/papers/TLDR-ELI5-source.zip"
   },
   "papers": [
     {
@@ -17,10 +32,16 @@
       "status": "research draft",
       "source": "paper/THE_DIVINE_BLUEPRINT.tex",
       "format": "latex",
-      "pdf": "docs/papers/THE_DIVINE_BLUEPRINT.pdf",
-      "compatibility": "THE_DIVINE_BLUEPRINT.pdf",
+      "pdf": "docs/papers/01. The Divine Blueprint.pdf",
+      "compatibility": "01. The Divine Blueprint.pdf",
       "claims": "A01-A07",
-      "depends_on": []
+      "depends_on": [],
+      "kind": "research",
+      "current": true,
+      "ordinal": 1,
+      "renderer": "paper/render_blueprint_pdf.py",
+      "experiment": "extension-v1",
+      "question": "Which original relations need extra assumptions?"
     },
     {
       "id": "II",
@@ -29,13 +50,19 @@
       "status": "research draft",
       "source": "paper/recursive-generative-ontology/manuscript.md",
       "format": "markdown",
-      "pdf": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.pdf",
-      "compatibility": "RECURSIVE_GENERATIVE_ONTOLOGY.pdf",
+      "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
+      "compatibility": "02. Recursive Generative Ontology.pdf",
       "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
       "claims": "C01-C21",
       "depends_on": [
         "I"
-      ]
+      ],
+      "kind": "research",
+      "current": true,
+      "ordinal": 2,
+      "renderer": "paper/render_blueprint_pdf.py",
+      "experiment": "extension-v1",
+      "question": "When can succession continue, even as rules change?"
     },
     {
       "id": "III",
@@ -44,14 +71,50 @@
       "status": "research draft",
       "source": "paper/invariant-preserving-translation/manuscript.md",
       "format": "markdown",
-      "pdf": "docs/papers/INVARIANT_PRESERVING_TRANSLATION.pdf",
-      "compatibility": "INVARIANT_PRESERVING_TRANSLATION.pdf",
+      "pdf": "docs/papers/03. Invariant-Preserving Translation.pdf",
+      "compatibility": "03. Invariant-Preserving Translation.pdf",
       "reader": "docs/papers/INVARIANT_PRESERVING_TRANSLATION.md",
       "claims": "IPT-001 to IPT-008",
       "depends_on": [
         "I",
         "II"
-      ]
+      ],
+      "kind": "research",
+      "current": true,
+      "ordinal": 3,
+      "renderer": "paper/render_blueprint_pdf.py",
+      "experiment": "translation-v1",
+      "question": "What survives a change of scale or observation?"
+    },
+    {
+      "id": "IV",
+      "title": "Recursive Participatory Dynamics",
+      "version": "1.0",
+      "status": "research draft",
+      "source": "paper/recursive-participatory-dynamics/manuscript.md",
+      "format": "markdown",
+      "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+      "claims": "RPD-001 to RPD-010",
+      "depends_on": [
+        "I",
+        "II",
+        "III"
+      ],
+      "kind": "research",
+      "current": true,
+      "ordinal": 4,
+      "compatibility": "04. Recursive Participatory Dynamics.pdf",
+      "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
+      "renderer": "paper/render_blueprint_pdf.py",
+      "experiment": "participation-v1",
+      "question": "When can memory restore prediction, or interaction align two moving states?"
     }
-  ]
+  ],
+  "archive": {
+    "I@2026-07-08": "paper/archive/2026-07-08/THE_DIVINE_BLUEPRINT.pdf"
+  },
+  "references": "data/publication/references.json",
+  "review": "paper/review.json",
+  "validation": "data/publication/validation.json",
+  "registry": "data/extension_claims.json"
 }

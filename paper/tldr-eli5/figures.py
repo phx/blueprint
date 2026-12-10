@@ -434,3 +434,40 @@ CAPTIONS.update({
     'tower': 'If every matrix coordinate becomes an independently accessible next-level state, the state counts square and their maximum entropies double. A common budget of ln(16) fits levels 0-2 here. Matrix dimensions alone do not establish that physical accessibility or impose that entropy budget.',
 })
 _DRAWERS.update({'budget':_budget,'tensor':_tensor,'contraction':_contraction,'tower':_tower})
+
+
+def attach_examples(data):
+    """Read the staged participation-v1 traces, not a second simulation."""
+    def heights(c):
+        _line(c,28,80,479,80,GRAY)
+        _text(c,28,151,'IDEAL HEIGHT   /   ONE QUARTER OF A TURN EACH TICK',10,NAVY,True)
+        for i,v in enumerate(data['history']):
+            x=62+94*i
+            _line(c,x,80,x,80+55*v,TEAL,4)
+            _dot(c,x,80+55*v,5,PURPLE)
+            _text(c,x,80+55*v+(9 if v>0 else -15),f'{v:+.1f}',10,NAVY,True,'center')
+            _text(c,x,6,'tick '+str(i),9,GRAY,align='center')
+
+    def gap(c):
+        _text(c,22,149,'HOW FAR APART?   /   GAP IN RADIANS',10,NAVY,True)
+        for i,v in enumerate(data['pair']):
+            x=46+82*i
+            _line(c,x,31,x,31+220*v,TEAL,13)
+            _text(c,x,40+220*v,f'{v:.3f}',9,NAVY,True,'center')
+            _text(c,x,10,'step '+str(i),9,GRAY,align='center')
+        _line(c,19,31,483,31,GRAY)
+
+    def bits(c):
+        for y,groups in [(119,1),(49,2)]:
+            for j in range(8):
+                _box(c,28+j*57,y,48,27,PALE_TEAL if groups==1 or j<4 else PALE_PURPLE)
+                _text(c,52+j*57,y+9,'0 or 1',9,NAVY,True,'center')
+        _text(c,252,97,'One height: 256 labels',10,NAVY,True,'center')
+        _text(c,138,26,'Earlier: 16 labels',10,TEAL,True,'center')
+        _text(c,366,26,'Now: 16 labels',10,PURPLE,True,'center')
+
+    _DRAWERS.update(height=heights, gap=gap, bits=bits)
+    CAPTIONS.update(
+        height='Saved half-weight readings. Each height is the negative of the one two ticks earlier. These are averages, not five signs from one specimen.',
+        gap='Saved nearby pair, starting gap pi/8 and gain 1/8. The skaters move at every step. Exactly opposite starts would not close the gap.',
+        bits='Eight logical bits either way. Different heights may share a label. This picture does not include space for the prediction rule.')

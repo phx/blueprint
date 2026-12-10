@@ -1,5 +1,5 @@
 {
-  "revision": "series-v1",
+  "revision": "series-v2",
   "scope": "Research series. July source statements and counterexamples retain original statuses. See owning paper for qualified revisions.",
   "claims": [
     {
@@ -23,7 +23,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "I",
-      "source_revision": "2026-07-08"
+      "source_revision": "2026-07-08",
+      "section_id": "unified-field-equation"
     },
     {
       "claim_id": "A02",
@@ -47,7 +48,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "I",
-      "source_revision": "2026-07-08"
+      "source_revision": "2026-07-08",
+      "section_id": "unified-field-equation"
     },
     {
       "claim_id": "A03",
@@ -71,7 +73,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "I",
-      "source_revision": "2026-07-08"
+      "source_revision": "2026-07-08",
+      "section_id": "generative-operator"
     },
     {
       "claim_id": "A04",
@@ -95,7 +98,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "I",
-      "source_revision": "2026-07-08"
+      "source_revision": "2026-07-08",
+      "section_id": "dark-sector-and-quantum-measurement"
     },
     {
       "claim_id": "A05",
@@ -117,7 +121,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "I",
-      "source_revision": "2026-07-08"
+      "source_revision": "2026-07-08",
+      "section_id": "unified-field-equation"
     },
     {
       "claim_id": "A06",
@@ -141,7 +146,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "I",
-      "source_revision": "2026-07-08"
+      "source_revision": "2026-07-08",
+      "section_id": "fractal-holographic-structure"
     },
     {
       "claim_id": "A07",
@@ -169,7 +175,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "I",
-      "source_revision": "2026-07-08"
+      "source_revision": "2026-07-08",
+      "section_id": "couplings-and-grand-unification"
     },
     {
       "claim_id": "C01",
@@ -192,7 +199,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "II",
-      "source_revision": "II v1.0"
+      "source_revision": "II v1.0",
+      "section_id": "succession"
     },
     {
       "claim_id": "C02",
@@ -216,7 +224,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "II",
-      "source_revision": "II v1.0"
+      "source_revision": "II v1.0",
+      "section_id": "examples"
     },
     {
       "claim_id": "C03",
@@ -240,7 +249,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "II",
-      "source_revision": "II v1.0"
+      "source_revision": "II v1.0",
+      "section_id": "examples"
     },
     {
       "claim_id": "C04",
@@ -264,7 +274,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "II",
-      "source_revision": "II v1.0"
+      "source_revision": "II v1.0",
+      "section_id": "examples"
     },
     {
       "claim_id": "C05",
@@ -288,7 +299,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "II",
-      "source_revision": "II v1.0"
+      "source_revision": "II v1.0",
+      "section_id": "examples"
     },
     {
       "claim_id": "C06",
@@ -310,7 +322,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "II",
-      "source_revision": "II v1.0"
+      "source_revision": "II v1.0",
+      "section_id": "composition"
     },
     {
       "claim_id": "C07",
@@ -335,7 +348,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "II",
-      "source_revision": "II v1.0"
+      "source_revision": "II v1.0",
+      "section_id": "composition"
     },
     {
       "claim_id": "C08",
@@ -357,7 +371,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "II",
-      "source_revision": "II v1.0"
+      "source_revision": "II v1.0",
+      "section_id": "composition"
     },
     {
       "claim_id": "C09",
@@ -381,7 +396,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "II",
-      "source_revision": "II v1.0"
+      "source_revision": "II v1.0",
+      "section_id": "composition"
     },
     {
       "claim_id": "C10",
@@ -403,7 +419,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "II",
-      "source_revision": "II v1.0"
+      "source_revision": "II v1.0",
+      "section_id": "stability"
     },
     {
       "claim_id": "C11",
@@ -425,7 +442,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "II",
-      "source_revision": "II v1.0"
+      "source_revision": "II v1.0",
+      "section_id": "stability"
     },
     {
       "claim_id": "C12",
@@ -451,7 +469,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "II",
-      "source_revision": "II v1.0"
+      "source_revision": "II v1.0",
+      "section_id": "stability"
     },
     {
       "claim_id": "C13",
@@ -475,7 +494,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "II",
-      "source_revision": "II v1.0"
+      "source_revision": "II v1.0",
+      "section_id": "laws"
     },
     {
       "claim_id": "C14",
@@ -499,7 +519,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "II",
-      "source_revision": "II v1.0"
+      "source_revision": "II v1.0",
+      "section_id": "laws"
     },
     {
       "claim_id": "C15",
@@ -524,7 +545,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "II",
-      "source_revision": "II v1.0"
+      "source_revision": "II v1.0",
+      "section_id": "stability"
     },
     {
       "claim_id": "C16",
@@ -548,7 +570,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "II",
-      "source_revision": "II v1.0"
+      "source_revision": "II v1.0",
+      "section_id": "laws"
     },
     {
       "claim_id": "C17",
@@ -572,7 +595,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "II",
-      "source_revision": "II v1.0"
+      "source_revision": "II v1.0",
+      "section_id": "circle"
     },
     {
       "claim_id": "C18",
@@ -598,7 +622,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "II",
-      "source_revision": "II v1.0"
+      "source_revision": "II v1.0",
+      "section_id": "circle"
     },
     {
       "claim_id": "C19",
@@ -622,7 +647,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "II",
-      "source_revision": "II v1.0"
+      "source_revision": "II v1.0",
+      "section_id": "laws"
     },
     {
       "claim_id": "C20",
@@ -646,7 +672,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "II",
-      "source_revision": "II v1.0"
+      "source_revision": "II v1.0",
+      "section_id": "laws"
     },
     {
       "claim_id": "C21",
@@ -671,7 +698,8 @@
       ],
       "evidence_revision": "extension-v1",
       "owning_paper": "II",
-      "source_revision": "II v1.0"
+      "source_revision": "II v1.0",
+      "section_id": "joint"
     },
     {
       "claim_id": "Q01",
@@ -679,7 +707,7 @@
       "origin": "conversation_construction",
       "source_locator": "Handoff section 1 and C21",
       "domain": "Not specified by the finite models",
-      "limitations": "No independently specified mechanism and empirical test",
+      "limitations": "RPD-006 and RPD-007 design a local effect. Emergence beyond the imposed rule and physical identification remain open.",
       "dependencies": [
         "C21"
       ],
@@ -765,7 +793,7 @@
       "claim_id": "IPT-001",
       "owning_paper": "III",
       "source_revision": "III v1.0",
-      "source_locator": "Section 1",
+      "source_locator": "III:section:fiber",
       "statement": "Autonomy on an image is equivalent to fiber consistency",
       "origin": "translation_extension",
       "domain": "Self-maps on declared domains; kernel test only for linear systems",
@@ -784,13 +812,14 @@
         "code/tests/test_translation.py::test_ipt001_fibers"
       ],
       "evidence_revision": "translation-v1",
-      "experiment_artifacts": []
+      "experiment_artifacts": [],
+      "section_id": "fiber"
     },
     {
       "claim_id": "IPT-002",
       "owning_paper": "III",
       "source_revision": "III v1.0",
-      "source_locator": "Section 2",
+      "source_locator": "III:section:geometry",
       "statement": "Scaled isometries transport strict normalized updates",
       "origin": "translation_extension",
       "domain": "Nonzero raw maps intertwining on a closed domain",
@@ -810,13 +839,14 @@
         "code/tests/test_translation.py::test_ipt002_normalization"
       ],
       "evidence_revision": "translation-v1",
-      "experiment_artifacts": []
+      "experiment_artifacts": [],
+      "section_id": "geometry"
     },
     {
       "claim_id": "IPT-003",
       "owning_paper": "III",
       "source_revision": "III v1.0",
-      "source_locator": "Section 3",
+      "source_locator": "III:section:scale",
       "statement": "Joint scaling has a dimensionless orbit coordinate",
       "origin": "translation_extension",
       "domain": "Positive times, energies and reference units; differentiability for Euler",
@@ -835,13 +865,14 @@
         "code/tests/test_translation.py::test_ipt003_scale"
       ],
       "evidence_revision": "translation-v1",
-      "experiment_artifacts": []
+      "experiment_artifacts": [],
+      "section_id": "scale"
     },
     {
       "claim_id": "IPT-004",
       "owning_paper": "III",
       "source_revision": "III v1.0",
-      "source_locator": "Section 4",
+      "source_locator": "III:section:approximation",
       "statement": "Geometric bound on accumulated error",
       "origin": "translation_extension",
       "domain": "Uniform one-step defect and Lipschitz bound on comparison orbit",
@@ -860,13 +891,14 @@
         "code/tests/test_translation.py::test_ipt004_residual"
       ],
       "evidence_revision": "translation-v1",
-      "experiment_artifacts": []
+      "experiment_artifacts": [],
+      "section_id": "approximation"
     },
     {
       "claim_id": "IPT-005",
       "owning_paper": "III",
       "source_revision": "III v1.0",
-      "source_locator": "Section 5",
+      "source_locator": "III:section:channels",
       "statement": "Geometric CPTP mixture with explicit residual-weight channel",
       "origin": "translation_extension",
       "domain": "Finite-dimensional channels and 0 < alpha < 1",
@@ -887,13 +919,14 @@
       "evidence_revision": "translation-v1",
       "experiment_artifacts": [
         "artifacts/translation-v1/manifest.json"
-      ]
+      ],
+      "section_id": "channels"
     },
     {
       "claim_id": "IPT-006",
       "owning_paper": "III",
       "source_revision": "III v1.0",
-      "source_locator": "Section 6",
+      "source_locator": "III:section:windows",
       "statement": "Covariant observation has radius k; iterated noise k^n",
       "origin": "translation_extension",
       "domain": "Swap circle and matched weights",
@@ -916,13 +949,14 @@
       "evidence_revision": "translation-v1",
       "experiment_artifacts": [
         "artifacts/translation-v1/manifest.json"
-      ]
+      ],
+      "section_id": "windows"
     },
     {
       "claim_id": "IPT-007",
       "owning_paper": "III",
       "source_revision": "III v1.0",
-      "source_locator": "Section 7",
+      "source_locator": "III:section:joint",
       "statement": "Observation preserves C21 subsystem and chosen H expectation",
       "origin": "translation_extension",
       "domain": "Four-sample cyclic roll on period-two sector; zero gradient",
@@ -945,13 +979,14 @@
       "evidence_revision": "translation-v1",
       "experiment_artifacts": [
         "artifacts/translation-v1/manifest.json"
-      ]
+      ],
+      "section_id": "joint"
     },
     {
       "claim_id": "IPT-008",
       "owning_paper": "III",
       "source_revision": "III v1.0",
-      "source_locator": "Section 8",
+      "source_locator": "III:section:meaning",
       "statement": "X expectation survives the chosen representation",
       "origin": "translation_extension",
       "domain": "Explicit observable on pair states",
@@ -973,7 +1008,317 @@
       "evidence_revision": "translation-v1",
       "experiment_artifacts": [
         "artifacts/translation-v1/manifest.json"
-      ]
+      ],
+      "section_id": "meaning"
+    },
+    {
+      "claim_id": "RPD-001",
+      "origin": "added_model",
+      "section_id": "records",
+      "source_locator": "IV:section:records",
+      "statement": "Fresh expectations preserve the ideal mean; sequential Z erases the initial Y sign",
+      "domain": "Independent preparations or a specified projective instrument before U",
+      "limitations": "No single-specimen recovery; zero probability gives no conditional state",
+      "dependencies": [
+        "A04",
+        "C21",
+        "IPT-005",
+        "IPT-006"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/recursive-participatory-dynamics/manuscript.md",
+      "implementation_path": "code/core/participation.py",
+      "test_ids": [
+        "code/tests/test_participation.py::test_instrument"
+      ],
+      "evidence_revision": "participation-v1",
+      "experiment_artifacts": [
+        "artifacts/participation-v1/manifest.json",
+        "artifacts/participation-v1/data.json"
+      ],
+      "owning_paper": "IV",
+      "source_revision": "1.0"
+    },
+    {
+      "claim_id": "RPD-002",
+      "origin": "added_model",
+      "section_id": "memory",
+      "source_locator": "IV:section:memory",
+      "statement": "Two consecutive ideal Z means recover the ray and predict the next mean",
+      "domain": "Known constant circle rotation, 0 < alpha < 1",
+      "limitations": "Poor conditioning near endpoints; no X or global phase",
+      "dependencies": [
+        "C18",
+        "IPT-006",
+        "IPT-007",
+        "RPD-001"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/recursive-participatory-dynamics/manuscript.md",
+      "implementation_path": "code/core/participation.py",
+      "test_ids": [
+        "code/tests/test_participation.py::test_history"
+      ],
+      "evidence_revision": "participation-v1",
+      "experiment_artifacts": [
+        "artifacts/participation-v1/manifest.json",
+        "artifacts/participation-v1/data.json"
+      ],
+      "owning_paper": "IV",
+      "source_revision": "1.0"
+    },
+    {
+      "claim_id": "RPD-003",
+      "origin": "standard_result",
+      "section_id": "prediction",
+      "source_locator": "IV:section:prediction",
+      "statement": "Next-output factorization iff history kernel is contained in next-output kernel",
+      "domain": "Known finite linear dynamics after known offset removal",
+      "limitations": "No unknown-law or generic nonlinear identification",
+      "dependencies": [
+        "C08",
+        "IPT-001",
+        "RPD-002"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/recursive-participatory-dynamics/manuscript.md",
+      "implementation_path": "code/core/participation.py",
+      "test_ids": [
+        "code/tests/test_participation.py::test_access"
+      ],
+      "evidence_revision": "participation-v1",
+      "experiment_artifacts": [
+        "artifacts/participation-v1/manifest.json",
+        "artifacts/participation-v1/data.json"
+      ],
+      "owning_paper": "IV",
+      "source_revision": "1.0"
+    },
+    {
+      "claim_id": "RPD-004",
+      "origin": "added_model",
+      "section_id": "sensors",
+      "source_locator": "IV:section:sensors",
+      "statement": "Stacked synchronized access gains exactly the nonoverlapping row dimensions",
+      "domain": "Aligned observer coordinates and clocks, common initial state",
+      "limitations": "Duplicate or delayed rows may add no rank",
+      "dependencies": [
+        "RPD-003"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/recursive-participatory-dynamics/manuscript.md",
+      "implementation_path": "code/core/participation.py",
+      "test_ids": [
+        "code/tests/test_participation.py::test_collective"
+      ],
+      "evidence_revision": "participation-v1",
+      "experiment_artifacts": [
+        "artifacts/participation-v1/manifest.json",
+        "artifacts/participation-v1/data.json"
+      ],
+      "owning_paper": "IV",
+      "source_revision": "1.0"
+    },
+    {
+      "claim_id": "RPD-005",
+      "origin": "added_model",
+      "section_id": "feedback",
+      "source_locator": "IV:section:feedback",
+      "statement": "Smooth bounded turns preserve strict succession and give an onto ray lift",
+      "domain": "Ideal Z, strict quadrant bounds, twice absolute gain below one",
+      "limitations": "Discontinuous selector misses a ray; not a fixed quantum channel",
+      "dependencies": [
+        "A03",
+        "C17",
+        "C18",
+        "C21",
+        "RPD-001"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/recursive-participatory-dynamics/manuscript.md",
+      "implementation_path": "code/core/participation.py",
+      "test_ids": [
+        "code/tests/test_participation.py::test_feedback"
+      ],
+      "evidence_revision": "participation-v1",
+      "experiment_artifacts": [
+        "artifacts/participation-v1/manifest.json",
+        "artifacts/participation-v1/data.json"
+      ],
+      "owning_paper": "IV",
+      "source_revision": "1.0"
+    },
+    {
+      "claim_id": "RPD-006",
+      "origin": "added_model",
+      "section_id": "interaction",
+      "source_locator": "IV:section:interaction",
+      "statement": "Synchronous pair contracts local separation while moving strictly",
+      "domain": "Full quadratures, equal base, acute turn bounds, sector below pi/4 and gain in (0,1/4]",
+      "limitations": "Antiphase persists; raw diffusive alternative cancels",
+      "dependencies": [
+        "C06",
+        "C21",
+        "RPD-005"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/recursive-participatory-dynamics/manuscript.md",
+      "implementation_path": "code/core/participation.py",
+      "test_ids": [
+        "code/tests/test_participation.py::test_interaction"
+      ],
+      "evidence_revision": "participation-v1",
+      "experiment_artifacts": [
+        "artifacts/participation-v1/manifest.json",
+        "artifacts/participation-v1/data.json"
+      ],
+      "owning_paper": "IV",
+      "source_revision": "1.0"
+    },
+    {
+      "claim_id": "RPD-007",
+      "origin": "added_model",
+      "section_id": "heading",
+      "source_locator": "IV:section:heading",
+      "statement": "Normalized heading factors locally; phase product factors globally",
+      "domain": "Equal-base synchronous circle pair; noncancellation on local sector",
+      "limitations": "Heterogeneous turns break closure of product and radius",
+      "dependencies": [
+        "IPT-001",
+        "RPD-006"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/recursive-participatory-dynamics/manuscript.md",
+      "implementation_path": "code/core/participation.py",
+      "test_ids": [
+        "code/tests/test_participation.py::test_factor"
+      ],
+      "evidence_revision": "participation-v1",
+      "experiment_artifacts": [
+        "artifacts/participation-v1/manifest.json",
+        "artifacts/participation-v1/data.json"
+      ],
+      "owning_paper": "IV",
+      "source_revision": "1.0"
+    },
+    {
+      "claim_id": "RPD-008",
+      "origin": "standard_result",
+      "section_id": "distance",
+      "source_locator": "IV:section:distance",
+      "statement": "Angular distance is a metric on complex rays",
+      "domain": "Nonzero finite complex vectors modulo nonzero scalars",
+      "limitations": "Pseudometric on raw vectors; no spatial interpretation",
+      "dependencies": [
+        "C01",
+        "C09",
+        "IPT-002"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/recursive-participatory-dynamics/manuscript.md",
+      "implementation_path": "code/core/participation.py",
+      "test_ids": [
+        "code/tests/test_participation.py::test_distance"
+      ],
+      "evidence_revision": "participation-v1",
+      "experiment_artifacts": [
+        "artifacts/participation-v1/manifest.json",
+        "artifacts/participation-v1/data.json"
+      ],
+      "owning_paper": "IV",
+      "source_revision": "1.0"
+    },
+    {
+      "claim_id": "RPD-009",
+      "origin": "added_model",
+      "section_id": "learning",
+      "source_locator": "IV:section:learning",
+      "statement": "Full-rank noiseless two-lag least squares recovers the recurrence",
+      "domain": "Exogenous fixed circle, held-out trajectories",
+      "limitations": "No generalization guarantee under noise or control",
+      "dependencies": [
+        "RPD-002",
+        "RPD-003"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/recursive-participatory-dynamics/manuscript.md",
+      "implementation_path": "code/core/participation.py",
+      "test_ids": [
+        "code/tests/test_participation.py::test_prediction"
+      ],
+      "evidence_revision": "participation-v1",
+      "experiment_artifacts": [
+        "artifacts/participation-v1/manifest.json",
+        "artifacts/participation-v1/data.json"
+      ],
+      "owning_paper": "IV",
+      "source_revision": "1.0"
+    },
+    {
+      "claim_id": "RPD-010",
+      "origin": "added_model",
+      "section_id": "bits",
+      "source_locator": "IV:section:bits",
+      "statement": "Quantization propagates a bounded error through causal recovery",
+      "domain": "1 to 24 logical bits per in-range scalar with nearest-level encoding",
+      "limitations": "Capacity does not prevent collisions or imply an area law",
+      "dependencies": [
+        "C12",
+        "RPD-002"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/recursive-participatory-dynamics/manuscript.md",
+      "implementation_path": "code/core/participation.py",
+      "test_ids": [
+        "code/tests/test_participation.py::test_memory"
+      ],
+      "evidence_revision": "participation-v1",
+      "experiment_artifacts": [
+        "artifacts/participation-v1/manifest.json",
+        "artifacts/participation-v1/data.json"
+      ],
+      "owning_paper": "IV",
+      "source_revision": "1.0"
     }
   ]
 }

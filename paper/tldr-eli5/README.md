@@ -20,7 +20,12 @@ from the staged build. Companion-only edits invalidate publication freshness;
 they do not change the scientific test inputs. The page map is for navigation,
 not evidence of a physical result. Review source locators, worked examples and
 claims whenever the papers change, even if the version numbers have not changed.
-Update `editions` only after checking a new edition against the explanations.
+Review the scientific dependencies in [the ledger](../review.json) before
+changing any review fingerprint. The [source ZIP](../../docs/papers/TLDR-ELI5-source.zip)
+contains these sources, fonts, licenses, pins, inventory, review and the exact
+resolved input. From the extracted root with the pinned environment, create
+`docs/papers/` and run `python paper/tldr-eli5/build_guide.py < resolved.json`
+to inspect that edition. This replay is not a publication update.
 
 ## Import reference
 
