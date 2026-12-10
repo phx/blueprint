@@ -3,11 +3,11 @@
     "title": "TLDR-ELI5",
     "subtitle": "A visual field guide to The Divine Blueprint research series",
     "author": "Companion to the research of James Robert (Jamey) Austin",
-    "abstract": "Imagine a carousel whose shape stays the same while every rider moves. Now place three windows around it. Through one, you see the motion. Through another, every moment looks identical. Through the third, the same picture can be followed by two different pictures. These are the central ideas of this research series: persistent structure, genuine change, and the information a description keeps or loses. This companion walks through every numbered relation in the foundation paper and the constructions in the later papers. It uses stories, diagrams, small calculations, and thought experiments. You do not need calculus. You need only a willingness to ask what a rule promises, what it actually does, and what would be required for nature to use it.",
+    "abstract": "Imagine a carousel whose shape stays the same while every rider moves. Now place three windows around it. Through one, you see the motion. Through another, every moment looks identical. Through the third, the same picture can be followed by two different pictures. These are the central ideas of this research series: persistent structure, genuine change, and the information a description keeps or loses. This companion walks through every numbered relation in the foundation paper and the constructions in the later papers. It uses stories, diagrams, small calculations, and thought experiments. You do not need calculus. You need only a willingness to ask what a rule promises, what it actually does, and what would be required for nature to use it. Now see how much of the picture we can erase and still get the right answer.",
     "reading": [
       {
         "title": "The journey",
-        "text": "Start with a rule. Make it run. Watch through a narrow window. Then keep a second picture and see what you can predict. What happens when the one watching can also steer?"
+        "text": "Start with a rule. Make it run. Watch through a narrow window. Then keep a second picture and see what you can predict. What happens when the one watching can also steer? Finally, make the message smaller. Can it still tell us what happens next?"
       },
       {
         "title": "How to read the references",
@@ -27,7 +27,7 @@
       },
       {
         "title": "Choose your route",
-        "text": "For the shortest story, read the opening of each part, the carousel chapter {scene:II09}, the three-windows chapter {scene:III06}, and the final implications. For the complete explanation, read in order. For a particular formula, use the index. The glossary translates recurring words such as state, operator, overlap, channel, and invariant."
+        "text": "For the shortest story, read the opening of each part, the carousel chapter {scene:II09}, the three-windows chapter {scene:III06}, the clock puzzle {scene:closure-dials}, and the final implications. For the complete explanation, read in order. For a particular formula, use the index. The glossary translates recurring words such as state, operator, overlap, channel, and invariant."
       }
     ],
     "parts": [
@@ -50,6 +50,11 @@
         "id": "IV",
         "title": "What changes when we remember?",
         "text": "You see a seat halfway up a Ferris wheel. Is it going up or coming down? We will try a second picture, a second observer and a rule that lets the rider change the next turn. One small wheel lets us ask three very different questions."
+      },
+      {
+        "id": "V",
+        "title": "What can we afford to forget?",
+        "text": "An eight-stop wheel clicks ahead one notch. You can send a friend a short message before you leave. How little can you tell them and still let them call every flash of a lamp on the wheel?"
       }
     ],
     "ending": [
@@ -73,6 +78,10 @@
           {
             "label": "A translation can preserve the answer to one question and damage another",
             "explanation": "The channel preserves the chosen X expectation while changing other features. Think of keeping every road connection while discarding exact distances. Whether a translation is good depends on the task. For an engineering model, the next step would be to name the required feature, prove its preservation, and measure how much other information may be lost."
+          },
+          {
+            "label": "One answer can hide two futures",
+            "explanation": "The wheel gives the same warning at stops 1 and 2. Two clicks later the lamps disagree. A short message needs a test that lasts as long as its job."
           }
         ],
         "thought": {
@@ -89,7 +98,8 @@
         "targets": [
           "II:claim:C09",
           "III:claim:IPT-006",
-          "IV:claim:RPD-007"
+          "IV:claim:RPD-007",
+          "V:claim:ROC-007"
         ]
       },
       {
@@ -149,7 +159,7 @@
           },
           {
             "label": "A productive next experiment",
-            "explanation": "Paper IV now compares nearby skaters with and without steering and with a random choice of steering sign. We designed the rule to shrink the gap. A stronger test of emergence would look for an effect we did not build in. If an independently specified pattern survives that comparison, there is a new result to explain. This is a way to investigate emergence without declaring that every composed object has already emerged spontaneously."
+            "explanation": "We designed the skaters' steering and picked the clock speeds to try. Could a learner choose its own views from past readings alone and still predict well on new data? Our fixed list of clocks does not answer that question."
           }
         ],
         "thought": {
@@ -165,7 +175,8 @@
         "figures": [],
         "targets": [
           "II:section:questions",
-          "IV:table:scope"
+          "IV:table:scope",
+          "V:claim:ROC-011"
         ]
       }
     ],
@@ -335,12 +346,32 @@
         "How strongly small reading errors can affect an answer."
       ],
       [
-        "Ray",
-        "Nonzero vectors treated as the same when they differ by one nonzero multiplier."
-      ],
-      [
         "Bit",
         "One choice between two labels, such as yes and no."
+      ],
+      [
+        "Task",
+        "The exact question to answer: the next flash, every flash, or the whole position?"
+      ],
+      [
+        "Quotient",
+        "A smaller description that treats members of each chosen group as one."
+      ],
+      [
+        "Closure",
+        "Here, keeping enough distinctions to update the description and answer the same question again."
+      ],
+      [
+        "Causal history",
+        "The readings available up to now. No peeking at tomorrow."
+      ],
+      [
+        "GCD",
+        "Greatest common divisor. The biggest whole number that divides every number on a list evenly."
+      ],
+      [
+        "Codebook",
+        "A list of allowed possibilities, such as thirty equally spaced positions."
       ]
     ]
   },
@@ -2030,7 +2061,8 @@
         "id": "participation-sensors",
         "title": "Two maps and a missing street",
         "targets": [
-          "IV:claim:RPD-004"
+          "IV:claim:RPD-004",
+          "V:claim:ROC-002"
         ],
         "claim_ids": [
           "RPD-004"
@@ -2050,7 +2082,8 @@
           "status": "Established in the model",
           "text": "Shared readings help when they bring genuinely different information about the same moment, with matching labels."
         },
-        "figures": []
+        "figures": [],
+        "bridge": "Now suppose we send only a short note about the two maps. A useful street can disappear from the note even though it was on the maps."
       },
       {
         "id": "participation-feedback",
@@ -2216,6 +2249,331 @@
         },
         "figures": [
           "bits"
+        ],
+        "start_page": true
+      }
+    ],
+    "V": [
+      {
+        "id": "closure-question",
+        "title": "A pencil test for forgetting",
+        "claim_ids": [
+          "ROC-001",
+          "ROC-002"
+        ],
+        "targets": [
+          "V:claim:ROC-001",
+          "V:claim:ROC-002"
+        ],
+        "story": "Write two scores on a card. Keep the first score and flip the sign of the second every turn. A friend can only see the total.",
+        "items": [
+          {
+            "label": "Draw two cards",
+            "explanation": "Write (1, 0) and (0, 1). Both totals are 1. Next turn the cards read (1, 0) and (0, -1). The totals split. Your friend has no way to know which total to call."
+          }
+        ],
+        "thought": {
+          "prompt": "Could an even smaller message predict itself perfectly?",
+          "answer": "Yes. Always send a blank card. Tomorrow's card is blank too. Now ask which score changed!"
+        },
+        "implication": {
+          "status": "Established in the model",
+          "text": "Circle every case with the same message. If two circled cases need different answers, the message fails that task. If every circle has one answer, keep a list of those answers. The trick is to name the task first."
+        },
+        "figures": [],
+        "start_page": false
+      },
+      {
+        "id": "closure-split",
+        "title": "How long must you watch?",
+        "claim_ids": [
+          "ROC-003"
+        ],
+        "targets": [
+          "V:claim:ROC-003",
+          "V:theorem:minimal"
+        ],
+        "story": "The lamp flashes at stop 0. At every other stop it's dark. Start watching in the dark. You could be just about to see a flash or almost a whole trip away.",
+        "items": [
+          {
+            "label": "Make piles",
+            "explanation": "Put the starts with the same first reading together. Split a pile only if the next reading can differ. Stop once no pile splits. With the rule in hand we can make this chart before the wheel starts."
+          }
+        ],
+        "thought": {
+          "prompt": "Does a finished chart tell you where you are?",
+          "answer": "No. Six dark readings still fit starts 1 and 2. A seventh dark reading leaves only start 1. A flash would have settled it sooner."
+        },
+        "implication": {
+          "status": "Established in the model",
+          "text": "To call every future flash, the chart needs eight groups. Change the lamp to light at every even stop and just two groups work: the light always switches."
+        },
+        "figures": [
+          "split"
+        ],
+        "start_page": true
+      },
+      {
+        "id": "closure-swap",
+        "title": "Which clues will come back?",
+        "claim_ids": [
+          "ROC-004"
+        ],
+        "targets": [
+          "V:claim:ROC-004"
+        ],
+        "story": "Three children pass numbered cards to the left. A fourth keeps a card in a pocket. Look at one child's moving card each turn.",
+        "items": [
+          {
+            "label": "Collect clues",
+            "explanation": "One spot shows one card now, a different card next turn and the last moving card after that. A fourth look shows the first card again."
+          }
+        ],
+        "thought": {
+          "prompt": "Could two different seats have nothing in common now and everything in common later?",
+          "answer": "Yes. Each sees a different card now. Each will see all three. Neither ever sees the pocket."
+        },
+        "implication": {
+          "status": "Established in the model",
+          "text": "In this fixed shuffle we can list each seat's future clues separately and then pool them. Keeping only what two seats have in common at the start would throw all those clues away. And listing a future clue is not reading it now."
+        },
+        "figures": [
+          "swap"
+        ],
+        "start_page": true
+      },
+      {
+        "id": "closure-carry",
+        "title": "The warning that works just once",
+        "claim_ids": [
+          "ROC-007"
+        ],
+        "targets": [
+          "V:claim:ROC-007"
+        ],
+        "story": "Paint stops 0 to 3 white and 4 to 7 blue. Send two facts: the color now and whether the next click changes it. Then walk away.",
+        "items": [
+          {
+            "label": "Watch the warning",
+            "explanation": "At stops 1 and 2 you send exactly the same message: white, no change. That is enough to call white on the next click."
+          }
+        ],
+        "thought": {
+          "prompt": "Can your friend make the next warning without you?",
+          "answer": "From 1 we reach 2, with no change ahead. From 2 we reach 3, with a change ahead. The warning is the carry, like rolling from 9 to 10."
+        },
+        "implication": {
+          "status": "Established in the model",
+          "text": "One right answer is not a rule that keeps working. Send the color and the exact place within its run of four instead. Now your friend can step through the whole ride."
+        },
+        "figures": [
+          "carry"
+        ],
+        "start_page": true
+      },
+      {
+        "id": "closure-dials",
+        "title": "The mystery of the three fast clocks",
+        "claim_ids": [
+          "ROC-005"
+        ],
+        "targets": [
+          "V:claim:ROC-005",
+          "V:theorem:gcd"
+        ],
+        "story": "One hidden hand makes a turn. Three clock hands turn six, ten and fifteen times as fast. All start together. Take one picture of the three hands. Where was the hidden one?",
+        "items": [
+          {
+            "label": "Try thirty stops",
+            "explanation": "At stops 0 and 15 the first two hands look the same. The last hand points the opposite way. It breaks the tie. Three copies of the first clock would not."
+          }
+        ],
+        "thought": {
+          "prompt": "What if the hand can stop anywhere?",
+          "answer": "The three speeds share no whole divisor bigger than one, so together they still tell every angle apart. Restrict the ride to four equally spaced stops instead and the fifteen-speed hand does it alone."
+        },
+        "implication": {
+          "status": "Established in the model",
+          "text": "The number of possible answers depends on the allowed starts. We used exact hand positions with a shared zero and time, not a single yes or no from a measuring device."
+        },
+        "figures": [
+          "dials"
+        ],
+        "start_page": true
+      },
+      {
+        "id": "closure-routes",
+        "title": "Two paths back to one turn",
+        "claim_ids": [
+          "ROC-006"
+        ],
+        "targets": [
+          "V:claim:ROC-006",
+          "V:equation:trees"
+        ],
+        "story": "Add the turns of the six and ten hands. Subtract the turns of the fifteen hand. Six plus ten minus fifteen is one. Even if whole turns slip past us, the hand points the right way.",
+        "items": [
+          {
+            "label": "Take the long way",
+            "explanation": "Double six and subtract ten. That leaves two. Multiply by eight and subtract fifteen. Again we get one! But now a wobble on the first clock gets multiplied by sixteen."
+          }
+        ],
+        "thought": {
+          "prompt": "What if the hidden hand itself slipped before all three clocks copied it?",
+          "answer": "Both paths point to the very same slipped position. The error is still there. Neither path makes it worse."
+        },
+        "implication": {
+          "status": "Finite computation",
+          "text": "Separate, equally strong random wobbles can favor the short route. A shared shift erases that advantage. With noisy clocks there might not even be one position that explains every reading exactly."
+        },
+        "figures": [
+          "routes"
+        ],
+        "start_page": true
+      },
+      {
+        "id": "closure-rounding",
+        "title": "How sharp is the pencil?",
+        "claim_ids": [
+          "ROC-009"
+        ],
+        "targets": [
+          "V:claim:ROC-009"
+        ],
+        "story": "You cannot send a whole drawing. You round each clock hand to the nearest mark on a dial. More marks let you send a finer answer.",
+        "items": [
+          {
+            "label": "Half a gap",
+            "explanation": "With four marks a hand can be as far as half a quarter turn from its mark. With eight marks that worst distance halves. Doubling the marks costs one extra yes-or-no choice."
+          }
+        ],
+        "thought": {
+          "prompt": "Can the long route undo the rounding?",
+          "answer": "No. Its middle answer gets multiplied by eight. If that answer was off by one degree and nothing else slipped, the final error is eight degrees."
+        },
+        "implication": {
+          "status": "Finite computation",
+          "text": "The size of a mistake depends on where it enters. The largest misses in this picture are for thirty starts. They are not a promise about every angle."
+        },
+        "figures": [
+          "rounding"
+        ],
+        "start_page": true
+      },
+      {
+        "id": "closure-traffic",
+        "title": "Count every trip the message takes",
+        "claim_ids": [
+          "ROC-010"
+        ],
+        "targets": [
+          "V:claim:ROC-010"
+        ],
+        "story": "The clocks send numbers to a desk. Two can send to a helper first. The helper sends one answer on. Does a quieter desk mean less work overall?",
+        "items": [
+          {
+            "label": "Pay per crossing",
+            "explanation": "On the thirty-stop wheel the clocks need three, two and one bits. With a helper combining the first two, five bits travel to the helper. Four more go from there to the desk. The last clock sends one directly."
+          }
+        ],
+        "thought": {
+          "prompt": "Did we save a bit?",
+          "answer": "At the desk, yes: four plus one is five instead of six. Across the whole route we paid for ten instead of six."
+        },
+        "implication": {
+          "status": "Established in the model",
+          "text": "The same exact answer can cost more travel and an extra round. These counts use short fixed labels for the allowed stops, not rounded angles or a bill for electricity."
+        },
+        "figures": [
+          "traffic"
+        ],
+        "start_page": true
+      },
+      {
+        "id": "closure-fading",
+        "title": "Is the picture getting fainter?",
+        "claim_ids": [
+          "ROC-008"
+        ],
+        "targets": [
+          "V:claim:ROC-008"
+        ],
+        "story": "Imagine a copier that keeps one third of the contrast. Set it beside a moving wheel. Each tick you can copy a fresh picture or feed the last copy back in.",
+        "items": [
+          {
+            "label": "Three ticks",
+            "explanation": "Copy a fresh picture once per tick and each copy keeps a third. Copy the copy and the third picture keeps just one part in twenty-seven."
+          }
+        ],
+        "thought": {
+          "prompt": "Can you multiply by twenty-seven to undo it?",
+          "answer": "On the exact faded numbers, yes. But a reading error gets multiplied too. If two numbers rounded to the same mark, the missing difference cannot be found that way."
+        },
+        "implication": {
+          "status": "Established in the model",
+          "text": "Count layers on the path of this picture, not seconds on the wall. A calculation that reverses exact numbers need not be a machine that can reverse every physical input."
+        },
+        "figures": [
+          "fading"
+        ],
+        "start_page": true
+      },
+      {
+        "id": "closure-choices",
+        "title": "A fair race for the clocks",
+        "claim_ids": [
+          "ROC-011"
+        ],
+        "targets": [
+          "V:claim:ROC-011"
+        ],
+        "story": "You have three clock slots and four speeds. You can repeat a speed. Put the speeds in order so that swapping seats does not count as a new team.",
+        "items": [
+          {
+            "label": "Save some puzzles",
+            "explanation": "Try all twenty teams. Give each clock six bits. Use the even stops to choose teams. Keep the odd stops for a fresh test. The guesser always has to choose among all thirty stops."
+          }
+        ],
+        "thought": {
+          "prompt": "Must the three speeds all differ?",
+          "answer": "No. Fourteen, fourteen and fifteen made the short list. Fourteen and fifteen already have no common divisor above one. Repeating fourteen does not split any more ties."
+        },
+        "implication": {
+          "status": "Finite computation",
+          "text": "Four teams tied for the best pair of scores: fewest possible positions per exact reading and smallest average error on the practice set. They also passed the saved cases. A longer race or different noise could change that."
+        },
+        "figures": [
+          "choices"
+        ],
+        "start_page": true
+      },
+      {
+        "id": "closure-steer",
+        "title": "What if the wheel can steer?",
+        "claim_ids": [
+          "ROC-012"
+        ],
+        "targets": [
+          "V:claim:ROC-012",
+          "V:table:scope"
+        ],
+        "story": "Cover the wheel. Show only a hand that goes twice as fast. Top and bottom now look identical. With a fixed turn we know where the fast hand will point next, even if we cannot see the wheel.",
+        "items": [
+          {
+            "label": "Change one rule",
+            "explanation": "Let the top go a little farther than the bottom. Now two identical readings lead to different next readings. The hand has not changed. The rule has."
+          }
+        ],
+        "thought": {
+          "prompt": "Can more copies of the same first reading repair this?",
+          "answer": "No. They all hide which way the wheel is facing. A second kind of clue could help, such as the sign of the height."
+        },
+        "implication": {
+          "status": "Added modeling rule",
+          "text": "A good shortcut comes with a question and a rule for change. Test the shortcut again when either changes. We supplied the steering rule; it did not invent itself."
+        },
+        "figures": [
+          "steer"
         ],
         "start_page": true
       }

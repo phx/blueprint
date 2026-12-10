@@ -1,6 +1,6 @@
 {
-  "science": "81e419e9cd667c7274c933dfd9cdc0f6bd4e5f620e2115397fb13c8574c15f17",
-  "explanations": "14eabc1f7c9cd84b7a0aaae90b2d0312130439cecfcbbeaeaa3165eec0ba1c9f",
+  "science": "b6d4a31599809ad92e2d3b79dbfc99fcf30e9c47c0fabdf0c9773d1b4d6ff758",
+  "explanations": "c65cc3fc35c56bc2f2d3780b8f604990032e98b67995965b49ea977c7161f3ca",
   "targets": {
     "I01": [
       "I:equation:original-1",
@@ -197,7 +197,8 @@
       "IV:section:memory"
     ],
     "participation-sensors": [
-      "IV:claim:RPD-004"
+      "IV:claim:RPD-004",
+      "V:claim:ROC-002"
     ],
     "participation-feedback": [
       "IV:claim:RPD-005"
@@ -218,10 +219,49 @@
     "participation-bits": [
       "IV:claim:RPD-010"
     ],
+    "closure-question": [
+      "V:claim:ROC-001",
+      "V:claim:ROC-002"
+    ],
+    "closure-split": [
+      "V:claim:ROC-003",
+      "V:theorem:minimal"
+    ],
+    "closure-swap": [
+      "V:claim:ROC-004"
+    ],
+    "closure-carry": [
+      "V:claim:ROC-007"
+    ],
+    "closure-dials": [
+      "V:claim:ROC-005",
+      "V:theorem:gcd"
+    ],
+    "closure-routes": [
+      "V:claim:ROC-006",
+      "V:equation:trees"
+    ],
+    "closure-rounding": [
+      "V:claim:ROC-009"
+    ],
+    "closure-traffic": [
+      "V:claim:ROC-010"
+    ],
+    "closure-fading": [
+      "V:claim:ROC-008"
+    ],
+    "closure-choices": [
+      "V:claim:ROC-011"
+    ],
+    "closure-steer": [
+      "V:claim:ROC-012",
+      "V:table:scope"
+    ],
     "end-01": [
       "II:claim:C09",
       "III:claim:IPT-006",
-      "IV:claim:RPD-007"
+      "IV:claim:RPD-007",
+      "V:claim:ROC-007"
     ],
     "end-02": [
       "I:section:falsification-criteria",
@@ -229,14 +269,16 @@
     ],
     "end-03": [
       "II:section:questions",
-      "IV:table:scope"
+      "IV:table:scope",
+      "V:claim:ROC-011"
     ]
   },
   "outcome": "reviewed",
   "reasons": {
-    "I": "Retain the July displays and narrowed A03. The coda and guide separate the additional memory and steering assumptions from the unchanged raw rule.",
-    "II": "Tensor slots still have no intrinsic interaction. The composition scene and future-work paragraph distinguish deliberately engineered alignment from Q03.",
-    "III": "Preserve the instantaneous fiber failure and repeated-noise comparison. Two independent means are not two outcomes on the same specimen.",
-    "IV": "Checked causal signs, local interval, phase gauge, singular heading, noisy versus clean targets and logical versus machine bits. Guide traces show only the indicated quarter cycle and local start; no empirical claim. Checked the equal eight-bit record comparison against the two different coefficient costs and the guide memory diagram. Linked the conditioning example to the inversion proof and distinguished the measured notebook scores from exact recoverability."
+    "I": "Retain the July displays and narrowed A03. The coda and guide separate the additional memory and steering assumptions from the unchanged raw rule. Retained all original displays. V uses the special calibrated circle, not an assumption about every admissible step.",
+    "II": "Tensor slots still have no intrinsic interaction. The composition scene and future-work paragraph distinguish deliberately engineered alignment from Q03. Checked that the four-position orbit admits a single invertible fifteenth harmonic; complementary views concern the larger domain.",
+    "III": "Preserve the instantaneous fiber failure and repeated-noise comparison. Two independent means are not two outcomes on the same specimen. Compared closure with runtime inference, and fresh versus recycled contrast. Inverting a scalar does not implement an inverse channel.",
+    "IV": "Checked causal signs, local interval, phase gauge, singular heading, noisy versus clean targets and logical versus machine bits. Guide traces show only the indicated quarter cycle and local start; no empirical claim. Checked the equal eight-bit record comparison against the two different coefficient costs and the guide memory diagram. Linked the conditioning example to the inversion proof and distinguished the measured notebook scores from exact recoverability. A shared record can lose information again when compressed. The carry scene distinguishes one accurate step from a repeatable prediction.",
+    "V": "Checked the offline/causal distinction, cyclic row ranks, 30-stop classes versus continuous fibers and the restricted orbit, two-step carry collision, and controlled failure. The two paths amplify separate leaf errors differently but reproduce the same upstream slip. Compared saved rounding maxima, root versus total bit counts, test split, contrast and counterexamples to the illustrations; no physical or learned law inferred."
   }
 }

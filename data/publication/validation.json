@@ -1,11 +1,11 @@
 {
   "coverage": {
-    "covered": 2247,
+    "covered": 2398,
     "missed": 0,
     "percentage": 100.0,
     "scope": "core statement coverage under code/.coveragerc",
-    "source_inventory_digest": "030ddec7255169e578eb6471be663d2b9f5f553e3bac0d01937ce6043d6d174d",
-    "statements": 2247
+    "source_inventory_digest": "6613b52fc4a30ea4fa8bc9024c7ad1da96d16fdf2e1fb3b520f83646bcebc4ec",
+    "statements": 2398
   },
   "environment_digest": "4fcc460be07dacdc3fca6e32a2684956f9afbe7f65bb08a041f19c1137eb7d63",
   "gates": {
@@ -14,21 +14,21 @@
     "test_exit_code": 0
   },
   "outcomes": {
-    "collected": 348,
+    "collected": 360,
     "collection_errors": 0,
     "deselected": 0,
     "errors": 0,
     "failed": 0,
-    "passed": 348,
+    "passed": 360,
     "reruns": 0,
     "skipped": 0,
     "xfailed": 0,
     "xpassed": 0
   },
   "schema_version": 1,
-  "snapshot_id": "4677a3875c5127abcc63cb40154d7289f1889f0006aa2e0ad8f0dab90e37fd43",
-  "test_inventory_digest": "0caecb4e3397d87d9378eb619b4a8f663bbadfd9d1d5416025e8a810872f62ec",
-  "validation_input_digest": "cfeef4aa240361d7589c305a46b72b18baf23941c9711fcae279bf5b565a5e23",
+  "snapshot_id": "1d7c5633771303972fbab28301edec898d2d37cb721a830e321d761e89ba0b8d",
+  "test_inventory_digest": "29f38863927fbf0eb71164d3a52b86d1bd3ff6a9656668e737ad60ca3743a658",
+  "validation_input_digest": "917e9c6ac8b42e9cf1f6aaa861c613e9e5f03b18a611c47e93cec1ad6726f378",
   "validation_scope": "full_research_suite",
   "warnings": {
     "documented": [

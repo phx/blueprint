@@ -1,5 +1,5 @@
 {
-  "revision": "series-v2",
+  "revision": "series-v3",
   "scope": "Research series. July source statements and counterexamples retain original statuses. See owning paper for qualified revisions.",
   "claims": [
     {
@@ -1319,6 +1319,394 @@
       ],
       "owning_paper": "IV",
       "source_revision": "1.0"
+    },
+    {
+      "claim_id": "ROC-001",
+      "origin": "added_model",
+      "section_id": "task",
+      "source_locator": "V:section:task",
+      "statement": "Exact task recovery iff the task is constant on each summary fiber",
+      "domain": "total deterministic law; declared reachable image",
+      "limitations": "A constant observation closes but loses any nonconstant task",
+      "dependencies": [
+        "IPT-001"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/recursive-observational-closure/manuscript.md",
+      "implementation_path": "code/core/observational_closure.py",
+      "test_ids": [
+        "code/tests/test_observational_closure.py::test_task"
+      ],
+      "evidence_revision": "observation-v1",
+      "experiment_artifacts": [
+        "artifacts/observation-v1/manifest.json",
+        "artifacts/observation-v1/data.json"
+      ],
+      "owning_paper": "V",
+      "source_revision": "1.0",
+      "experiment": "F",
+      "tolerance_policy": "Exact symbols and rational bases; relative SVD and absolute tie tolerance 1e-12. See manifest and per-test bounds."
+    },
+    {
+      "claim_id": "ROC-002",
+      "origin": "added_model",
+      "section_id": "pool",
+      "source_locator": "V:section:pool",
+      "statement": "A linear parent preserves all leaf outputs iff compression is injective on their image",
+      "domain": "finite dimensional linear observations; aligned frames",
+      "limitations": "Closed coordinates can have a nonclosed sum; local deletion destroys XOR",
+      "dependencies": [
+        "ROC-001",
+        "RPD-004"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/recursive-observational-closure/manuscript.md",
+      "implementation_path": "code/core/observational_closure.py",
+      "test_ids": [
+        "code/tests/test_observational_closure.py::test_task"
+      ],
+      "evidence_revision": "observation-v1",
+      "experiment_artifacts": [
+        "artifacts/observation-v1/manifest.json",
+        "artifacts/observation-v1/data.json"
+      ],
+      "owning_paper": "V",
+      "source_revision": "1.0",
+      "experiment": "L1",
+      "tolerance_policy": "Exact symbols and rational bases; relative SVD and absolute tie tolerance 1e-12. See manifest and per-test bounds."
+    },
+    {
+      "claim_id": "ROC-003",
+      "origin": "added_model",
+      "section_id": "refinement",
+      "source_locator": "V:section:refinement",
+      "statement": "Future equivalence is the coarsest compatible refinement retaining the output",
+      "domain": "known total deterministic model; finite tables for algorithm",
+      "limitations": "Offline classes are not necessarily accessible at runtime; inconsistent histories rejected",
+      "dependencies": [
+        "ROC-001",
+        "C09"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/recursive-observational-closure/manuscript.md",
+      "implementation_path": "code/core/observational_closure.py",
+      "test_ids": [
+        "code/tests/test_observational_closure.py::test_refinement",
+        "code/tests/test_observational_closure.py::test_acquisition"
+      ],
+      "evidence_revision": "observation-v1",
+      "experiment_artifacts": [
+        "artifacts/observation-v1/manifest.json",
+        "artifacts/observation-v1/data.json"
+      ],
+      "owning_paper": "V",
+      "source_revision": "1.0",
+      "experiment": "F",
+      "tolerance_policy": "Exact symbols and rational bases; relative SVD and absolute tie tolerance 1e-12. See manifest and per-test bounds."
+    },
+    {
+      "claim_id": "ROC-004",
+      "origin": "added_model",
+      "section_id": "linear",
+      "source_locator": "V:section:linear",
+      "statement": "Invariant row closure is idempotent and preserves sums and exact pooling order",
+      "domain": "fixed linear A in finite dimension; rational basis or SVD with declared cutoff",
+      "limitations": "Swap disproves intersection preservation; near-dependent rows can lose effective rank",
+      "dependencies": [
+        "RPD-003",
+        "ROC-002"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/recursive-observational-closure/manuscript.md",
+      "implementation_path": "code/core/observational_closure.py",
+      "test_ids": [
+        "code/tests/test_observational_closure.py::test_linear"
+      ],
+      "evidence_revision": "observation-v1",
+      "experiment_artifacts": [
+        "artifacts/observation-v1/manifest.json",
+        "artifacts/observation-v1/data.json"
+      ],
+      "owning_paper": "V",
+      "source_revision": "1.0",
+      "experiment": "L1",
+      "tolerance_policy": "Exact symbols and rational bases; relative SVD and absolute tie tolerance 1e-12. See manifest and per-test bounds."
+    },
+    {
+      "claim_id": "ROC-005",
+      "origin": "added_model",
+      "section_id": "harmonics",
+      "source_locator": "V:section:harmonics",
+      "statement": "Joint harmonic fibers have order gcd of the exponents, also including N on a cyclic N-grid",
+      "domain": "calibrated unit circle, known fixed rotation, exact positive integer orders",
+      "limitations": "Q15 injective on four phases, not the circle; no generic Bloch recovery",
+      "dependencies": [
+        "C18",
+        "C21",
+        "ROC-001"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/recursive-observational-closure/manuscript.md",
+      "implementation_path": "code/core/observational_closure.py",
+      "test_ids": [
+        "code/tests/test_observational_closure.py::test_harmonics",
+        "code/tests/test_observational_closure.py::test_sector"
+      ],
+      "evidence_revision": "observation-v1",
+      "experiment_artifacts": [
+        "artifacts/observation-v1/manifest.json",
+        "artifacts/observation-v1/data.json"
+      ],
+      "owning_paper": "V",
+      "source_revision": "1.0",
+      "experiment": "H1",
+      "tolerance_policy": "Exact symbols and rational bases; relative SVD and absolute tie tolerance 1e-12. See manifest and per-test bounds."
+    },
+    {
+      "claim_id": "ROC-006",
+      "origin": "added_model",
+      "section_id": "noise",
+      "source_locator": "V:section:noise",
+      "statement": "Two exact inverses have phase variance multipliers 3 and 321 for equal independent errors",
+      "domain": "zero mean errors; given integer decoders; joint Gaussian only for chord expectation",
+      "limitations": "Shared base phase gives multiplier one for both; no decoder optimality",
+      "dependencies": [
+        "ROC-005"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/recursive-observational-closure/manuscript.md",
+      "implementation_path": "code/core/observational_closure.py",
+      "test_ids": [
+        "code/tests/test_observational_closure.py::test_noise"
+      ],
+      "evidence_revision": "observation-v1",
+      "experiment_artifacts": [
+        "artifacts/observation-v1/manifest.json",
+        "artifacts/observation-v1/data.json"
+      ],
+      "owning_paper": "V",
+      "source_revision": "1.0",
+      "experiment": "H2",
+      "tolerance_policy": "Exact symbols and rational bases; relative SVD and absolute tie tolerance 1e-12. See manifest and per-test bounds."
+    },
+    {
+      "claim_id": "ROC-007",
+      "origin": "added_model",
+      "section_id": "cycle",
+      "source_locator": "V:section:cycle",
+      "statement": "Marker and high bit require eight future classes; parity requires two",
+      "domain": "known increment one on Z8; classical labels from ideal means",
+      "limitations": "Carry predicts one bit ahead but cannot advance itself; marker can require seven readings",
+      "dependencies": [
+        "ROC-003",
+        "RPD-001"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/recursive-observational-closure/manuscript.md",
+      "implementation_path": "code/core/observational_closure.py",
+      "test_ids": [
+        "code/tests/test_observational_closure.py::test_acquisition",
+        "code/tests/test_observational_closure.py::test_sector"
+      ],
+      "evidence_revision": "observation-v1",
+      "experiment_artifacts": [
+        "artifacts/observation-v1/manifest.json",
+        "artifacts/observation-v1/data.json"
+      ],
+      "owning_paper": "V",
+      "source_revision": "1.0",
+      "experiment": "F",
+      "tolerance_policy": "Exact symbols and rational bases; relative SVD and absolute tie tolerance 1e-12. See manifest and per-test bounds."
+    },
+    {
+      "claim_id": "ROC-008",
+      "origin": "added_model",
+      "section_id": "depth",
+      "source_locator": "V:section:depth",
+      "statement": "Contrast through a finite swap-channel stack is the product of transverse factors",
+      "domain": "C21 encoded circle; interior weights, fixed X rotation",
+      "limitations": "Inverse is not positive on all densities; rounding can erase contrast",
+      "dependencies": [
+        "IPT-006",
+        "IPT-007"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/recursive-observational-closure/manuscript.md",
+      "implementation_path": "code/core/observational_closure.py",
+      "test_ids": [
+        "code/tests/test_observational_closure.py::test_depth"
+      ],
+      "evidence_revision": "observation-v1",
+      "experiment_artifacts": [
+        "artifacts/observation-v1/manifest.json",
+        "artifacts/observation-v1/data.json"
+      ],
+      "owning_paper": "V",
+      "source_revision": "1.0",
+      "experiment": "T1",
+      "tolerance_policy": "Exact symbols and rational bases; relative SVD and absolute tie tolerance 1e-12. See manifest and per-test bounds."
+    },
+    {
+      "claim_id": "ROC-009",
+      "origin": "added_model",
+      "section_id": "bounds",
+      "source_locator": "V:section:bounds",
+      "statement": "One-step layer defects propagate by downstream Lipschitz products; final rollout uses its own constant",
+      "domain": "finite depth; uniform reachable-domain norm bounds; scalar absolute norm on R, scales 2 and 1/2, K in {1/2,1,2} for controls",
+      "limitations": "No global normalization bound near zero; sampled maxima need not be uniform",
+      "dependencies": [
+        "IPT-004",
+        "ROC-006"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/recursive-observational-closure/manuscript.md",
+      "implementation_path": "code/core/observational_closure.py",
+      "test_ids": [
+        "code/tests/test_observational_closure.py::test_bounds"
+      ],
+      "evidence_revision": "observation-v1",
+      "experiment_artifacts": [
+        "artifacts/observation-v1/manifest.json",
+        "artifacts/observation-v1/data.json"
+      ],
+      "owning_paper": "V",
+      "source_revision": "1.0",
+      "experiment": "bounds",
+      "tolerance_policy": "Exact symbols and rational bases; relative SVD and absolute tie tolerance 1e-12. See manifest and per-test bounds."
+    },
+    {
+      "claim_id": "ROC-010",
+      "origin": "added_model",
+      "section_id": "resources",
+      "source_locator": "V:section:resources",
+      "statement": "Fixed-width exact encodings require ceiling log2 of the occurring alphabet",
+      "domain": "one synchronized symbol per edge; N=30; no setup or headers",
+      "limitations": "Root payload 5 can require 10 bit-edges; no physical entropy law",
+      "dependencies": [
+        "C12",
+        "RPD-010",
+        "ROC-005"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/recursive-observational-closure/manuscript.md",
+      "implementation_path": "code/core/observational_closure.py",
+      "test_ids": [
+        "code/tests/test_observational_closure.py::test_costs"
+      ],
+      "evidence_revision": "observation-v1",
+      "experiment_artifacts": [
+        "artifacts/observation-v1/manifest.json",
+        "artifacts/observation-v1/data.json"
+      ],
+      "owning_paper": "V",
+      "source_revision": "1.0",
+      "experiment": "B1",
+      "tolerance_policy": "Exact symbols and rational bases; relative SVD and absolute tie tolerance 1e-12. See manifest and per-test bounds."
+    },
+    {
+      "claim_id": "ROC-011",
+      "origin": "added_model",
+      "section_id": "design",
+      "source_locator": "V:section:design",
+      "statement": "Enumerated 20 three-slot multisets and their calibration frontier, evaluated separately on odd indices",
+      "domain": "Z30; six phase bits per slot; independent Gaussian slot noise; finite seeded search",
+      "limitations": "Ties use lowest index; no universal ranking or self-organized formation",
+      "dependencies": [
+        "ROC-006",
+        "ROC-010"
+      ],
+      "mathematical_status": "finite_comparison",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/recursive-observational-closure/manuscript.md",
+      "implementation_path": "code/core/observational_closure.py",
+      "test_ids": [
+        "code/tests/test_observational_closure.py::test_saved_observation"
+      ],
+      "evidence_revision": "observation-v1",
+      "experiment_artifacts": [
+        "artifacts/observation-v1/manifest.json",
+        "artifacts/observation-v1/data.json"
+      ],
+      "owning_paper": "V",
+      "source_revision": "1.0",
+      "experiment": "B1",
+      "tolerance_policy": "Exact symbols and rational bases; relative SVD and absolute tie tolerance 1e-12. See manifest and per-test bounds."
+    },
+    {
+      "claim_id": "ROC-012",
+      "origin": "added_model",
+      "section_id": "evidence",
+      "source_locator": "V:section:evidence",
+      "statement": "Strict feedback on the encoded circle need not preserve the fixed-law Q2 quotient",
+      "domain": "synchronous classical feedback using y; half-angle in [3pi/16,5pi/16]",
+      "limitations": "Opposite imaginary phases agree on Q2 before feedback but differ afterward",
+      "dependencies": [
+        "RPD-005",
+        "ROC-005",
+        "A03"
+      ],
+      "mathematical_status": "counterexample",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/recursive-observational-closure/manuscript.md",
+      "implementation_path": "code/core/observational_closure.py",
+      "test_ids": [
+        "code/tests/test_observational_closure.py::test_sector"
+      ],
+      "evidence_revision": "observation-v1",
+      "experiment_artifacts": [
+        "artifacts/observation-v1/manifest.json",
+        "artifacts/observation-v1/data.json"
+      ],
+      "owning_paper": "V",
+      "source_revision": "1.0",
+      "experiment": "D1",
+      "tolerance_policy": "Exact symbols and rational bases; relative SVD and absolute tie tolerance 1e-12. See manifest and per-test bounds."
     }
   ]
 }

@@ -2,21 +2,21 @@
 
 A visual field guide to The Divine Blueprint research series
 
-Explanatory companion v1.1 - 2026-12-09
+Explanatory companion v1.2 - 2026-12-09
 
 > Generated from [guide.json](../../paper/tldr-eli5/guide.json). See the [illustrated PDF](TLDR-ELI5.pdf) for diagrams and navigation.
 
 ## Abstract
 
-Imagine a carousel whose shape stays the same while every rider moves. Now place three windows around it. Through one, you see the motion. Through another, every moment looks identical. Through the third, the same picture can be followed by two different pictures. These are the central ideas of this research series: persistent structure, genuine change, and the information a description keeps or loses. This companion walks through every numbered relation in the foundation paper and the constructions in the later papers. It uses stories, diagrams, small calculations, and thought experiments. You do not need calculus. You need only a willingness to ask what a rule promises, what it actually does, and what would be required for nature to use it.
+Imagine a carousel whose shape stays the same while every rider moves. Now place three windows around it. Through one, you see the motion. Through another, every moment looks identical. Through the third, the same picture can be followed by two different pictures. These are the central ideas of this research series: persistent structure, genuine change, and the information a description keeps or loses. This companion walks through every numbered relation in the foundation paper and the constructions in the later papers. It uses stories, diagrams, small calculations, and thought experiments. You do not need calculus. You need only a willingness to ask what a rule promises, what it actually does, and what would be required for nature to use it. Now see how much of the picture we can erase and still get the right answer.
 
 ### The journey
 
-Start with a rule. Make it run. Watch through a narrow window. Then keep a second picture and see what you can predict. What happens when the one watching can also steer?
+Start with a rule. Make it run. Watch through a narrow window. Then keep a second picture and see what you can predict. What happens when the one watching can also steer? Finally, make the message smaller. Can it still tell us what happens next?
 
 ### How to read the references
 
-I: The Divine Blueprint v2.0. II: Recursive Generative Ontology v1.0. III: Invariant-Preserving Translation v1.0. IV: Recursive Participatory Dynamics v1.0. Each source line identifies the paper, result and first relevant PDF page. The original equation numbers belong to Paper I.
+I: The Divine Blueprint v2.0. II: Recursive Generative Ontology v1.0. III: Invariant-Preserving Translation v1.0. IV: Recursive Participatory Dynamics v1.0. V: Recursive Observational Closure v1.0. Each source line identifies the paper, result and first relevant PDF page. The original equation numbers belong to Paper I.
 
 ### A story is a handle, not a hidden proof
 
@@ -32,7 +32,7 @@ MODEL RESULT identifies a deduction or construction under stated assumptions. AD
 
 ### Choose your route
 
-For the shortest story, read the opening of each part, the carousel chapter 2.09, the three-windows chapter 3.06, and the final implications. For the complete explanation, read in order. For a particular formula, use the index. The glossary translates recurring words such as state, operator, overlap, channel, and invariant.
+For the shortest story, read the opening of each part, the carousel chapter 2.09, the three-windows chapter 3.06, the clock puzzle 5.05, and the final implications. For the complete explanation, read in order. For a particular formula, use the index. The glossary translates recurring words such as state, operator, overlap, channel, and invariant.
 
 # Part 1. The rules of the proposed world
 
@@ -664,9 +664,9 @@ A physical prediction needs a defined observable, parameter choices, uncertainty
 
 ### Thought experiment
 
-If the computer checks 348 cases, has it tested every possible state or proved every physical claim?
+If the computer checks 360 cases, has it tested every possible state or proved every physical claim?
 
-No. The source papers report 348 passing repository tests, 2,247 active-core statements covered, and 1 warning(s). Those are evidence about the implementation and selected examples. A general theorem needs its argument; a physical claim needs a justified model and independent observations.
+No. The source papers report 360 passing repository tests, 2,398 active-core statements covered, and 1 warning(s). Those are evidence about the implementation and selected examples. A general theorem needs its argument; a physical claim needs a justified model and independent observations.
 
 ### What this could mean - Established in the model
 
@@ -1002,7 +1002,7 @@ A projection leaves the encoded family fixed. A separately chosen operator H com
 
 ### Evidence and open questions: what the package establishes
 
-The paper supplies a restricted compatible mathematical example and recorded computational checks. Its 348 passing tests are shared repository statistics, not 348 physical discoveries. Entropy mapping, full scale compatibility, interactions that produce new collective organization, and empirical identification remain separate tasks. The next paper asks what different observations retain of this same subsystem.
+The paper supplies a restricted compatible mathematical example and recorded computational checks. Its 360 passing tests are shared repository statistics, not 360 physical discoveries. Entropy mapping, full scale compatibility, interactions that produce new collective organization, and empirical identification remain separate tasks. The next paper asks what different observations retain of this same subsystem.
 
 ### Thought experiment
 
@@ -1342,7 +1342,7 @@ Paper III reports 32 steps at each of three weights: 96 finite comparisons invol
 
 ### The shared validation record
 
-All current papers report 348 passing tests, 0 skipped tests, 1 warning(s), and 100.0 percent statement coverage across 2,247 active-core statements. These are repository-wide figures, not separate totals for each paper or counts of discoveries. A counterexample test can pass precisely because it correctly rejects an overbroad claim. This companion explains the reported snapshot; it does not claim a new repository test run.
+All current papers report 360 passing tests, 0 skipped tests, 1 warning(s), and 100.0 percent statement coverage across 2,398 active-core statements. These are repository-wide figures, not separate totals for each paper or counts of discoveries. A counterexample test can pass precisely because it correctly rejects an overbroad claim. This companion explains the reported snapshot; it does not claim a new repository test run.
 
 ### What 100 percent coverage means
 
@@ -1442,7 +1442,7 @@ Finding a rule for the next reading can be easier than finding the whole state. 
 
 ## 4.04  Two maps and a missing street
 
-**Source:** IV  RPD-004 (p. 3)
+**Source:** IV  RPD-004 (p. 3); V  ROC-002 (p. 1)
 
 ### Picture this
 
@@ -1462,7 +1462,7 @@ Not necessarily. On our wheel the late sideways reading repeats the earlier heig
 
 Shared readings help when they bring genuinely different information about the same moment, with matching labels.
 
-
+Now suppose we send only a short note about the two maps. A useful street can disappear from the note even though it was on the maps.
 
 ## 4.05  A dancer who watches the floor
 
@@ -1616,11 +1616,297 @@ More detail about now cannot always replace a clue about before. A notebook limi
 
 
 
-# Part 5. Consequences and next questions
+# Part 5. What can we afford to forget?
 
-## 5.01  The consequences that are already visible in the mathematics
+## 5.01  A pencil test for forgetting
 
-**Source:** II  C09 (p. 2); III  IPT-006 (p. 3); IV  RPD-007 (p. 4)
+**Source:** V  ROC-001 (p. 1); V  ROC-002 (p. 1)
+
+### Picture this
+
+Write two scores on a card. Keep the first score and flip the sign of the second every turn. A friend can only see the total.
+
+### Draw two cards
+
+Write (1, 0) and (0, 1). Both totals are 1. Next turn the cards read (1, 0) and (0, -1). The totals split. Your friend has no way to know which total to call.
+
+### Thought experiment
+
+Could an even smaller message predict itself perfectly?
+
+Yes. Always send a blank card. Tomorrow's card is blank too. Now ask which score changed!
+
+### What this could mean - Established in the model
+
+Circle every case with the same message. If two circled cases need different answers, the message fails that task. If every circle has one answer, keep a list of those answers. The trick is to name the task first.
+
+
+
+## 5.02  How long must you watch?
+
+**Source:** V  ROC-003 (p. 2); V Th. 1 (p. 2)
+
+### Picture this
+
+The lamp flashes at stop 0. At every other stop it's dark. Start watching in the dark. You could be just about to see a flash or almost a whole trip away.
+
+### Make piles
+
+Put the starts with the same first reading together. Split a pile only if the next reading can differ. Stop once no pile splits. With the rule in hand we can make this chart before the wheel starts.
+
+**Figure:** Within one row, equal letters mean identical flash records so far. Purple marks groups with more than one possible start.
+
+### Thought experiment
+
+Does a finished chart tell you where you are?
+
+No. Six dark readings still fit starts 1 and 2. A seventh dark reading leaves only start 1. A flash would have settled it sooner.
+
+### What this could mean - Established in the model
+
+To call every future flash, the chart needs eight groups. Change the lamp to light at every even stop and just two groups work: the light always switches.
+
+
+
+## 5.03  Which clues will come back?
+
+**Source:** V  ROC-004 (p. 2)
+
+### Picture this
+
+Three children pass numbered cards to the left. A fourth keeps a card in a pocket. Look at one child's moving card each turn.
+
+### Collect clues
+
+One spot shows one card now, a different card next turn and the last moving card after that. A fourth look shows the first card again.
+
+**Figure:** The clues from one seat grow from one to three. Each card stands for one moving position at the start.
+
+### Thought experiment
+
+Could two different seats have nothing in common now and everything in common later?
+
+Yes. Each sees a different card now. Each will see all three. Neither ever sees the pocket.
+
+### What this could mean - Established in the model
+
+In this fixed shuffle we can list each seat's future clues separately and then pool them. Keeping only what two seats have in common at the start would throw all those clues away. And listing a future clue is not reading it now.
+
+
+
+## 5.04  The warning that works just once
+
+**Source:** V  ROC-007 (p. 4)
+
+### Picture this
+
+Paint stops 0 to 3 white and 4 to 7 blue. Send two facts: the color now and whether the next click changes it. Then walk away.
+
+### Watch the warning
+
+At stops 1 and 2 you send exactly the same message: white, no change. That is enough to call white on the next click.
+
+**Figure:** One warning, two possible next warnings. Even a perfect calculator receiving the same message faces the same tie.
+
+### Thought experiment
+
+Can your friend make the next warning without you?
+
+From 1 we reach 2, with no change ahead. From 2 we reach 3, with a change ahead. The warning is the carry, like rolling from 9 to 10.
+
+### What this could mean - Established in the model
+
+One right answer is not a rule that keeps working. Send the color and the exact place within its run of four instead. Now your friend can step through the whole ride.
+
+
+
+## 5.05  The mystery of the three fast clocks
+
+**Source:** V  ROC-005 (p. 3); V Th. 2 (p. 3)
+
+### Picture this
+
+One hidden hand makes a turn. Three clock hands turn six, ten and fifteen times as fast. All start together. Take one picture of the three hands. Where was the hidden one?
+
+### Try thirty stops
+
+At stops 0 and 15 the first two hands look the same. The last hand points the opposite way. It breaks the tie. Three copies of the first clock would not.
+
+**Figure:** Purple dots give all the possible starts when every visible hand points to zero. Each row covers the same thirty stops.
+
+### Thought experiment
+
+What if the hand can stop anywhere?
+
+The three speeds share no whole divisor bigger than one, so together they still tell every angle apart. Restrict the ride to four equally spaced stops instead and the fifteen-speed hand does it alone.
+
+### What this could mean - Established in the model
+
+The number of possible answers depends on the allowed starts. We used exact hand positions with a shared zero and time, not a single yes or no from a measuring device.
+
+
+
+## 5.06  Two paths back to one turn
+
+**Source:** V  ROC-006 (p. 4); V Eq. 1 (p. 3)
+
+### Picture this
+
+Add the turns of the six and ten hands. Subtract the turns of the fifteen hand. Six plus ten minus fifteen is one. Even if whole turns slip past us, the hand points the right way.
+
+### Take the long way
+
+Double six and subtract ten. That leaves two. Multiply by eight and subtract fifteen. Again we get one! But now a wobble on the first clock gets multiplied by sixteen.
+
+**Figure:** Saved trials: 240 pictures per kind of wobble. Smaller is better. The shared slip reaches both answers unchanged.
+
+### Thought experiment
+
+What if the hidden hand itself slipped before all three clocks copied it?
+
+Both paths point to the very same slipped position. The error is still there. Neither path makes it worse.
+
+### What this could mean - Finite computation
+
+Separate, equally strong random wobbles can favor the short route. A shared shift erases that advantage. With noisy clocks there might not even be one position that explains every reading exactly.
+
+
+
+## 5.07  How sharp is the pencil?
+
+**Source:** V  ROC-009 (p. 5)
+
+### Picture this
+
+You cannot send a whole drawing. You round each clock hand to the nearest mark on a dial. More marks let you send a finer answer.
+
+### Half a gap
+
+With four marks a hand can be as far as half a quarter turn from its mark. With eight marks that worst distance halves. Doubling the marks costs one extra yes-or-no choice.
+
+**Figure:** Largest miss in degrees after rounding each message. Short route on the left in teal, long on the right in purple.
+
+### Thought experiment
+
+Can the long route undo the rounding?
+
+No. Its middle answer gets multiplied by eight. If that answer was off by one degree and nothing else slipped, the final error is eight degrees.
+
+### What this could mean - Finite computation
+
+The size of a mistake depends on where it enters. The largest misses in this picture are for thirty starts. They are not a promise about every angle.
+
+
+
+## 5.08  Count every trip the message takes
+
+**Source:** V  ROC-010 (p. 6)
+
+### Picture this
+
+The clocks send numbers to a desk. Two can send to a helper first. The helper sends one answer on. Does a quieter desk mean less work overall?
+
+### Pay per crossing
+
+On the thirty-stop wheel the clocks need three, two and one bits. With a helper combining the first two, five bits travel to the helper. Four more go from there to the desk. The last clock sends one directly.
+
+**Figure:** One bit sent twice costs two crossings. The helper builds a hand running at five or two times the hidden speed.
+
+### Thought experiment
+
+Did we save a bit?
+
+At the desk, yes: four plus one is five instead of six. Across the whole route we paid for ten instead of six.
+
+### What this could mean - Established in the model
+
+The same exact answer can cost more travel and an extra round. These counts use short fixed labels for the allowed stops, not rounded angles or a bill for electricity.
+
+
+
+## 5.09  Is the picture getting fainter?
+
+**Source:** V  ROC-008 (p. 5)
+
+### Picture this
+
+Imagine a copier that keeps one third of the contrast. Set it beside a moving wheel. Each tick you can copy a fresh picture or feed the last copy back in.
+
+### Three ticks
+
+Copy a fresh picture once per tick and each copy keeps a third. Copy the copy and the third picture keeps just one part in twenty-seven.
+
+**Figure:** Fraction of original contrast left after one layer per tick. Gray tracks show the full starting contrast.
+
+### Thought experiment
+
+Can you multiply by twenty-seven to undo it?
+
+On the exact faded numbers, yes. But a reading error gets multiplied too. If two numbers rounded to the same mark, the missing difference cannot be found that way.
+
+### What this could mean - Established in the model
+
+Count layers on the path of this picture, not seconds on the wall. A calculation that reverses exact numbers need not be a machine that can reverse every physical input.
+
+
+
+## 5.10  A fair race for the clocks
+
+**Source:** V  ROC-011 (p. 6)
+
+### Picture this
+
+You have three clock slots and four speeds. You can repeat a speed. Put the speeds in order so that swapping seats does not count as a new team.
+
+### Save some puzzles
+
+Try all twenty teams. Give each clock six bits. Use the even stops to choose teams. Keep the odd stops for a fresh test. The guesser always has to choose among all thirty stops.
+
+**Figure:** The four teams tied on the practice puzzles. Each got all 120 fresh puzzles right in this run.
+
+### Thought experiment
+
+Must the three speeds all differ?
+
+No. Fourteen, fourteen and fifteen made the short list. Fourteen and fifteen already have no common divisor above one. Repeating fourteen does not split any more ties.
+
+### What this could mean - Finite computation
+
+Four teams tied for the best pair of scores: fewest possible positions per exact reading and smallest average error on the practice set. They also passed the saved cases. A longer race or different noise could change that.
+
+
+
+## 5.11  What if the wheel can steer?
+
+**Source:** V  ROC-012 (p. 7); V table 1 (p. 7)
+
+### Picture this
+
+Cover the wheel. Show only a hand that goes twice as fast. Top and bottom now look identical. With a fixed turn we know where the fast hand will point next, even if we cannot see the wheel.
+
+### Change one rule
+
+Let the top go a little farther than the bottom. Now two identical readings lead to different next readings. The hand has not changed. The rule has.
+
+**Figure:** The fast hand points left for both starts. With steering, its next two possible directions are a right angle apart.
+
+### Thought experiment
+
+Can more copies of the same first reading repair this?
+
+No. They all hide which way the wheel is facing. A second kind of clue could help, such as the sign of the height.
+
+### What this could mean - Added modeling rule
+
+A good shortcut comes with a question and a rule for change. Test the shortcut again when either changes. We supplied the steering rule; it did not invent itself.
+
+
+
+# Part 6. Consequences and next questions
+
+## 6.01  The consequences that are already visible in the mathematics
+
+**Source:** II  C09 (p. 2); III  IPT-006 (p. 3); IV  RPD-007 (p. 4); V  ROC-007 (p. 4)
 
 ### Picture this
 
@@ -1642,6 +1928,10 @@ The fiber-condition failure supplies an exact example. The underlying rule has a
 
 The channel preserves the chosen X expectation while changing other features. Think of keeping every road connection while discarding exact distances. Whether a translation is good depends on the task. For an engineering model, the next step would be to name the required feature, prove its preservation, and measure how much other information may be lost.
 
+### One answer can hide two futures
+
+The wheel gives the same warning at stops 1 and 2. Two clicks later the lamps disagree. A short message needs a test that lasts as long as its job.
+
 ### Thought experiment
 
 If two descriptions disagree, must one be wrong?
@@ -1654,7 +1944,7 @@ The strongest immediate payoff is a language for designing and testing descripti
 
 The more ambitious physical possibilities require a further connection between these mathematical objects and measurements.
 
-## 5.02  If nature uses the architecture, what could change?
+## 6.02  If nature uses the architecture, what could change?
 
 **Source:** I Sec. 13 (p. 13); III  IPT-005 (p. 2)
 
@@ -1690,9 +1980,9 @@ The ambitious possibility is explanatory compression: a smaller, coherent set of
 
 Some especially tempting conclusions still do not follow, even from correct versions of the current equations.
 
-## 5.03  Where imagination can go next without outrunning the proof
+## 6.03  Where imagination can go next without outrunning the proof
 
-**Source:** II Sec. 11 (p. 4); IV table 1 (p. 5)
+**Source:** II Sec. 11 (p. 4); IV table 1 (p. 5); V  ROC-011 (p. 6)
 
 ### Picture this
 
@@ -1712,7 +2002,7 @@ Preserving a vector's norm preserves its mathematical size. The joint model sepa
 
 ### A productive next experiment
 
-Paper IV now compares nearby skaters with and without steering and with a random choice of steering sign. We designed the rule to shrink the gap. A stronger test of emergence would look for an effect we did not build in. If an independently specified pattern survives that comparison, there is a new result to explain. This is a way to investigate emergence without declaring that every composed object has already emerged spontaneously.
+We designed the skaters' steering and picked the clock speeds to try. Could a learner choose its own views from past readings alone and still predict well on new data? Our fixed list of clocks does not answer that question.
 
 ### Thought experiment
 
@@ -1810,16 +2100,27 @@ The appendices make it easy to return from the pictures to the exact references 
 
 **Conditioning:** How strongly small reading errors can affect an answer.
 
-**Ray:** Nonzero vectors treated as the same when they differ by one nonzero multiplier.
-
 **Bit:** One choice between two labels, such as yes and no.
+
+**Task:** The exact question to answer: the next flash, every flash, or the whole position?
+
+**Quotient:** A smaller description that treats members of each chosen group as one.
+
+**Closure:** Here, keeping enough distinctions to update the description and answer the same question again.
+
+**Causal history:** The readings available up to now. No peeking at tomorrow.
+
+**GCD:** Greatest common divisor. The biggest whole number that divides every number on a list evenly.
+
+**Codebook:** A list of allowed possibilities, such as thirty equally spaced positions.
 
 # Source editions
 
-- [Paper I](01.%20The%20Divine%20Blueprint.pdf): SHA-256 32e135aaf4d76df8f95fdc1a26e6edda39005549700709611d886d38fee73e49
-- [Paper II](02.%20Recursive%20Generative%20Ontology.pdf): SHA-256 24a21760640178871bf50ad10740a750657641dac2390b5280caeaa377b5d183
-- [Paper III](03.%20Invariant-Preserving%20Translation.pdf): SHA-256 7b11c7c8e57f5a550f64733754acf54b42cf83706baff061f6c12f1ba0894720
-- [Paper IV](04.%20Recursive%20Participatory%20Dynamics.pdf): SHA-256 55c8d04531d6d3490cab3557db276155f28eae4ecdd1f65e6b9207b0e69f4799
+- [Paper I](01.%20The%20Divine%20Blueprint.pdf): SHA-256 b13ba5e678920fc98397730f8ba4d41126733b33ea01f81a239ebe824abb504d
+- [Paper II](02.%20Recursive%20Generative%20Ontology.pdf): SHA-256 7465b235e44b91634b6efd97684a54a1ce169c25bc65d12a801123fc1b12a573
+- [Paper III](03.%20Invariant-Preserving%20Translation.pdf): SHA-256 46934b82139985bd4ffe6383ceae66349da0d757c60d1dd952cd8d8ddce8d974
+- [Paper IV](04.%20Recursive%20Participatory%20Dynamics.pdf): SHA-256 b3154d667eeeee2cae59cae6033f33674d8ef53e4dd41d07faae87e862daf674
+- [Paper V](05.%20Recursive%20Observational%20Closure.pdf): SHA-256 ca45b64046c2f4d985ec2f014561b20db0c9c471833eb28f5457c3eb2378121c
 
 # Source validation snapshot
 
@@ -1827,11 +2128,11 @@ The appendices make it easy to return from the pictures to the exact references 
 {
   "coverage_percent": 100.0,
   "missed": 0,
-  "passed": 348,
+  "passed": 360,
   "provenance": "Shared series run: data/publication/validation.json",
   "skipped": 0,
-  "snapshot": "4677a3875c5127abcc63cb40154d7289f1889f0006aa2e0ad8f0dab90e37fd43",
-  "statements": 2247,
+  "snapshot": "1d7c5633771303972fbab28301edec898d2d37cb721a830e321d761e89ba0b8d",
+  "statements": 2398,
   "warnings": 1,
   "xfailed": 0
 }

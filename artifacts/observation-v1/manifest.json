@@ -1,0 +1,68 @@
+{
+  "claims": [
+    "ROC-001",
+    "ROC-002",
+    "ROC-003",
+    "ROC-004",
+    "ROC-005",
+    "ROC-006",
+    "ROC-007",
+    "ROC-008",
+    "ROC-009",
+    "ROC-010",
+    "ROC-011",
+    "ROC-012"
+  ],
+  "config": {
+    "acquisition": "one synchronous classical phase per slot, common origin and units; 0 shots, no missing data or retries",
+    "arithmetic": "fixed codebooks and rules; no training, histories or warm-up except F2; see manuscript for costs",
+    "domains": [
+      8,
+      30
+    ],
+    "noise": "independent normal per slot incl duplicates; common mode multiplies one base error by orders",
+    "pool": [
+      6,
+      10,
+      14,
+      15
+    ],
+    "precision": "binary64/complex128; exact integer labels",
+    "precision_bits": [
+      2,
+      4,
+      6,
+      8,
+      10
+    ],
+    "protocol": "known classical labels or simulated expectations; not sequential projections",
+    "ranking": "minimize calibration MSE and exact ambiguity; lexicographic tie order; retain equal objectives",
+    "repetitions": 8,
+    "search": "all 3-leaf multisets, 6 bits per leaf, no calibration fitting; score even phases; odd test",
+    "seed_noise": 5101,
+    "seed_random": 5104,
+    "seed_split": 5102,
+    "seed_test": 5103,
+    "sigma": 0.08,
+    "target": "Z30 current index; squared chord risk; report lowest index on score ties within 1e-12",
+    "tolerance": 1e-12,
+    "version": "observation-v1"
+  },
+  "numpy": "2.0.2",
+  "outputs": {
+    "data.json": "1a2c2324f62f964298db54a1d779f1726028aa1ff5f954ae19d13ebfbb3c5861"
+  },
+  "python": "3.9.20",
+  "source_sha256": {
+    "code/core/geometry.py": "751b9a8ff164499c4d93b8f3f71e3ce8a3d7aeb739d57e66ed862a564b91fc1f",
+    "code/core/observational_closure.py": "19f5ee2ba943a7be7f709a72ea25ef19c04c203acf4ca0267bd2c0f839865f0d",
+    "code/core/observations.py": "770d48a6bab272184e9620262df2f9511f0bf66565606835f7994e655327aba6",
+    "code/core/participation.py": "640a249b521982687c84123912b450229f14d31d2ae4eb8e2cfee1ffb11804a9",
+    "code/core/scale_models.py": "d802a2cd22e045fa3c5e6f70001432318ae12c18196d4972b9afe85a76cbf5a8",
+    "code/core/self_replication.py": "c92792c24b5a38b28e6f86feee2df8277bfc1208a884a058296feb380168b6a5",
+    "code/core/translation.py": "12da981067185d25060d32a225f613636ca4c74b364c99222587833bc61439cf",
+    "experiments/observation_run.py": "a509c172e1eb3f745c89a39904b659ac88593e4cbcdc2d47877166aae00e49ea",
+    "tools/publication-requirements.txt": "798a2520cab815c5ede41fc879029f835323ac21ddb11df7639f87e686f5fc19"
+  },
+  "sympy": "1.14.0"
+}

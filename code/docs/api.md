@@ -54,7 +54,7 @@ linear readouts. `core.translation.observed_update` applies it to dynamics;
 `geometric_channel` needs level zero, subsequent Kraus families and a
 residual family. `cyclic_observation` is the one-shift mixture; only on
 the swap sector is it also the infinite geometric sum. For domains and
-negative controls see [Paper III](../../docs/papers/INVARIANT_PRESERVING_TRANSLATION.md).
+negative controls see [Paper III](../../docs/papers/03.%20Invariant-Preserving%20Translation.md).
 
 ### Participation
 
@@ -62,3 +62,12 @@ negative controls see [Paper III](../../docs/papers/INVARIANT_PRESERVING_TRANSLA
 paths. Use `causal(previous, present, alpha)` for a known turn, `access` for
 finite linear models, and `pair` for simultaneous full-feature control.
 Check both statuses before advancing. See [Paper IV](../../paper/recursive-participatory-dynamics/manuscript.md).
+
+## Observational closure
+
+[Paper V](../../docs/papers/05.%20Recursive%20Observational%20Closure.md)
+uses core.observational_closure. Call refine on exact finite tables for an
+offline quotient; feed only observed symbols to beliefs. Use basis for
+rational matrices and numerical for IV's SVD diagnostics. Decode requires
+ordered unit phases (6, 10, 15); central returns all tied candidates.
+No hidden phase or future samples are decoder inputs.

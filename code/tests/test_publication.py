@@ -41,7 +41,7 @@ def sample(root):
                  compatibility=name)
         files[p["source"]] = b"authored"
         if roman != "I":
-            p["reader"] = f"docs/papers/{roman}.md"
+            p["reader"] = "docs/papers/"+inputs.stem(p)+".md"
         series["papers"].append(p)
     files[series["companion"]["source"]] = b"guide"
     files["paper/papers.json"] = inputs.encoded(series)
@@ -165,7 +165,7 @@ def test_series_policy_and_reference_ownership(tmp_path):
     # Only current research identities have ordinals; formats do not.
     assert len(inputs.current(d)["papers"]) == 4
     refs.check_prose("three observers\nHistorical: three papers / 328 tests","history")
-    for text in ("all three papers","{{ref:unknown}}"):
+    for text in ("all three papers","four research drafts","{{ref:unknown}}"):
         with pytest.raises(ValueError):
             refs.check_prose(text,"bad")
     papers = {"IV":dict(version="1")}
@@ -180,6 +180,35 @@ def test_series_policy_and_reference_ownership(tmp_path):
         refs.resolve("{{target:IV:theorem:move}}",index,papers,"test")
     with pytest.raises(ValueError,match="duplicate"):
         refs.markers("{{section:a}}{{section:a}}","IV")
+
+
+def test_reserved_ordinals_and_numbered_readers(tmp_path):
+    files = sample(tmp_path)
+    d = json.loads(files["paper/papers.json"])
+    for n, k in [(4,"IV"), (5,"V"), (9,"IX"), (10,"X")]:
+        p = dict(d["papers"][1], id=k, ordinal=n, title="New, "+k, source=f"paper/{k}.md")
+        name = f"{n:02}. New, {k}"
+        files[p["source"]] = b"source"
+        p.update(compatibility=name+".pdf", pdf="docs/papers/"+name+".pdf",
+                 reader="docs/papers/"+name+".md")
+        d["papers"].append(p)
+        d["companion"]["depends_on"].append(k)
+    def outputs():
+        return inputs.targets({**files,"paper/papers.json":inputs.encoded(d)})
+    assert len([k for k in outputs() if k.endswith(".pdf") and "/" not in k]) == 8
+    assert "01. First.pdf" in outputs() and "10. New, X.pdf" in outputs()
+    d["papers"][3].update(current=False,status="reserved")
+    d["companion"]["depends_on"].remove("IV")
+    assert "04. New, IV.pdf" not in outputs() and "05. New, V.pdf" in outputs()
+    assert b"05.%20New%2C%20V.md" in inputs.listing(inputs.current(d),"README.md")
+    d["papers"][4]["title"] = "Renamed"
+    with pytest.raises(ValueError,match="PDF paths"):
+        outputs()
+    d["papers"][4].update(pdf="docs/papers/05. Renamed.pdf", compatibility="05. Renamed.pdf")
+    with pytest.raises(ValueError,match="reader path"):
+        outputs()
+    d["papers"][4]["reader"] = "docs/papers/05. Renamed.md"
+    assert "docs/papers/05. Renamed.md" in outputs()
 
 
 def test_destination_stays_with_heading_after_page_break():
@@ -255,7 +284,7 @@ def test_postbuild_inventory_and_links(tmp_path):
     files = publish(tmp_path)
     for path in [inputs.BUILD, inputs.VALIDATION, *PUBLIC_PDFS,
                  "docs/papers/TLDR-ELI5.md", "docs/papers/TLDR-ELI5.build.json",
-                 "docs/papers/II.md","docs/papers/TLDR-ELI5-source.zip","data/publication/references.json"]:
+                 "docs/papers/02. Second.md","docs/papers/TLDR-ELI5-source.zip","data/publication/references.json"]:
         bad = files.copy()
         del bad[path]
         with pytest.raises(ValueError):

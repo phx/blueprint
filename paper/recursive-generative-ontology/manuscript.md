@@ -224,6 +224,8 @@ branches and a collective observable not fixed by the construction. Compare
 the same initial ensemble under coupled, uncoupled and randomized controls,
 with the statistic and rejection rule fixed in advance. The present work
 tests representability and span, not spontaneous collective organization.
+In {{target:V:section:harmonics}}, three prescribed views recover the
+circle phase together. The observers and their shared clock are supplied.
 
 ## {{section:translation}}. From succession to translation
 

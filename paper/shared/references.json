@@ -23,5 +23,25 @@
     "Boyd (2008)",
     "Boyd, S. (2008). Observability and state estimation. EE263, Lecture 19, Stanford University.",
     "https://ee263.stanford.edu/archive/observ.pdf"
+  ],
+  "hopcroft": [
+    "Hopcroft (1971)",
+    "Hopcroft, J. (1971). An n log n Algorithm for Minimizing States in a Finite Automaton. Stanford STAN-CS-71-190.",
+    "https://www.cs.cmu.edu/~cdm/resources/Hopcroft1971.pdf"
+  ],
+  "predictive": [
+    "Shalizi and Crutchfield (2001)",
+    "Shalizi, C. R. and Crutchfield, J. P. (2001). Computational mechanics: pattern and prediction, structure and simplicity. Journal of Statistical Physics 104.",
+    "https://arxiv.org/abs/cond-mat/9907176"
+  ],
+  "bottleneck": [
+    "Tishby et al. (1999)",
+    "Tishby, N., Pereira, F. C. and Bialek, W. (1999). The information bottleneck method. arXiv:physics/0004057.",
+    "https://arxiv.org/abs/physics/0004057"
+  ],
+  "higham": [
+    "Higham (2002)",
+    "Higham, N. J. (2002). Accuracy and Stability of Numerical Algorithms, second edition, chapter 20. SIAM.",
+    "https://epubs.siam.org/doi/10.1137/1.9780898718027.ch20"
   ]
 }

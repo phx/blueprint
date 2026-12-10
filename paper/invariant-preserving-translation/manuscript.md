@@ -195,6 +195,9 @@ contradicts the fiber condition, even without numerical error.
 {{target:IV:section:memory}} changes the observation to a pair of ideal
 records. This restores prediction on the known circle, not for a sequence
 of projective outcomes on one specimen. Neither protocol is repeated noise.
+{{target:V:section:depth}} distinguishes stacking channels on a fresh
+input from feeding their result back. {{target:V:section:refinement}}
+asks which distinctions suffice for every future output.
 
 ## {{section:joint}}. Testing the same subsystem (IPT-007)
 

@@ -27,6 +27,12 @@ resolved input. From the extracted root with the pinned environment, create
 `docs/papers/` and run `python paper/tldr-eli5/build_guide.py < resolved.json`
 to inspect that edition. This replay is not a publication update.
 
+The wheel, clock, budget, contrast and steering figures in Part V read
+selected traces from [observation-v1](../../artifacts/observation-v1/data.json)
+via the resolved input. The routing table compares independent slot errors
+with a single error before the clocks split. See the [run configuration](../../artifacts/observation-v1/manifest.json)
+for the seeds and domains. No figure draws new samples.
+
 ## Import reference
 
 The supplied December 9 companion has 71 pages, 42 chapters and 19 diagrams.

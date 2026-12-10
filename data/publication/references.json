@@ -929,7 +929,7 @@
     "page": 1,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
     "proof": "docs/extensions/DERIVATIONS.md",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "section": "II:section:succession",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "status": "proved_under_assumptions",
@@ -943,7 +943,7 @@
     "page": 2,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
     "proof": "docs/extensions/DERIVATIONS.md",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "section": "II:section:examples",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "status": "proved_under_assumptions",
@@ -957,7 +957,7 @@
     "page": 2,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
     "proof": "docs/extensions/DERIVATIONS.md",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "section": "II:section:examples",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "status": "proved_under_assumptions",
@@ -971,7 +971,7 @@
     "page": 2,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
     "proof": "docs/extensions/DERIVATIONS.md",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "section": "II:section:examples",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "status": "proved_under_assumptions",
@@ -985,7 +985,7 @@
     "page": 2,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
     "proof": "docs/extensions/DERIVATIONS.md",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "section": "II:section:examples",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "status": "proved_under_assumptions",
@@ -999,7 +999,7 @@
     "page": 2,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
     "proof": "docs/extensions/JOINT_MODELS.md",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "section": "II:section:composition",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "status": "proved_under_assumptions",
@@ -1013,7 +1013,7 @@
     "page": 2,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
     "proof": "docs/extensions/JOINT_MODELS.md",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "section": "II:section:composition",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "status": "proved_under_assumptions",
@@ -1027,7 +1027,7 @@
     "page": 2,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
     "proof": "docs/extensions/JOINT_MODELS.md",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "section": "II:section:composition",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "status": "proved_under_assumptions",
@@ -1041,7 +1041,7 @@
     "page": 2,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
     "proof": "docs/extensions/JOINT_MODELS.md",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "section": "II:section:composition",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "status": "proved_under_assumptions",
@@ -1055,7 +1055,7 @@
     "page": 3,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
     "proof": "docs/extensions/JOINT_MODELS.md",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "section": "II:section:stability",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "status": "proved_under_assumptions",
@@ -1069,7 +1069,7 @@
     "page": 3,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
     "proof": "docs/extensions/JOINT_MODELS.md",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "section": "II:section:stability",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "status": "proved_under_assumptions",
@@ -1083,7 +1083,7 @@
     "page": 3,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
     "proof": "docs/extensions/JOINT_MODELS.md",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "section": "II:section:stability",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "status": "proved_under_assumptions",
@@ -1097,7 +1097,7 @@
     "page": 3,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
     "proof": "docs/extensions/JOINT_MODELS.md",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "section": "II:section:laws",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "status": "proved_under_assumptions",
@@ -1111,7 +1111,7 @@
     "page": 3,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
     "proof": "docs/extensions/JOINT_MODELS.md",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "section": "II:section:laws",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "status": "proved_under_assumptions",
@@ -1125,7 +1125,7 @@
     "page": 3,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
     "proof": "docs/extensions/JOINT_MODELS.md",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "section": "II:section:stability",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "status": "proved_under_assumptions",
@@ -1139,7 +1139,7 @@
     "page": 3,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
     "proof": "docs/extensions/JOINT_MODELS.md",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "section": "II:section:laws",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "status": "proved_under_assumptions",
@@ -1153,7 +1153,7 @@
     "page": 2,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
     "proof": "docs/extensions/DERIVATIONS.md",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "section": "II:section:circle",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "status": "proved_under_assumptions",
@@ -1167,7 +1167,7 @@
     "page": 2,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
     "proof": "docs/extensions/DERIVATIONS.md",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "section": "II:section:circle",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "status": "proved_under_assumptions",
@@ -1181,7 +1181,7 @@
     "page": 3,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
     "proof": "docs/extensions/JOINT_MODELS.md",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "section": "II:section:laws",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "status": "proved_under_assumptions",
@@ -1195,7 +1195,7 @@
     "page": 3,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
     "proof": "docs/extensions/JOINT_MODELS.md",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "section": "II:section:laws",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "status": "proved_under_assumptions",
@@ -1209,7 +1209,7 @@
     "page": 3,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
     "proof": "docs/extensions/JOINT_MODELS.md",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "section": "II:section:joint",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "status": "proved_under_assumptions",
@@ -1230,7 +1230,7 @@
     "number": "2",
     "page": 1,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "version": "1.0"
   },
@@ -1240,7 +1240,7 @@
     "number": "5",
     "page": 2,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "version": "1.0"
   },
@@ -1250,7 +1250,7 @@
     "number": "6",
     "page": 2,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "version": "1.0"
   },
@@ -1260,7 +1260,7 @@
     "number": "10",
     "page": 4,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "version": "1.0"
   },
@@ -1270,7 +1270,7 @@
     "number": "4",
     "page": 2,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "version": "1.0"
   },
@@ -1280,7 +1280,7 @@
     "number": "9",
     "page": 3,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "version": "1.0"
   },
@@ -1290,7 +1290,7 @@
     "number": "7",
     "page": 3,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "version": "1.0"
   },
@@ -1300,7 +1300,7 @@
     "number": "11",
     "page": 4,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "version": "1.0"
   },
@@ -1310,7 +1310,7 @@
     "number": "1",
     "page": 1,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "version": "1.0"
   },
@@ -1320,7 +1320,7 @@
     "number": "8",
     "page": 3,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "version": "1.0"
   },
@@ -1330,7 +1330,7 @@
     "number": "3",
     "page": 1,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "version": "1.0"
   },
@@ -1340,7 +1340,7 @@
     "number": "12",
     "page": 5,
     "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
-    "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+    "reader": "docs/papers/02. Recursive Generative Ontology.md",
     "source": "paper/recursive-generative-ontology/manuscript.md",
     "version": "1.0"
   },
@@ -1352,7 +1352,7 @@
     "page": 1,
     "pdf": "docs/papers/03. Invariant-Preserving Translation.pdf",
     "proof": "paper/invariant-preserving-translation/manuscript.md",
-    "reader": "docs/papers/INVARIANT_PRESERVING_TRANSLATION.md",
+    "reader": "docs/papers/03. Invariant-Preserving Translation.md",
     "section": "III:section:fiber",
     "source": "paper/invariant-preserving-translation/manuscript.md",
     "status": "conditional_derivation",
@@ -1366,7 +1366,7 @@
     "page": 1,
     "pdf": "docs/papers/03. Invariant-Preserving Translation.pdf",
     "proof": "paper/invariant-preserving-translation/manuscript.md",
-    "reader": "docs/papers/INVARIANT_PRESERVING_TRANSLATION.md",
+    "reader": "docs/papers/03. Invariant-Preserving Translation.md",
     "section": "III:section:geometry",
     "source": "paper/invariant-preserving-translation/manuscript.md",
     "status": "conditional_derivation",
@@ -1380,7 +1380,7 @@
     "page": 2,
     "pdf": "docs/papers/03. Invariant-Preserving Translation.pdf",
     "proof": "paper/invariant-preserving-translation/manuscript.md",
-    "reader": "docs/papers/INVARIANT_PRESERVING_TRANSLATION.md",
+    "reader": "docs/papers/03. Invariant-Preserving Translation.md",
     "section": "III:section:scale",
     "source": "paper/invariant-preserving-translation/manuscript.md",
     "status": "conditional_derivation",
@@ -1394,7 +1394,7 @@
     "page": 2,
     "pdf": "docs/papers/03. Invariant-Preserving Translation.pdf",
     "proof": "paper/invariant-preserving-translation/manuscript.md",
-    "reader": "docs/papers/INVARIANT_PRESERVING_TRANSLATION.md",
+    "reader": "docs/papers/03. Invariant-Preserving Translation.md",
     "section": "III:section:approximation",
     "source": "paper/invariant-preserving-translation/manuscript.md",
     "status": "conditional_derivation",
@@ -1408,7 +1408,7 @@
     "page": 2,
     "pdf": "docs/papers/03. Invariant-Preserving Translation.pdf",
     "proof": "paper/invariant-preserving-translation/manuscript.md",
-    "reader": "docs/papers/INVARIANT_PRESERVING_TRANSLATION.md",
+    "reader": "docs/papers/03. Invariant-Preserving Translation.md",
     "section": "III:section:channels",
     "source": "paper/invariant-preserving-translation/manuscript.md",
     "status": "explicit_construction",
@@ -1422,7 +1422,7 @@
     "page": 3,
     "pdf": "docs/papers/03. Invariant-Preserving Translation.pdf",
     "proof": "paper/invariant-preserving-translation/manuscript.md",
-    "reader": "docs/papers/INVARIANT_PRESERVING_TRANSLATION.md",
+    "reader": "docs/papers/03. Invariant-Preserving Translation.md",
     "section": "III:section:windows",
     "source": "paper/invariant-preserving-translation/manuscript.md",
     "status": "explicit_construction",
@@ -1436,7 +1436,7 @@
     "page": 4,
     "pdf": "docs/papers/03. Invariant-Preserving Translation.pdf",
     "proof": "paper/invariant-preserving-translation/manuscript.md",
-    "reader": "docs/papers/INVARIANT_PRESERVING_TRANSLATION.md",
+    "reader": "docs/papers/03. Invariant-Preserving Translation.md",
     "section": "III:section:joint",
     "source": "paper/invariant-preserving-translation/manuscript.md",
     "status": "explicit_construction",
@@ -1450,7 +1450,7 @@
     "page": 4,
     "pdf": "docs/papers/03. Invariant-Preserving Translation.pdf",
     "proof": "paper/invariant-preserving-translation/manuscript.md",
-    "reader": "docs/papers/INVARIANT_PRESERVING_TRANSLATION.md",
+    "reader": "docs/papers/03. Invariant-Preserving Translation.md",
     "section": "III:section:meaning",
     "source": "paper/invariant-preserving-translation/manuscript.md",
     "status": "explicit_construction",
@@ -1471,7 +1471,7 @@
     "number": "4",
     "page": 2,
     "pdf": "docs/papers/03. Invariant-Preserving Translation.pdf",
-    "reader": "docs/papers/INVARIANT_PRESERVING_TRANSLATION.md",
+    "reader": "docs/papers/03. Invariant-Preserving Translation.md",
     "source": "paper/invariant-preserving-translation/manuscript.md",
     "version": "1.0"
   },
@@ -1481,7 +1481,7 @@
     "number": "5",
     "page": 2,
     "pdf": "docs/papers/03. Invariant-Preserving Translation.pdf",
-    "reader": "docs/papers/INVARIANT_PRESERVING_TRANSLATION.md",
+    "reader": "docs/papers/03. Invariant-Preserving Translation.md",
     "source": "paper/invariant-preserving-translation/manuscript.md",
     "version": "1.0"
   },
@@ -1491,7 +1491,7 @@
     "number": "9",
     "page": 5,
     "pdf": "docs/papers/03. Invariant-Preserving Translation.pdf",
-    "reader": "docs/papers/INVARIANT_PRESERVING_TRANSLATION.md",
+    "reader": "docs/papers/03. Invariant-Preserving Translation.md",
     "source": "paper/invariant-preserving-translation/manuscript.md",
     "version": "1.0"
   },
@@ -1501,7 +1501,7 @@
     "number": "1",
     "page": 1,
     "pdf": "docs/papers/03. Invariant-Preserving Translation.pdf",
-    "reader": "docs/papers/INVARIANT_PRESERVING_TRANSLATION.md",
+    "reader": "docs/papers/03. Invariant-Preserving Translation.md",
     "source": "paper/invariant-preserving-translation/manuscript.md",
     "version": "1.0"
   },
@@ -1511,7 +1511,7 @@
     "number": "2",
     "page": 1,
     "pdf": "docs/papers/03. Invariant-Preserving Translation.pdf",
-    "reader": "docs/papers/INVARIANT_PRESERVING_TRANSLATION.md",
+    "reader": "docs/papers/03. Invariant-Preserving Translation.md",
     "source": "paper/invariant-preserving-translation/manuscript.md",
     "version": "1.0"
   },
@@ -1521,7 +1521,7 @@
     "number": "7",
     "page": 4,
     "pdf": "docs/papers/03. Invariant-Preserving Translation.pdf",
-    "reader": "docs/papers/INVARIANT_PRESERVING_TRANSLATION.md",
+    "reader": "docs/papers/03. Invariant-Preserving Translation.md",
     "source": "paper/invariant-preserving-translation/manuscript.md",
     "version": "1.0"
   },
@@ -1531,7 +1531,7 @@
     "number": "8",
     "page": 4,
     "pdf": "docs/papers/03. Invariant-Preserving Translation.pdf",
-    "reader": "docs/papers/INVARIANT_PRESERVING_TRANSLATION.md",
+    "reader": "docs/papers/03. Invariant-Preserving Translation.md",
     "source": "paper/invariant-preserving-translation/manuscript.md",
     "version": "1.0"
   },
@@ -1541,7 +1541,7 @@
     "number": "3",
     "page": 2,
     "pdf": "docs/papers/03. Invariant-Preserving Translation.pdf",
-    "reader": "docs/papers/INVARIANT_PRESERVING_TRANSLATION.md",
+    "reader": "docs/papers/03. Invariant-Preserving Translation.md",
     "source": "paper/invariant-preserving-translation/manuscript.md",
     "version": "1.0"
   },
@@ -1551,7 +1551,7 @@
     "number": "6",
     "page": 3,
     "pdf": "docs/papers/03. Invariant-Preserving Translation.pdf",
-    "reader": "docs/papers/INVARIANT_PRESERVING_TRANSLATION.md",
+    "reader": "docs/papers/03. Invariant-Preserving Translation.md",
     "source": "paper/invariant-preserving-translation/manuscript.md",
     "version": "1.0"
   },
@@ -1563,7 +1563,7 @@
     "page": 1,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
     "proof": "paper/recursive-participatory-dynamics/manuscript.md",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "section": "IV:section:records",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "status": "conditional_derivation",
@@ -1577,7 +1577,7 @@
     "page": 2,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
     "proof": "paper/recursive-participatory-dynamics/manuscript.md",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "section": "IV:section:memory",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "status": "conditional_derivation",
@@ -1591,7 +1591,7 @@
     "page": 2,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
     "proof": "paper/recursive-participatory-dynamics/manuscript.md",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "section": "IV:section:prediction",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "status": "conditional_derivation",
@@ -1605,7 +1605,7 @@
     "page": 3,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
     "proof": "paper/recursive-participatory-dynamics/manuscript.md",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "section": "IV:section:sensors",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "status": "conditional_derivation",
@@ -1619,7 +1619,7 @@
     "page": 3,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
     "proof": "paper/recursive-participatory-dynamics/manuscript.md",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "section": "IV:section:feedback",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "status": "conditional_derivation",
@@ -1633,7 +1633,7 @@
     "page": 3,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
     "proof": "paper/recursive-participatory-dynamics/manuscript.md",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "section": "IV:section:interaction",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "status": "conditional_derivation",
@@ -1647,7 +1647,7 @@
     "page": 4,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
     "proof": "paper/recursive-participatory-dynamics/manuscript.md",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "section": "IV:section:heading",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "status": "conditional_derivation",
@@ -1661,7 +1661,7 @@
     "page": 4,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
     "proof": "paper/recursive-participatory-dynamics/manuscript.md",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "section": "IV:section:distance",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "status": "conditional_derivation",
@@ -1675,7 +1675,7 @@
     "page": 4,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
     "proof": "paper/recursive-participatory-dynamics/manuscript.md",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "section": "IV:section:learning",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "status": "conditional_derivation",
@@ -1689,7 +1689,7 @@
     "page": 5,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
     "proof": "paper/recursive-participatory-dynamics/manuscript.md",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "section": "IV:section:bits",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "status": "conditional_derivation",
@@ -1701,7 +1701,7 @@
     "number": "1",
     "page": 2,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "version": "1.0"
   },
@@ -1720,7 +1720,7 @@
     "number": "11",
     "page": 5,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "version": "1.0"
   },
@@ -1730,7 +1730,7 @@
     "number": "9",
     "page": 4,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "version": "1.0"
   },
@@ -1740,7 +1740,7 @@
     "number": "12",
     "page": 5,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "version": "1.0"
   },
@@ -1750,7 +1750,7 @@
     "number": "6",
     "page": 3,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "version": "1.0"
   },
@@ -1760,7 +1760,7 @@
     "number": "8",
     "page": 4,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "version": "1.0"
   },
@@ -1770,7 +1770,7 @@
     "number": "7",
     "page": 3,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "version": "1.0"
   },
@@ -1780,7 +1780,7 @@
     "number": "10",
     "page": 4,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "version": "1.0"
   },
@@ -1790,7 +1790,7 @@
     "number": "3",
     "page": 2,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "version": "1.0"
   },
@@ -1800,7 +1800,7 @@
     "number": "4",
     "page": 2,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "version": "1.0"
   },
@@ -1810,7 +1810,7 @@
     "number": "2",
     "page": 1,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "version": "1.0"
   },
@@ -1820,7 +1820,7 @@
     "number": "5",
     "page": 3,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "version": "1.0"
   },
@@ -1830,7 +1830,7 @@
     "number": "1",
     "page": 1,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "version": "1.0"
   },
@@ -1840,7 +1840,7 @@
     "number": "1",
     "page": 5,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "version": "1.0"
   },
@@ -1850,7 +1850,7 @@
     "number": "2",
     "page": 3,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
     "version": "1.0"
   },
@@ -1860,44 +1860,381 @@
     "number": "1",
     "page": 2,
     "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
-    "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+    "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
     "source": "paper/recursive-participatory-dynamics/manuscript.md",
+    "version": "1.0"
+  },
+  "V:claim:ROC-001": {
+    "destination": "section-task",
+    "edition": "current",
+    "evidence": "observation-v1",
+    "number": "ROC-001",
+    "page": 1,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "proof": "paper/recursive-observational-closure/manuscript.md",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "section": "V:section:task",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "status": "conditional_derivation",
+    "version": "1.0"
+  },
+  "V:claim:ROC-002": {
+    "destination": "section-pool",
+    "edition": "current",
+    "evidence": "observation-v1",
+    "number": "ROC-002",
+    "page": 1,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "proof": "paper/recursive-observational-closure/manuscript.md",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "section": "V:section:pool",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "status": "conditional_derivation",
+    "version": "1.0"
+  },
+  "V:claim:ROC-003": {
+    "destination": "section-refinement",
+    "edition": "current",
+    "evidence": "observation-v1",
+    "number": "ROC-003",
+    "page": 2,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "proof": "paper/recursive-observational-closure/manuscript.md",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "section": "V:section:refinement",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "status": "conditional_derivation",
+    "version": "1.0"
+  },
+  "V:claim:ROC-004": {
+    "destination": "section-linear",
+    "edition": "current",
+    "evidence": "observation-v1",
+    "number": "ROC-004",
+    "page": 2,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "proof": "paper/recursive-observational-closure/manuscript.md",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "section": "V:section:linear",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "status": "conditional_derivation",
+    "version": "1.0"
+  },
+  "V:claim:ROC-005": {
+    "destination": "section-harmonics",
+    "edition": "current",
+    "evidence": "observation-v1",
+    "number": "ROC-005",
+    "page": 3,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "proof": "paper/recursive-observational-closure/manuscript.md",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "section": "V:section:harmonics",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "status": "conditional_derivation",
+    "version": "1.0"
+  },
+  "V:claim:ROC-006": {
+    "destination": "section-noise",
+    "edition": "current",
+    "evidence": "observation-v1",
+    "number": "ROC-006",
+    "page": 4,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "proof": "paper/recursive-observational-closure/manuscript.md",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "section": "V:section:noise",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "status": "conditional_derivation",
+    "version": "1.0"
+  },
+  "V:claim:ROC-007": {
+    "destination": "section-cycle",
+    "edition": "current",
+    "evidence": "observation-v1",
+    "number": "ROC-007",
+    "page": 4,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "proof": "paper/recursive-observational-closure/manuscript.md",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "section": "V:section:cycle",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "status": "conditional_derivation",
+    "version": "1.0"
+  },
+  "V:claim:ROC-008": {
+    "destination": "section-depth",
+    "edition": "current",
+    "evidence": "observation-v1",
+    "number": "ROC-008",
+    "page": 5,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "proof": "paper/recursive-observational-closure/manuscript.md",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "section": "V:section:depth",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "status": "conditional_derivation",
+    "version": "1.0"
+  },
+  "V:claim:ROC-009": {
+    "destination": "section-bounds",
+    "edition": "current",
+    "evidence": "observation-v1",
+    "number": "ROC-009",
+    "page": 5,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "proof": "paper/recursive-observational-closure/manuscript.md",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "section": "V:section:bounds",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "status": "conditional_derivation",
+    "version": "1.0"
+  },
+  "V:claim:ROC-010": {
+    "destination": "section-resources",
+    "edition": "current",
+    "evidence": "observation-v1",
+    "number": "ROC-010",
+    "page": 6,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "proof": "paper/recursive-observational-closure/manuscript.md",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "section": "V:section:resources",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "status": "conditional_derivation",
+    "version": "1.0"
+  },
+  "V:claim:ROC-011": {
+    "destination": "section-design",
+    "edition": "current",
+    "evidence": "observation-v1",
+    "number": "ROC-011",
+    "page": 6,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "proof": "paper/recursive-observational-closure/manuscript.md",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "section": "V:section:design",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "status": "finite_comparison",
+    "version": "1.0"
+  },
+  "V:claim:ROC-012": {
+    "destination": "section-evidence",
+    "edition": "current",
+    "evidence": "observation-v1",
+    "number": "ROC-012",
+    "page": 7,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "proof": "paper/recursive-observational-closure/manuscript.md",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "section": "V:section:evidence",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "status": "counterexample",
+    "version": "1.0"
+  },
+  "V:equation:trees": {
+    "destination": "equation-trees",
+    "edition": "current",
+    "number": "1",
+    "page": 3,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "version": "1.0"
+  },
+  "V:experiment:observation-v1": {
+    "destination": "section-evidence",
+    "edition": "current",
+    "number": "observation-v1",
+    "page": 7,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "source": "artifacts/observation-v1/manifest.json",
+    "version": "1.0"
+  },
+  "V:section:bounds": {
+    "destination": "section-bounds",
+    "edition": "current",
+    "number": "9",
+    "page": 5,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "version": "1.0"
+  },
+  "V:section:cycle": {
+    "destination": "section-cycle",
+    "edition": "current",
+    "number": "7",
+    "page": 4,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "version": "1.0"
+  },
+  "V:section:depth": {
+    "destination": "section-depth",
+    "edition": "current",
+    "number": "8",
+    "page": 5,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "version": "1.0"
+  },
+  "V:section:design": {
+    "destination": "section-design",
+    "edition": "current",
+    "number": "11",
+    "page": 6,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "version": "1.0"
+  },
+  "V:section:evidence": {
+    "destination": "section-evidence",
+    "edition": "current",
+    "number": "12",
+    "page": 7,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "version": "1.0"
+  },
+  "V:section:harmonics": {
+    "destination": "section-harmonics",
+    "edition": "current",
+    "number": "5",
+    "page": 3,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "version": "1.0"
+  },
+  "V:section:linear": {
+    "destination": "section-linear",
+    "edition": "current",
+    "number": "4",
+    "page": 2,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "version": "1.0"
+  },
+  "V:section:noise": {
+    "destination": "section-noise",
+    "edition": "current",
+    "number": "6",
+    "page": 4,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "version": "1.0"
+  },
+  "V:section:pool": {
+    "destination": "section-pool",
+    "edition": "current",
+    "number": "2",
+    "page": 1,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "version": "1.0"
+  },
+  "V:section:refinement": {
+    "destination": "section-refinement",
+    "edition": "current",
+    "number": "3",
+    "page": 2,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "version": "1.0"
+  },
+  "V:section:resources": {
+    "destination": "section-resources",
+    "edition": "current",
+    "number": "10",
+    "page": 6,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "version": "1.0"
+  },
+  "V:section:task": {
+    "destination": "section-task",
+    "edition": "current",
+    "number": "1",
+    "page": 1,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "version": "1.0"
+  },
+  "V:table:scope": {
+    "destination": "table-scope",
+    "edition": "current",
+    "number": "1",
+    "page": 7,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "version": "1.0"
+  },
+  "V:theorem:gcd": {
+    "destination": "theorem-gcd",
+    "edition": "current",
+    "number": "2",
+    "page": 3,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "source": "paper/recursive-observational-closure/manuscript.md",
+    "version": "1.0"
+  },
+  "V:theorem:minimal": {
+    "destination": "theorem-minimal",
+    "edition": "current",
+    "number": "1",
+    "page": 2,
+    "pdf": "docs/papers/05. Recursive Observational Closure.pdf",
+    "reader": "docs/papers/05. Recursive Observational Closure.md",
+    "source": "paper/recursive-observational-closure/manuscript.md",
     "version": "1.0"
   },
   "guide:figure:I03-scale": {
     "chapter": "I03",
-    "chapter_page": 8,
+    "chapter_page": 9,
     "edition": "current",
     "number": "1",
-    "page": 9,
+    "page": 10,
     "pdf": "docs/papers/TLDR-ELI5.pdf",
     "source": "paper/tldr-eli5/guide.json",
     "targets": [
       "I:equation:original-6",
       "III:claim:IPT-003"
     ],
-    "version": "1.1"
+    "version": "1.2"
   },
   "guide:figure:I04-area": {
     "chapter": "I04",
-    "chapter_page": 10,
+    "chapter_page": 11,
     "edition": "current",
     "number": "2",
-    "page": 10,
+    "page": 11,
     "pdf": "docs/papers/TLDR-ELI5.pdf",
     "source": "paper/tldr-eli5/guide.json",
     "targets": [
       "I:equation:original-7",
       "I:theorem:area-coefficient-a06"
     ],
-    "version": "1.1"
+    "version": "1.2"
   },
   "guide:figure:I09-admissibility": {
     "chapter": "I09",
-    "chapter_page": 15,
+    "chapter_page": 16,
     "edition": "current",
     "number": "3",
-    "page": 16,
+    "page": 17,
     "pdf": "docs/papers/TLDR-ELI5.pdf",
     "source": "paper/tldr-eli5/guide.json",
     "targets": [
@@ -1907,14 +2244,14 @@
       "I:theorem:strict-succession-a03",
       "I:corollary:generative-sequence"
     ],
-    "version": "1.1"
+    "version": "1.2"
   },
   "guide:figure:I17-spectrum": {
     "chapter": "I17",
-    "chapter_page": 25,
+    "chapter_page": 26,
     "edition": "current",
     "number": "4",
-    "page": 26,
+    "page": 27,
     "pdf": "docs/papers/TLDR-ELI5.pdf",
     "source": "paper/tldr-eli5/guide.json",
     "targets": [
@@ -1924,14 +2261,14 @@
       "I:equation:original-49",
       "I:equation:original-50"
     ],
-    "version": "1.1"
+    "version": "1.2"
   },
   "guide:figure:I19-geometric": {
     "chapter": "I19",
-    "chapter_page": 28,
+    "chapter_page": 29,
     "edition": "current",
     "number": "5",
-    "page": 29,
+    "page": 30,
     "pdf": "docs/papers/TLDR-ELI5.pdf",
     "source": "paper/tldr-eli5/guide.json",
     "targets": [
@@ -1940,41 +2277,41 @@
       "I:theorem:coupling-evolution-convergence",
       "I:appendix:validation-boundary"
     ],
-    "version": "1.1"
+    "version": "1.2"
   },
   "guide:figure:II02-budget": {
     "chapter": "II02",
-    "chapter_page": 31,
+    "chapter_page": 32,
     "edition": "current",
     "number": "6",
-    "page": 32,
+    "page": 33,
     "pdf": "docs/papers/TLDR-ELI5.pdf",
     "source": "paper/tldr-eli5/guide.json",
     "targets": [
       "II:claim:C03",
       "II:claim:C04"
     ],
-    "version": "1.1"
+    "version": "1.2"
   },
   "guide:figure:II03-span": {
     "chapter": "II03",
-    "chapter_page": 33,
+    "chapter_page": 34,
     "edition": "current",
     "number": "7",
-    "page": 33,
+    "page": 34,
     "pdf": "docs/papers/TLDR-ELI5.pdf",
     "source": "paper/tldr-eli5/guide.json",
     "targets": [
       "II:claim:C05"
     ],
-    "version": "1.1"
+    "version": "1.2"
   },
   "guide:figure:II04-tensor": {
     "chapter": "II04",
-    "chapter_page": 34,
+    "chapter_page": 35,
     "edition": "current",
     "number": "8",
-    "page": 35,
+    "page": 36,
     "pdf": "docs/papers/TLDR-ELI5.pdf",
     "source": "paper/tldr-eli5/guide.json",
     "targets": [
@@ -1982,14 +2319,14 @@
       "II:claim:C07",
       "IV:claim:RPD-006"
     ],
-    "version": "1.1"
+    "version": "1.2"
   },
   "guide:figure:II05-histories": {
     "chapter": "II05",
-    "chapter_page": 36,
+    "chapter_page": 37,
     "edition": "current",
     "number": "9",
-    "page": 36,
+    "page": 37,
     "pdf": "docs/papers/TLDR-ELI5.pdf",
     "source": "paper/tldr-eli5/guide.json",
     "targets": [
@@ -1997,42 +2334,42 @@
       "II:claim:C09",
       "IV:claim:RPD-002"
     ],
-    "version": "1.1"
+    "version": "1.2"
   },
   "guide:figure:II06-contraction": {
     "chapter": "II06",
-    "chapter_page": 37,
+    "chapter_page": 38,
     "edition": "current",
     "number": "10",
-    "page": 38,
+    "page": 39,
     "pdf": "docs/papers/TLDR-ELI5.pdf",
     "source": "paper/tldr-eli5/guide.json",
     "targets": [
       "II:claim:C10",
       "II:claim:C11"
     ],
-    "version": "1.1"
+    "version": "1.2"
   },
   "guide:figure:II07-tower": {
     "chapter": "II07",
-    "chapter_page": 39,
+    "chapter_page": 40,
     "edition": "current",
     "number": "11",
-    "page": 39,
+    "page": 40,
     "pdf": "docs/papers/TLDR-ELI5.pdf",
     "source": "paper/tldr-eli5/guide.json",
     "targets": [
       "II:claim:C12",
       "II:claim:C15"
     ],
-    "version": "1.1"
+    "version": "1.2"
   },
   "guide:figure:II08-law_state": {
     "chapter": "II08",
-    "chapter_page": 40,
+    "chapter_page": 41,
     "edition": "current",
     "number": "12",
-    "page": 41,
+    "page": 42,
     "pdf": "docs/papers/TLDR-ELI5.pdf",
     "source": "paper/tldr-eli5/guide.json",
     "targets": [
@@ -2040,88 +2377,222 @@
       "II:claim:C14",
       "II:claim:C16"
     ],
-    "version": "1.1"
+    "version": "1.2"
   },
   "guide:figure:II09-circle": {
     "chapter": "II09",
-    "chapter_page": 42,
+    "chapter_page": 43,
     "edition": "current",
     "number": "13",
-    "page": 42,
+    "page": 43,
     "pdf": "docs/papers/TLDR-ELI5.pdf",
     "source": "paper/tldr-eli5/guide.json",
     "targets": [
       "II:claim:C17",
       "II:claim:C18"
     ],
-    "version": "1.1"
+    "version": "1.2"
   },
   "guide:figure:III01-intertwine": {
     "chapter": "III01",
-    "chapter_page": 46,
+    "chapter_page": 47,
     "edition": "current",
     "number": "14",
-    "page": 47,
+    "page": 48,
     "pdf": "docs/papers/TLDR-ELI5.pdf",
     "source": "paper/tldr-eli5/guide.json",
     "targets": [
       "III:claim:IPT-001"
     ],
-    "version": "1.1"
+    "version": "1.2"
   },
   "guide:figure:III05-channels": {
     "chapter": "III05",
-    "chapter_page": 51,
+    "chapter_page": 52,
     "edition": "current",
     "number": "15",
-    "page": 52,
+    "page": 53,
     "pdf": "docs/papers/TLDR-ELI5.pdf",
     "source": "paper/tldr-eli5/guide.json",
     "targets": [
       "III:claim:IPT-005"
     ],
-    "version": "1.1"
+    "version": "1.2"
   },
   "guide:figure:III06-noise": {
     "chapter": "III06",
-    "chapter_page": 53,
+    "chapter_page": 54,
     "edition": "current",
     "number": "17",
-    "page": 54,
+    "page": 55,
     "pdf": "docs/papers/TLDR-ELI5.pdf",
     "source": "paper/tldr-eli5/guide.json",
     "targets": [
       "III:claim:IPT-006",
       "IV:claim:RPD-002"
     ],
-    "version": "1.1"
+    "version": "1.2"
   },
   "guide:figure:III06-observers": {
     "chapter": "III06",
-    "chapter_page": 53,
+    "chapter_page": 54,
     "edition": "current",
     "number": "16",
-    "page": 54,
+    "page": 55,
     "pdf": "docs/papers/TLDR-ELI5.pdf",
     "source": "paper/tldr-eli5/guide.json",
     "targets": [
       "III:claim:IPT-006",
       "IV:claim:RPD-002"
     ],
-    "version": "1.1"
+    "version": "1.2"
   },
   "guide:figure:III07-embedding": {
     "chapter": "III07",
-    "chapter_page": 55,
+    "chapter_page": 56,
     "edition": "current",
     "number": "18",
-    "page": 56,
+    "page": 57,
     "pdf": "docs/papers/TLDR-ELI5.pdf",
     "source": "paper/tldr-eli5/guide.json",
     "targets": [
       "III:claim:IPT-007"
     ],
-    "version": "1.1"
+    "version": "1.2"
+  },
+  "guide:figure:closure-carry-carry": {
+    "chapter": "closure-carry",
+    "chapter_page": 72,
+    "edition": "current",
+    "number": "24",
+    "page": 72,
+    "pdf": "docs/papers/TLDR-ELI5.pdf",
+    "source": "paper/tldr-eli5/guide.json",
+    "targets": [
+      "V:claim:ROC-007"
+    ],
+    "version": "1.2"
+  },
+  "guide:figure:closure-choices-choices": {
+    "chapter": "closure-choices",
+    "chapter_page": 78,
+    "edition": "current",
+    "number": "30",
+    "page": 78,
+    "pdf": "docs/papers/TLDR-ELI5.pdf",
+    "source": "paper/tldr-eli5/guide.json",
+    "targets": [
+      "V:claim:ROC-011"
+    ],
+    "version": "1.2"
+  },
+  "guide:figure:closure-dials-dials": {
+    "chapter": "closure-dials",
+    "chapter_page": 73,
+    "edition": "current",
+    "number": "25",
+    "page": 73,
+    "pdf": "docs/papers/TLDR-ELI5.pdf",
+    "source": "paper/tldr-eli5/guide.json",
+    "targets": [
+      "V:claim:ROC-005",
+      "V:theorem:gcd"
+    ],
+    "version": "1.2"
+  },
+  "guide:figure:closure-fading-fading": {
+    "chapter": "closure-fading",
+    "chapter_page": 77,
+    "edition": "current",
+    "number": "29",
+    "page": 77,
+    "pdf": "docs/papers/TLDR-ELI5.pdf",
+    "source": "paper/tldr-eli5/guide.json",
+    "targets": [
+      "V:claim:ROC-008"
+    ],
+    "version": "1.2"
+  },
+  "guide:figure:closure-rounding-rounding": {
+    "chapter": "closure-rounding",
+    "chapter_page": 75,
+    "edition": "current",
+    "number": "27",
+    "page": 75,
+    "pdf": "docs/papers/TLDR-ELI5.pdf",
+    "source": "paper/tldr-eli5/guide.json",
+    "targets": [
+      "V:claim:ROC-009"
+    ],
+    "version": "1.2"
+  },
+  "guide:figure:closure-routes-routes": {
+    "chapter": "closure-routes",
+    "chapter_page": 74,
+    "edition": "current",
+    "number": "26",
+    "page": 74,
+    "pdf": "docs/papers/TLDR-ELI5.pdf",
+    "source": "paper/tldr-eli5/guide.json",
+    "targets": [
+      "V:claim:ROC-006",
+      "V:equation:trees"
+    ],
+    "version": "1.2"
+  },
+  "guide:figure:closure-split-split": {
+    "chapter": "closure-split",
+    "chapter_page": 70,
+    "edition": "current",
+    "number": "22",
+    "page": 70,
+    "pdf": "docs/papers/TLDR-ELI5.pdf",
+    "source": "paper/tldr-eli5/guide.json",
+    "targets": [
+      "V:claim:ROC-003",
+      "V:theorem:minimal"
+    ],
+    "version": "1.2"
+  },
+  "guide:figure:closure-steer-steer": {
+    "chapter": "closure-steer",
+    "chapter_page": 79,
+    "edition": "current",
+    "number": "31",
+    "page": 79,
+    "pdf": "docs/papers/TLDR-ELI5.pdf",
+    "source": "paper/tldr-eli5/guide.json",
+    "targets": [
+      "V:claim:ROC-012",
+      "V:table:scope"
+    ],
+    "version": "1.2"
+  },
+  "guide:figure:closure-swap-swap": {
+    "chapter": "closure-swap",
+    "chapter_page": 71,
+    "edition": "current",
+    "number": "23",
+    "page": 71,
+    "pdf": "docs/papers/TLDR-ELI5.pdf",
+    "source": "paper/tldr-eli5/guide.json",
+    "targets": [
+      "V:claim:ROC-004"
+    ],
+    "version": "1.2"
+  },
+  "guide:figure:closure-traffic-traffic": {
+    "chapter": "closure-traffic",
+    "chapter_page": 76,
+    "edition": "current",
+    "number": "28",
+    "page": 76,
+    "pdf": "docs/papers/TLDR-ELI5.pdf",
+    "source": "paper/tldr-eli5/guide.json",
+    "targets": [
+      "V:claim:ROC-010"
+    ],
+    "version": "1.2"
   },
   "guide:figure:compass": {
     "edition": "current",
@@ -2132,41 +2603,41 @@
     "targets": [
       "IV:table:scope"
     ],
-    "version": "1.1"
+    "version": "1.2"
   },
   "guide:figure:participation-bits-bits": {
     "chapter": "participation-bits",
-    "chapter_page": 67,
+    "chapter_page": 68,
     "edition": "current",
     "number": "21",
-    "page": 67,
+    "page": 68,
     "pdf": "docs/papers/TLDR-ELI5.pdf",
     "source": "paper/tldr-eli5/guide.json",
     "targets": [
       "IV:claim:RPD-010"
     ],
-    "version": "1.1"
+    "version": "1.2"
   },
   "guide:figure:participation-interaction-gap": {
     "chapter": "participation-interaction",
-    "chapter_page": 64,
+    "chapter_page": 65,
     "edition": "current",
     "number": "20",
-    "page": 64,
+    "page": 65,
     "pdf": "docs/papers/TLDR-ELI5.pdf",
     "source": "paper/tldr-eli5/guide.json",
     "targets": [
       "IV:claim:RPD-006",
       "IV:theorem:local-pair"
     ],
-    "version": "1.1"
+    "version": "1.2"
   },
   "guide:figure:participation-memory-height": {
     "chapter": "participation-memory",
-    "chapter_page": 61,
+    "chapter_page": 62,
     "edition": "current",
     "number": "19",
-    "page": 61,
+    "page": 62,
     "pdf": "docs/papers/TLDR-ELI5.pdf",
     "source": "paper/tldr-eli5/guide.json",
     "targets": [
@@ -2174,6 +2645,6 @@
       "IV:theorem:two-records",
       "IV:equation:recurrence"
     ],
-    "version": "1.1"
+    "version": "1.2"
   }
 }

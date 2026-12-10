@@ -45,3 +45,14 @@ P04 check interactions and factors; P05 audit geometry, learning and bit limits;
 P06 freeze experiments and register claims; P07 write IV and review I-III;
 P08 extend TLDR; P09 test publication failures; P10 rebuild and inspect.
 See status.log for observed checkpoints. Physical identification remains open.
+
+## Recursive Observational Closure
+
+ROC-P00 verify IV and the working tree; ROC-P01 reserve V and number readers;
+ROC-P02 finite equivalence, witnesses and causal acquisition; ROC-P03 exact
+linear pooling; ROC-P04 C21 harmonic hierarchy; ROC-P05 noise and bit costs;
+ROC-P06 counters, depth, bounds and changed law; ROC-P07 comparative evidence;
+ROC-P08 draft and upstream audit; ROC-P09 illustrated scenes and reference
+review; ROC-P10 full rebuild, independent check and rendered inspection.
+Optional: adaptive selection under a supplied objective. Whether sensors
+can form without a supplied design is a separate open question.

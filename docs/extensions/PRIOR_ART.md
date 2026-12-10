@@ -191,3 +191,17 @@ RPD-001 uses the states, channels and instruments of
 The ray metric, least squares and counting argument are standard. The contribution
 is a worked comparison on the same restricted orbit with explicit failure cases.
 The added control and pair rules are choices, not claims of priority.
+
+
+## Observational closure
+
+ROC-001/002 use the IPT-001 factor test. ROC-003 is deterministic
+output minimization, not [Hopcroft's optimized algorithm](https://www.cs.cmu.edu/~cdm/resources/Hopcroft1971.pdf)
+or the stochastic past equivalence of [Shalizi and Crutchfield](https://arxiv.org/abs/cond-mat/9907176).
+ROC-004 uses [Boyd's observability space](https://ee263.stanford.edu/archive/observ.pdf)
+with numerical cautions from [Higham, chapter 20](https://epubs.siam.org/doi/10.1137/1.9780898718027.ch20).
+ROC-005/006 apply elementary Bezout identities and Gaussian characteristic
+functions, not new algebra. For ROC-008/010 see [Watrous](https://cs.uwaterloo.ca/~watrous/TQI/)
+and [Tishby et al.](https://arxiv.org/abs/physics/0004057) on channels and
+task relevance. No priority claim. ROC-007/009/011/012 are scoped controls
+and synthesis; see the [draft](../../paper/recursive-observational-closure/manuscript.md).

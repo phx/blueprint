@@ -162,13 +162,23 @@ def build_companion(stage, series, record, pages, log, index):
             number = target["number"]
             label = {"equation":"Eq.", "theorem":"Th.", "section":"Sec.", "claim":""}.get(kind,kind)
             labels.append(f'{owner} {label} {number} (p. {target["page"]})')
-            if kind in ("theorem","corollary","definition"):
+            if kind in ("theorem","corollary","definition") or (owner != "I" and kind == "equation"):
                 content["named"].append(f'{owner} {kind} {number}: {sc["display"]}')
         sc["source"] = "; ".join(labels)
     pair = next(run for run in evidence["pairs"] if run["mode"] == "coupled"
                 and run["initial"] == math.pi/8)
     content["examples"] = dict(history=half["z"][:5],
                                pair=[r["delta"] for r in pair["rows"][:6]])
+    obs = json.loads((stage/"artifacts/observation-v1/data.json").read_bytes())
+    bank = obs["B1"]
+    content["examples"]["closure"] = dict(
+        groups=obs["H1"]["groups"], marker=obs["F"]["marker"]["rounds"],
+        carry=obs["F"]["carry"], ranks=obs["L1"]["ranks"], steering=obs["D1"],
+        errors=[obs["H2"][k]["empirical"] for k in ("independent", "common")],
+        precision=[(row["decoder"], row["bits"], row["max_rad"])
+                   for row in obs["H2"]["precision"]],
+        costs=bank["exact_costs"], layer=next(r for r in obs["T1"] if r["depth"] == 1),
+        teams=[bank["designs"][i]["orders"] for i in bank["frontier"]])
     counts, coverage = record["outcomes"], record["coverage"]
     content["validation"] = dict(
         passed=counts["passed"], skipped=counts["skipped"], xfailed=counts["xfailed"],
@@ -254,7 +264,7 @@ def build(stage, inputs, record, log):
         if name.endswith(".md"):
             check_links(stage,name)
             refs.check_prose((inputs[name] if name in BLOCKS else (stage/name).read_bytes()).decode(),name)
-    for name in ("paper/BUILD.md","paper/tldr-eli5/README.md","ELI5_grade_school/README.md"):
+    for name in ("paper/BUILD.md","paper/tldr-eli5/README.md","ELI5_grade_school/README.md","code/docs/api.md"):
         check_links(stage,name)
     for name, data in inputs.items():
         if name.startswith(("ELI5_grade_school/", "code/docs/", "paper/tldr-eli5/")) and name.endswith(".md"):
@@ -322,6 +332,7 @@ def execute(mode):
     write(log,"provenance.json",encoded(provenance))
     series = current(json.loads(inputs["paper/papers.json"]))
     refs.reviewed(inputs,series)
+    subprocess.run([sys.executable,"experiments/observation_run.py","--check"],cwd=stage,check=True)
     subprocess.run([sys.executable,"experiments/participation_run.py","--check"],cwd=stage,check=True)
     result = run(stage,inputs,log)
     print(summary(result),result["snapshot_id"],flush=True)

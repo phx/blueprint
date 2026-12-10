@@ -120,3 +120,33 @@ source package, and fixed Pandoc targets preceding a page break (RPD-010).
 Focused rerun: 37 passed, including the destination-page regression.
 P10: see data/publication/{validation,build}.json for the measured run and
 complete output inventory. Independent scientific review remains open.
+
+ROC-P00 | Clean master cf53d907a50c14f2a608ca7ed488fdb837f9fb8b, I-IV + TLDR.
+research_publication.py check: 348 passed, 2247/2247 active statements,
+one unchanged integration warning. Rebuilt snapshot
+4677a3875c5127abcc63cb40154d7289f1889f0006aa2e0ad8f0dab90e37fd43.
+ROC-P01 | V reserved at 05. II-IV readable editions migrate from uppercase
+stems in docs/papers to the matching numbered PDF stems. No archive changes.
+
+
+ROC-P02..03 | 4,330 small systems; stable partitions checked exhaustively.
+Causal marker delay up to seven observations. Rational closure preserves
+sums, not intersections. P04..06 | Three harmonics invert on C21. Independent
+variance multipliers 3 and 321 coincide at one under common-source noise.
+Feedback breaks Q2. P07 | observation_run.py --new artifacts/observation-v1
+then --check succeeded. P08 | ROC-001..012, affected I-IV pointers. A
+module-targeted coverage probe reimported NumPy and failed; normal focused
+observational_closure publication participation translation extension_evidence
+transcription passed 48. Only the integrated gate determines coverage.
+P09 | Guide and diagrams use saved records. P10 | check validation.json
+and build.json under data/publication for the integrated snapshot. Next:
+independent domain and measurement review before empirical interpretation.
+
+
+ROC-P08..09 | Paper V and upstream links, corrected scope of histories,
+fixed versus steered laws, domain and protocol limits. Guide v1.2 uses
+the staged evidence for eleven scenes. Renamed generated readers from
+previous_reader to reader in paper/papers.json for ordinal sorting;
+no second current edition. ROC-P10 | Run sync then check; measured counts,
+input and output hashes live in data/publication, not in this log.
+Recheck PDF pages and bundle on each release. Remote actions not included.

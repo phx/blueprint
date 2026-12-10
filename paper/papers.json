@@ -12,7 +12,7 @@
     "kind": "explanatory_companion",
     "current": true,
     "status": "explanatory draft",
-    "version": "1.1",
+    "version": "1.2",
     "format": "json",
     "renderer": "paper/tldr-eli5/build_guide.py",
     "assets": "paper/tldr-eli5/",
@@ -20,7 +20,8 @@
       "I",
       "II",
       "III",
-      "IV"
+      "IV",
+      "V"
     ],
     "bundle": "docs/papers/TLDR-ELI5-source.zip"
   },
@@ -52,7 +53,7 @@
       "format": "markdown",
       "pdf": "docs/papers/02. Recursive Generative Ontology.pdf",
       "compatibility": "02. Recursive Generative Ontology.pdf",
-      "reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md",
+      "reader": "docs/papers/02. Recursive Generative Ontology.md",
       "claims": "C01-C21",
       "depends_on": [
         "I"
@@ -62,7 +63,8 @@
       "ordinal": 2,
       "renderer": "paper/render_blueprint_pdf.py",
       "experiment": "extension-v1",
-      "question": "When can succession continue, even as rules change?"
+      "question": "When can succession continue, even as rules change?",
+      "previous_reader": "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md"
     },
     {
       "id": "III",
@@ -73,7 +75,7 @@
       "format": "markdown",
       "pdf": "docs/papers/03. Invariant-Preserving Translation.pdf",
       "compatibility": "03. Invariant-Preserving Translation.pdf",
-      "reader": "docs/papers/INVARIANT_PRESERVING_TRANSLATION.md",
+      "reader": "docs/papers/03. Invariant-Preserving Translation.md",
       "claims": "IPT-001 to IPT-008",
       "depends_on": [
         "I",
@@ -84,7 +86,8 @@
       "ordinal": 3,
       "renderer": "paper/render_blueprint_pdf.py",
       "experiment": "translation-v1",
-      "question": "What survives a change of scale or observation?"
+      "question": "What survives a change of scale or observation?",
+      "previous_reader": "docs/papers/INVARIANT_PRESERVING_TRANSLATION.md"
     },
     {
       "id": "IV",
@@ -93,7 +96,7 @@
       "status": "research draft",
       "source": "paper/recursive-participatory-dynamics/manuscript.md",
       "format": "markdown",
-      "reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md",
+      "reader": "docs/papers/04. Recursive Participatory Dynamics.md",
       "claims": "RPD-001 to RPD-010",
       "depends_on": [
         "I",
@@ -107,7 +110,32 @@
       "pdf": "docs/papers/04. Recursive Participatory Dynamics.pdf",
       "renderer": "paper/render_blueprint_pdf.py",
       "experiment": "participation-v1",
-      "question": "When can memory restore prediction, or interaction align two moving states?"
+      "question": "When can memory restore prediction, or interaction align two moving states?",
+      "previous_reader": "docs/papers/RECURSIVE_PARTICIPATORY_DYNAMICS.md"
+    },
+    {
+      "id": "V",
+      "title": "Recursive Observational Closure",
+      "version": "1.0",
+      "status": "research draft",
+      "source": "paper/recursive-observational-closure/manuscript.md",
+      "format": "markdown",
+      "claims": "ROC-001 to ROC-012",
+      "depends_on": [
+        "I",
+        "II",
+        "III",
+        "IV"
+      ],
+      "kind": "research",
+      "current": true,
+      "ordinal": 5,
+      "renderer": "paper/render_blueprint_pdf.py",
+      "experiment": "observation-v1",
+      "question": "What can a group predict that its members cannot see alone?",
+      "reader": "docs/papers/05. Recursive Observational Closure.md",
+      "compatibility": "05. Recursive Observational Closure.pdf",
+      "pdf": "docs/papers/05. Recursive Observational Closure.pdf"
     }
   ],
   "archive": {

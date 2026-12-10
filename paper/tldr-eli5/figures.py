@@ -437,7 +437,8 @@ _DRAWERS.update({'budget':_budget,'tensor':_tensor,'contraction':_contraction,'t
 
 
 def attach_examples(data):
-    """Read the staged participation-v1 traces, not a second simulation."""
+    """Render saved traces from participation-v1 and observation-v1."""
+    attach_closure(data['closure'])
     def heights(c):
         _line(c,28,80,479,80,GRAY)
         _text(c,28,151,'IDEAL HEIGHT   /   ONE QUARTER OF A TURN EACH TICK',10,NAVY,True)
@@ -471,3 +472,128 @@ def attach_examples(data):
         height='Saved half-weight readings. Each height is the negative of the one two ticks earlier. These are averages, not five signs from one specimen.',
         gap='Saved nearby pair, starting gap pi/8 and gain 1/8. The skaters move at every step. Exactly opposite starts would not close the gap.',
         bits='Eight logical bits either way. Different heights may share a label. This picture does not include space for the prediction rule.')
+
+
+def attach_closure(d):
+    """Small teaching charts. Values come from the same stage as the manuscripts."""
+    def row(c,y,values,centers,header=False):
+        for j,(x,value) in enumerate(zip(centers,values)):
+            color = NAVY if header else (TEAL if j%2 == 0 else PURPLE)
+            _text(c,x,y,str(value),9 if header else 11,color,True,'center')
+
+    def split(c):
+        _text(c,20,149,'START',10,NAVY,True)
+        for j in range(8):
+            _text(c,143+j*45,149,str(j),10,NAVY,True,'center')
+        for i in range(7):
+            y=127-i*19
+            _text(c,20,y,'Look '+str(i+1),10,NAVY,True)
+            blocks=d['marker'][i]
+            for j,v in enumerate(blocks):
+                x=143+j*45
+                _box(c,x-20,y-4,40,16,PALE_PURPLE if blocks.count(v)>1 else PALE_TEAL)
+                _text(c,x,y,chr(65+v),10,NAVY,True,'center')
+
+    def swap(c):
+        for i,n in enumerate(d['ranks']):
+            y=117-i*47
+            _text(c,20,y+9,'After look '+str(i+1),10,NAVY,True)
+            for j in range(4):
+                x=160+j*92
+                _box(c,x-38,y,76,29,PALE_TEAL if j<n else white)
+                _text(c,x,y+10,('Card '+str(j+1)) if j<n else ('Pocket ?' if j==3 else '?'),
+                      10,TEAL if j<n else GRAY,True,'center')
+
+    def carry(c):
+        trace=d['carry']
+        xs=[50,159,311,445]
+        row(c,141,['START','WARNING NOW','WARNING NEXT','TWO CLICKS'],xs,True)
+        for i,j in enumerate(trace['collision']):
+            color=['white','blue'][trace['second_high'][j]]
+            warn=lambda key: ['no','yes'][trace[key][j][1]]
+            row(c,99-41*i,[j,warn('summary'),warn('successor'),color],xs)
+        _line(c,24,82,480,82)
+        _text(c,252,17,'Both start white. Both stay white for one more click.',10,NAVY,True,'center')
+
+    def dials(c):
+        _text(c,21,149,'SPEEDS',9,NAVY,True)
+        _text(c,126,149,'STOPS MATCHING STOP ZERO',9,NAVY,True)
+        _text(c,443,149,'GROUPS  x  SIZE',9,NAVY,True,'center')
+        for i,g in enumerate(r for r in d['groups'] if r['orders'] in
+                             ([6],[10],[15],[6,10],[6,10,15])):
+            y=124-i*26
+            _text(c,21,y,', '.join(map(str,g['orders'])),10,NAVY,True)
+            for j,block in enumerate(g['blocks']):
+                _dot(c,126+j*8.5,y+4,3.5 if not block else 2,PURPLE if not block else LINE)
+            _text(c,443,y,f"{g['classes']}  x  {g['ambiguity']}",10,TEAL,True,'center')
+
+    def routes(c):
+        xs=[66,207,330,438]
+        row(c,143,['ROUTE','TURN COUNT','SEPARATE','SHARED'],xs,True)
+        for i,(key,rule) in enumerate([('Q5','6 + 10 - 15'),('Q2','(2 x 6 - 10) x 8 - 15')]):
+            row(c,100-i*42,[['Short','Long'][i],rule,*(f"{r[key]:.5f}" for r in d['errors'])],xs)
+        _text(c,252,16,'Average squared distance between hand tips on a circle of radius one',10,NAVY,True,'center')
+
+    def rounding(c):
+        for i,key in enumerate(('Q5','Q2')):
+            for j,(_,bits,r) in enumerate(v for v in d['precision'] if v[0]==key):
+                x=60+96*j+(i*36-18)
+                _line(c,x,28,x,28+34*r,[TEAL,PURPLE][i],18)
+                _text(c,x,34+34*r,f'{math.degrees(r):.1f}',9,NAVY,True,'center')
+                if not i:
+                    _text(c,x+18,8,str(bits)+' bits',10,NAVY,True,'center')
+        _line(c,20,28,484,28,GRAY)
+
+    def traffic(c):
+        _text(c,20,148,'BITS AT THE DESK',10,TEAL,True)
+        _text(c,198,148,'BITS OVER ALL LINKS',10,PURPLE,True)
+        for i,r in enumerate(d['costs']):
+            y=120-45*i
+            _text(c,20,y-10,['Direct','Via 5','Via 2'][i],11,NAVY,True)
+            for j,k in enumerate(('root','traffic')):
+                end=107+r[k]*34
+                _line(c,107,y-15*j,end,y-15*j,[TEAL,PURPLE][j],10)
+                _text(c,end+9,y-15*j-4,str(r[k]),10,NAVY,True)
+
+    def fading(c):
+        xs=[70,250,422]
+        row(c,146,['TICK','FRESH PICTURE','COPY OF COPY'],xs,True)
+        for i,v in enumerate(d['layer']['feedback']):
+            y=119-43*i
+            _text(c,70,y-6,str(i+1),11,NAVY,True,'center')
+            for j,f in enumerate([d['layer']['fresh'][0],v]):
+                x=xs[1+j]
+                _line(c,x-60,y,x+60,y,LINE,9)
+                _line(c,x-60,y,x-60+120*f,y,[TEAL,PURPLE][j],9)
+                _text(c,x,y-19,'1 / '+str(round(1/f)),10,NAVY,True,'center')
+
+    def choices(c):
+        xs=[83,196,308,420]
+        row(c,146,['TEAM','CLOCK 1','CLOCK 2','CLOCK 3'],xs,True)
+        for i,orders in enumerate(d['teams']):
+            row(c,113-i*31,[chr(65+i),*orders],xs)
+            _line(c,25,104-i*31,480,104-i*31)
+
+    def steer(c):
+        row(c,145,['START','SAME NOW','FIXED TURN','STEERED'],[57,168,293,420],True)
+        for i,r in enumerate(d['steering']):
+            y=101-i*65
+            _text(c,57,y-4,'Top' if r['u_imag']>0 else 'Bottom',11,NAVY,True,'center')
+            for x,(a,b) in zip([168,293,420],[(r['Q2'],0),(r['fixed_next'],0),r['adaptive_next']]):
+                c.setStrokeColor(LINE)
+                c.circle(x,y,26,stroke=1,fill=0)
+                _arrow(c,x,y,x+25*a,y+25*b,PURPLE if x==420 else TEAL,2)
+
+    _DRAWERS.update(split=split,swap=swap,carry=carry,dials=dials,routes=routes,
+                    rounding=rounding,traffic=traffic,fading=fading,choices=choices,steer=steer)
+    CAPTIONS.update(
+        split='Within one row, equal letters mean identical flash records so far. Purple marks groups with more than one possible start.',
+        swap='The clues from one seat grow from one to three. Each card stands for one moving position at the start.',
+        carry='One warning, two possible next warnings. Even a perfect calculator receiving the same message faces the same tie.',
+        dials='Purple dots give all the possible starts when every visible hand points to zero. Each row covers the same thirty stops.',
+        routes='Saved trials: 240 pictures per kind of wobble. Smaller is better. The shared slip reaches both answers unchanged.',
+        rounding='Largest miss in degrees after rounding each message. Short route on the left in teal, long on the right in purple.',
+        traffic='One bit sent twice costs two crossings. The helper builds a hand running at five or two times the hidden speed.',
+        fading='Fraction of original contrast left after one layer per tick. Gray tracks show the full starting contrast.',
+        choices='The four teams tied on the practice puzzles. Each got all 120 fresh puzzles right in this run.',
+        steer='The fast hand points left for both starts. With steering, its next two possible directions are a right angle apart.')

@@ -30,7 +30,7 @@ AMBER = colors.HexColor('#B16B20')
 CORAL = colors.HexColor('#C9544D')
 PALE = colors.HexColor('#EDF5F6')
 GRAY = colors.HexColor('#F1F4F7')
-PART_COLORS = {'I':TEAL, 'II':PURPLE, 'III':AMBER, 'IV':TEAL, 'A':INK}
+PART_COLORS = {'I':TEAL, 'II':PURPLE, 'III':AMBER, 'IV':TEAL, 'V':PURPLE, 'A':INK}
 W = 512
 TOKENS={}
 
@@ -291,7 +291,7 @@ def build_story(content):
     story.append(PageBreak());story.append(p('Named results and extension claims','h2'))
     story.append(p('Named results in the series','h3'))
     story.append(p('; '.join(content['named'])))
-    story.append(p('The extension claims','h3'))
+    story.append(p('The extension claims by chapter','body'))
     crow=[]
     for part in list(content['parts'])[1:]:
         for sc in content['parts'][part]:
@@ -312,10 +312,10 @@ def build_story(content):
       ('Watrous','John Watrous. The Theory of Quantum Information. Cambridge University Press, 2018. Author-hosted material, especially chapters 2, 3, and 5. Background for channels, distances, and entropy; also cited by the source papers.','https://cs.uwaterloo.ca/~watrous/TQI/'),
       ('Bousso','Raphael Bousso. The Holographic Principle. Reviews of Modern Physics 74, 825-874 (2002); arXiv:hep-th/0203101. Background for why a physical entropy bound requires a specified geometric setting.','https://arxiv.org/abs/hep-th/0203101')]
     for key,text,url in refs:
-        story.append(p('['+key+'] '+text))
+        story.append(p('['+key+'] '+text,'small'))
         if url:story.append(Paragraph('<link href="'+url+'" color="#087F8C">'+html.escape(url)+'</link>',S['small']))
     story.append(p('How this companion was prepared','h3'))
-    story.append(p('The supplied PDFs were read directly. Their equations, claim identifiers, and section references anchor the explanations. Stories and diagrams were created for this companion. Numerical illustrations are either reported in the source papers or simple calculations under explicitly stated assumptions. They are not additional experimental evidence. AI assisted explanation, drafting, diagram construction, and consistency review.'))
+    story.append(p('Source labels and page numbers come from the current papers. The diagrams use worked examples and saved results, not new evidence. AI assisted drafting, illustration and review.'))
     story.append(p('The publication workflow runs the shared software suite once before rendering these editions. Its {validation.passed} passing tests do not certify the explanations, establish physical claims, or replace independent review.'))
     story.append(p('Source-file fingerprints','h3'))
     for entry in content['sources']:

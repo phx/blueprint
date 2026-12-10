@@ -15,8 +15,12 @@ START, END = b"<!-- validation:start -->", b"<!-- validation:end -->"
 GENERATED = ("docs/papers/", "paper/generated/", "data/publication/")
 # Reject obsolete compatibility copies even when checking another committed tree.
 def public_pdf(name):
-    return bool(re.fullmatch(r"(?:[0-9]{2}\. [^/]+|TLDR-ELI5|THE_DIVINE_BLUEPRINT|"
-                             r"RECURSIVE_GENERATIVE_ONTOLOGY|INVARIANT_PRESERVING_TRANSLATION)\.pdf", name))
+    return bool(re.fullmatch(r"(?:[0-9]{2,}\. [^/]+|TLDR-ELI5|THE_DIVINE_BLUEPRINT|"
+                             r"RECURSIVE_[A-Z_]+|INVARIANT_PRESERVING_TRANSLATION)\.pdf", name))
+
+
+def stem(paper):
+    return f'{paper["ordinal"]:02}. {paper["title"]}'
 
 
 TREES = ("code", "paper", "tools", "docs", "ELI5_grade_school", "artifacts",
@@ -134,9 +138,18 @@ def current(series):
     rows = sorted((p for p in series["papers"] if p["current"] and
                    p["status"] in {"research draft", "published"}),
                   key=lambda p: p["ordinal"])
-    seen = set()
-    for n, p in enumerate(rows, 1):
-        require(p["kind"] == "research" and p["ordinal"] == n and p["id"] not in seen
+    seen, ordinals = set(), set()
+    for p in series["papers"]:
+        if p["status"] in {"archived","private"}:
+            continue
+        n = p["ordinal"]
+        require(type(n) is int and n > 0 and n not in ordinals and p["id"] not in seen,
+                "duplicate or invalid research reservation")
+        ordinals.add(n)
+        seen.add(p["id"])
+    seen.clear()
+    for p in rows:
+        require(p["kind"] == "research" and p["id"] not in seen
                 and set(p["depends_on"]) <= seen, "series order or dependency: "+p["id"])
         seen.add(p["id"])
     guide = series.get("companion")
@@ -161,7 +174,7 @@ def listing(series, path):
         links = [f'[PDF]({prefix}{quote(p["compatibility"])})',
                  f'[source]({prefix}{p["source"]})']
         if "reader" in p:
-            links.append(f'[reader]({prefix}{p["reader"]})')
+            links.append(f'[reader]({prefix}{quote(p["reader"])})')
         links.append(f'[{p["claims"]}]({prefix}data/extension_claims.json)')
         lines.append(f'{p["ordinal"]}. **{p["title"]} v{p["version"]}**. '
                      + p["question"] + " " + " / ".join(links))
@@ -178,13 +191,13 @@ def targets(inputs):
     paths = [*BLOCKS, VALIDATION, *FRAGMENTS]
     for p in series["papers"]:
         require(p["source"] in inputs, "missing manuscript")
-        root_pdf = f'{p["ordinal"]:02}. {p["title"]}.pdf'
+        root_pdf = stem(p)+".pdf"
         require(public_pdf(root_pdf), "unsafe paper title")
         require(p.get("compatibility") == root_pdf and p["pdf"] == "docs/papers/" + root_pdf,
                 "bad PDF paths for paper " + p["id"])
         paths.extend([p["pdf"], root_pdf])
         if p["id"] != "I":
-            require(re.fullmatch(r"docs/papers/[A-Z_0-9]+\.md", p["reader"]), "bad reader path")
+            require(p["reader"] == "docs/papers/"+stem(p)+".md", "bad reader path: "+p["id"])
             paths.append(p["reader"])
     guide = series["companion"]
     require(guide["source"] == "paper/tldr-eli5/guide.json" and guide["source"] in inputs,

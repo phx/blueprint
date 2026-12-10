@@ -17,7 +17,8 @@ def test_extension_ledger_links():
     required = {f"A{i:02}" for i in range(1,8)} | {f"C{i:02}" for i in range(1,22)}
     translation = {f"IPT-{i:03}" for i in range(1,9)}
     participation = {f"RPD-{i:03}" for i in range(1,11)}
-    required |= translation | participation
+    closure = {f"ROC-{i:03}" for i in range(1,13)}
+    required |= translation | participation | closure
     assert required <= records.keys()
     for key, r in records.items():
         assert r["empirical_status"] == "no_physical_inference"
@@ -27,7 +28,11 @@ def test_extension_ledger_links():
             assert r["computational_status"] == "not_run" and not r["test_ids"]
             continue
         assert r["source_revision"] and r["owning_paper"]
-        if key in participation:
+        if key in closure:
+            assert r["evidence_revision"] == "observation-v1" and r["owning_paper"] == "V"
+            assert all((ROOT/path).is_file() for path in r["experiment_artifacts"])
+            assert r["experiment"] and r["tolerance_policy"]
+        elif key in participation:
             assert r["evidence_revision"] == "participation-v1" and r["owning_paper"] == "IV"
             assert r["mathematical_status"] == "conditional_derivation"
             assert all((ROOT/path).is_file() for path in r["experiment_artifacts"])

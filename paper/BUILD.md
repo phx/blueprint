@@ -97,3 +97,10 @@ neither sync nor check approves changes. Local ignored AGENTS.md governs
 work practices, not a reproducible input present in clean checkouts.
 The [participation replay](../experiments/participation_run.py) is checked
 before pytest. Preserve the v1 artifacts when introducing a different model.
+
+Paper V also replays [observation-v1](../experiments/observation_run.py)
+before validation. In the inventory, ordinal reservations are independent
+of included drafts. Each current reader uses the PDF stem, with literal
+spaces on disk and escaped links. The previous_reader entries record the
+retired II-IV reader names, not additional outputs. Include deletions when
+reviewing the migration. Paper I retains its TeX source and archive.

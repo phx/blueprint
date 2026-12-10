@@ -135,6 +135,9 @@ weight and it just repeats $z$. Unknown axis alignment also breaks the
 inference. Sharing 256 shots equally, duplicates can average noise but
 cannot supply a missing coordinate. No simultaneous exact single-copy
 readout is assumed.
+{{target:V:section:pool}} asks what a compressed parent retains.
+{{target:V:section:cycle}} shows why forecasting the next bit need not
+give a summary that can update itself.
 
 ## {{section:feedback}}. Steering a turn (RPD-005)
 
