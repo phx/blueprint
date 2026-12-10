@@ -1,0 +1,979 @@
+{
+  "revision": "series-v1",
+  "scope": "Research series. July source statements and counterexamples retain original statuses. See owning paper for qualified revisions.",
+  "claims": [
+    {
+      "claim_id": "A01",
+      "origin": "source_paper",
+      "source_locator": "Handoff A01; PDF 15-16",
+      "statement": "Closure and finite normalization imply completeness and diagonal identity",
+      "domain": "Independent Hilbert ambient space",
+      "limitations": "Requires density and Parseval reconstruction",
+      "dependencies": [],
+      "mathematical_status": "refuted_as_stated",
+      "computational_status": "counterexample_reproduced",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/SOURCE_RESULTS.md",
+      "implementation_path": "code/tests/test_source_results.py",
+      "test_ids": [
+        "code/tests/test_source_results.py::test_a01_recursive_closure_can_miss_an_entire_direction",
+        "code/tests/test_source_results.py::test_a01_full_rank_is_not_parseval_but_dual_reconstructs"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "I",
+      "source_revision": "2026-07-08"
+    },
+    {
+      "claim_id": "A02",
+      "origin": "source_paper",
+      "source_locator": "Handoff A02; PDF 14,17",
+      "statement": "Geometric tail bound in norm",
+      "domain": "Complete space and uniformly bounded levels",
+      "limitations": "Integration requires additional domination",
+      "dependencies": [],
+      "mathematical_status": "narrowed_or_revised",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/SOURCE_RESULTS.md",
+      "implementation_path": "code/tests/test_source_results.py",
+      "test_ids": [
+        "code/tests/test_source_results.py::test_a02_geometric_tail_and_integrable_phase_control",
+        "code/tests/test_source_results.py::test_a02_complex_phase_can_destroy_integrability_on_a_finite_interval",
+        "code/tests/test_source_results.py::test_a02_integrable_levels_can_lose_mass_under_l2_convergence"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "I",
+      "source_revision": "2026-07-08"
+    },
+    {
+      "claim_id": "A03",
+      "origin": "source_paper",
+      "source_locator": "Handoff A03; PDF 10-12,18-19",
+      "statement": "Nonzero parent and a noncollinear term suffice for generation",
+      "domain": "Allowed parameters, finite field",
+      "limitations": "Require nonzero parallel and transverse parts of total raw update",
+      "dependencies": [],
+      "mathematical_status": "refuted_as_stated",
+      "computational_status": "counterexample_reproduced",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/FORMAL_SPEC.md",
+      "implementation_path": "code/core/self_replication.py",
+      "test_ids": [
+        "code/tests/test_equation18.py::test_a03_gradient_and_shift_cancel_direction",
+        "code/tests/test_equation18.py::test_a03_exact_orthogonality_and_raw_zero",
+        "code/tests/test_equation18.py::test_a03_legacy_domain"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "I",
+      "source_revision": "2026-07-08"
+    },
+    {
+      "claim_id": "A04",
+      "origin": "source_paper",
+      "source_locator": "Handoff A04; PDF 4,38-39",
+      "statement": "Trace preservation follows from contraction or additive channels",
+      "domain": "Single Kraus reading or channel-valued corrections",
+      "limitations": "These readings fail; other correction maps unspecified",
+      "dependencies": [],
+      "mathematical_status": "refuted_as_stated",
+      "computational_status": "counterexample_reproduced",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/SOURCE_RESULTS.md",
+      "implementation_path": "code/tests/test_source_results.py",
+      "test_ids": [
+        "code/tests/test_source_results.py::test_a04_one_state_trace_is_not_channel_completeness",
+        "code/tests/test_source_results.py::test_a04_additive_identity_channels_overcount_trace",
+        "code/tests/test_source_results.py::test_a04_trace_neither_guarantees_positivity_nor_complete_positivity"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "I",
+      "source_revision": "2026-07-08"
+    },
+    {
+      "claim_id": "A05",
+      "origin": "additional_assumption",
+      "source_locator": "Handoff A05; PDF 2,13,15",
+      "statement": "Scaled shift cannot fix nonzero states",
+      "domain": "Bounded linear map on complete ONB with 0<alpha<1",
+      "limitations": "Not an unconditional source contradiction",
+      "dependencies": [],
+      "mathematical_status": "proved_under_assumptions",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/SOURCE_RESULTS.md",
+      "implementation_path": "code/tests/test_source_results.py",
+      "test_ids": [
+        "code/tests/test_source_results.py::test_a05_shift_on_finitely_supported_vectors_and_fixed_complement"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "I",
+      "source_revision": "2026-07-08"
+    },
+    {
+      "claim_id": "A06",
+      "origin": "source_paper",
+      "source_locator": "Handoff A06; PDF 7,21-23,44-45",
+      "statement": "Area law suffices for exact entropy coefficient",
+      "domain": "Area scaling only",
+      "limitations": "Missing conversion; dimension and information are proxies",
+      "dependencies": [],
+      "mathematical_status": "refuted_as_stated",
+      "computational_status": "counterexample_reproduced",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/SOURCE_RESULTS.md",
+      "implementation_path": "code/tests/test_source_results.py",
+      "test_ids": [
+        "code/tests/test_source_results.py::test_a06_area_ratio_does_not_fix_entropy_coefficient",
+        "code/tests/test_source_results.py::test_a06_proxy_is_not_normalized_entropy_or_rank",
+        "code/tests/test_source_results.py::test_a06_one_state_does_not_bound_ambient_dimension"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "I",
+      "source_revision": "2026-07-08"
+    },
+    {
+      "claim_id": "A07",
+      "origin": "source_paper",
+      "source_locator": "Handoff A07; PDF 24-37,40-43,46-50,56-57",
+      "statement": "Sector proxies require additional controls",
+      "domain": "Bounded corrections and specified scales as detailed in source audit",
+      "limitations": "No measured predictions or calibration changes",
+      "dependencies": [],
+      "mathematical_status": "narrowed_or_revised",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/SOURCE_RESULTS.md",
+      "implementation_path": "code/tests/test_source_results.py",
+      "test_ids": [
+        "code/tests/test_source_results.py::test_a07_converging_corrections_need_not_unify_or_define_a_flow",
+        "code/tests/test_source_results.py::test_a07_positive_products_can_diverge_collapse_or_reverse_order",
+        "code/tests/test_source_results.py::test_a07_moving_correction_prevents_uniform_truncation",
+        "code/tests/test_source_results.py::test_a07_parameter_dependence_can_reverse_density_and_change_spectrum",
+        "code/tests/test_source_results.py::test_a07_newton_comparison_needs_a_reference_and_code_supplies_one",
+        "code/tests/test_source_results.py::test_a07_quadrature_is_not_the_correlated_sum_rule",
+        "code/tests/test_source_results.py::test_a07_internal_lifetime_is_not_reciprocal_channel_rate"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "I",
+      "source_revision": "2026-07-08"
+    },
+    {
+      "claim_id": "C01",
+      "origin": "standard_mathematics",
+      "source_locator": "Handoff C01; PDF 19",
+      "statement": "Aligned chord and ray angle",
+      "domain": "Nonzero finite vectors; equal R for simplified chord",
+      "limitations": "Phase equivalence is a choice",
+      "dependencies": [],
+      "mathematical_status": "proved_under_assumptions",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/DERIVATIONS.md",
+      "implementation_path": "code/core/geometry.py",
+      "test_ids": [
+        "code/tests/test_state_extensions.py::test_c01_phase_geometry",
+        "code/tests/test_state_extensions.py::test_c01_impossible_overlap_is_not_clipped"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "C02",
+      "origin": "conversation_construction",
+      "source_locator": "Handoff C02; PDF 18,20",
+      "statement": "Swap averaging converges for axis seed",
+      "domain": "Zero phase and gradient, interior weight",
+      "limitations": "Strict iteration may stop",
+      "dependencies": [
+        "A03"
+      ],
+      "mathematical_status": "proved_under_assumptions",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/DERIVATIONS.md",
+      "implementation_path": "code/core/geometry.py",
+      "test_ids": [
+        "code/tests/test_state_extensions.py::test_c02_averaging"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "C03",
+      "origin": "conversation_construction",
+      "source_locator": "Handoff C03; PDF 18-19",
+      "statement": "Orthogonal siblings iff half weight and opposite phases",
+      "domain": "Swap axis family; eta=0",
+      "limitations": "Alternative parameters only",
+      "dependencies": [
+        "C01"
+      ],
+      "mathematical_status": "proved_under_assumptions",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/DERIVATIONS.md",
+      "implementation_path": "code/core/geometry.py",
+      "test_ids": [
+        "code/tests/test_state_extensions.py::test_c03_siblings"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "C04",
+      "origin": "standard_mathematics",
+      "source_locator": "Handoff C04; PDF 19",
+      "statement": "Orthogonal count bounded by inverse squared overlap",
+      "domain": "Unit parent, orthonormal family, uniform lower bound",
+      "limitations": "Not all bounds attainable by W",
+      "dependencies": [
+        "C01"
+      ],
+      "mathematical_status": "proved_under_assumptions",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/DERIVATIONS.md",
+      "implementation_path": "code/core/geometry.py",
+      "test_ids": [
+        "code/tests/test_state_extensions.py::test_c04_bessel"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "C05",
+      "origin": "conversation_construction",
+      "source_locator": "Handoff C05; PDF 18,20",
+      "statement": "Exact cumulative cyclic rank min(n+1,d)",
+      "domain": "Forward shift, axis seed, zero phase and gradient",
+      "limitations": "Normalized powers, not all strict",
+      "dependencies": [
+        "A03"
+      ],
+      "mathematical_status": "proved_under_assumptions",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/DERIVATIONS.md",
+      "implementation_path": "code/core/geometry.py",
+      "test_ids": [
+        "code/tests/test_state_extensions.py::test_c05_shift"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "C06",
+      "origin": "conversation_construction",
+      "source_locator": "Handoff C06",
+      "statement": "Finite ordered composition is representable",
+      "domain": "Closed recursive tree type assumed",
+      "limitations": "Only vector interface implemented; no emergence inferred",
+      "dependencies": [],
+      "mathematical_status": "proved_under_assumptions",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/JOINT_MODELS.md",
+      "implementation_path": "code/core/observations.py",
+      "test_ids": [
+        "code/tests/test_observations.py::test_c06_ordered_composition"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "C07",
+      "origin": "conversation_construction",
+      "source_locator": "Handoff C07",
+      "statement": "Product amplitudes multiply",
+      "domain": "Finite separable states",
+      "limitations": "Single-roll closure fails in fixed encoding",
+      "dependencies": [
+        "C01",
+        "C06"
+      ],
+      "mathematical_status": "proved_under_assumptions",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/JOINT_MODELS.md",
+      "implementation_path": "code/core/observations.py",
+      "test_ids": [
+        "code/tests/test_observations.py::test_c07_product_and_closure_obstruction"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "C08",
+      "origin": "standard_mathematics",
+      "source_locator": "Handoff C08",
+      "statement": "Linear reconstruction iff kernel inclusion",
+      "domain": "Finite common input",
+      "limitations": "Noise and conditioning limit numerical access",
+      "dependencies": [],
+      "mathematical_status": "proved_under_assumptions",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/JOINT_MODELS.md",
+      "implementation_path": "code/core/observations.py",
+      "test_ids": [
+        "code/tests/test_observations.py::test_c08_access"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "C09",
+      "origin": "standard_mathematics",
+      "source_locator": "Handoff C09; PDF 20",
+      "statement": "Ray endpoint distance bounded by path length",
+      "domain": "Finite nonzero history",
+      "limitations": "Ancestry not unique",
+      "dependencies": [
+        "C01"
+      ],
+      "mathematical_status": "proved_under_assumptions",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/JOINT_MODELS.md",
+      "implementation_path": "code/core/observations.py",
+      "test_ids": [
+        "code/tests/test_observations.py::test_c09_histories_recombine"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "C10",
+      "origin": "standard_mathematics",
+      "source_locator": "Handoff C10; PDF 13",
+      "statement": "Stability bounds novelty by residual/(1-q)",
+      "domain": "Complete metric space; contraction q<1",
+      "limitations": "Not valid for arbitrary projections",
+      "dependencies": [],
+      "mathematical_status": "proved_under_assumptions",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/JOINT_MODELS.md",
+      "implementation_path": "code/core/scale_models.py",
+      "test_ids": [
+        "code/tests/test_scale_models.py::test_c10_model_and_tight_bound"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "C11",
+      "origin": "standard_mathematics",
+      "source_locator": "Handoff C11; PDF 6",
+      "statement": "Euler identity under joint scaling",
+      "domain": "Differentiable homogeneous field, positive scales",
+      "limitations": "Discrete quotient additional",
+      "dependencies": [],
+      "mathematical_status": "proved_under_assumptions",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/JOINT_MODELS.md",
+      "implementation_path": "code/core/scale_models.py",
+      "test_ids": [
+        "code/tests/test_scale_models.py::test_c11_covariance"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "C12",
+      "origin": "conversation_construction",
+      "source_locator": "Handoff C12; PDF 7,21,41-45",
+      "statement": "Positive product limit, finite proxies, conditional capacity",
+      "domain": "Scalar alpha; maximally mixed accessible state for capacity",
+      "limitations": "No physical entropy mapping",
+      "dependencies": [
+        "A06",
+        "C04"
+      ],
+      "mathematical_status": "proved_under_assumptions",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/JOINT_MODELS.md",
+      "implementation_path": "code/core/scale_models.py",
+      "test_ids": [
+        "code/tests/test_scale_models.py::test_c12_products_and_proxies",
+        "code/tests/test_scale_models.py::test_c12_mixed_state_condition"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "C13",
+      "origin": "standard_mathematics",
+      "source_locator": "Handoff C13",
+      "statement": "Conjugation preserves HS and spectrum",
+      "domain": "Finite linear operators, unitary change",
+      "limitations": "Not general normalized W",
+      "dependencies": [
+        "C01"
+      ],
+      "mathematical_status": "proved_under_assumptions",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/JOINT_MODELS.md",
+      "implementation_path": "code/core/laws.py",
+      "test_ids": [
+        "code/tests/test_laws.py::test_c13_conjugacy_and_nonunitary"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "C14",
+      "origin": "conversation_construction",
+      "source_locator": "Handoff C14",
+      "statement": "Pauli reflection changes fixed-basis outcomes",
+      "domain": "Unit vectors and specified square-amplitude readout",
+      "limitations": "Coordinate transport cancels",
+      "dependencies": [
+        "C13"
+      ],
+      "mathematical_status": "proved_under_assumptions",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/JOINT_MODELS.md",
+      "implementation_path": "code/core/laws.py",
+      "test_ids": [
+        "code/tests/test_laws.py::test_c14_fixed_basis_or_coordinate_change"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "C15",
+      "origin": "conversation_construction",
+      "source_locator": "Handoff C15; PDF 7",
+      "statement": "Operator dimensions square each level",
+      "domain": "Finite endomorphism spaces; capacity condition separate",
+      "limitations": "No physical register implied",
+      "dependencies": [
+        "C12",
+        "C13"
+      ],
+      "mathematical_status": "proved_under_assumptions",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/JOINT_MODELS.md",
+      "implementation_path": "code/core/laws.py",
+      "test_ids": [
+        "code/tests/test_laws.py::test_c15_capacity"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "C16",
+      "origin": "handoff_followup_construction",
+      "source_locator": "Handoff C16",
+      "statement": "Coupled curve invariant under law-first step",
+      "domain": "Reflection curve, delta in (0,pi/2)",
+      "limitations": "Off-curve strict closure fails",
+      "dependencies": [
+        "C14"
+      ],
+      "mathematical_status": "proved_under_assumptions",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/JOINT_MODELS.md",
+      "implementation_path": "code/core/laws.py",
+      "test_ids": [
+        "code/tests/test_laws.py::test_c16_curve_and_off_curve"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "C17",
+      "origin": "standard_mathematics",
+      "source_locator": "Handoff C17",
+      "statement": "Rotation preserves circle setwise",
+      "domain": "Angle in (0,pi/2); irrational turns for density",
+      "limitations": "No attraction",
+      "dependencies": [
+        "C01"
+      ],
+      "mathematical_status": "proved_under_assumptions",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/DERIVATIONS.md",
+      "implementation_path": "code/core/geometry.py",
+      "test_ids": [
+        "code/tests/test_state_extensions.py::test_c17_rotation_and_inverse"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "C18",
+      "origin": "handoff_followup_construction",
+      "source_locator": "Handoff C18; PDF 18",
+      "statement": "Restricted unitary circle in swap extension",
+      "domain": "eta=0, phi=pi/2, interior alpha",
+      "limitations": "Excluded eigenrays; real curve in complex dimension two",
+      "dependencies": [
+        "A03",
+        "C17"
+      ],
+      "mathematical_status": "proved_under_assumptions",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/DERIVATIONS.md",
+      "implementation_path": "code/core/geometry.py",
+      "test_ids": [
+        "code/tests/test_state_extensions.py::test_c18_exact_circle",
+        "code/tests/test_state_extensions.py::test_c18_raw_and_orbit"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "C19",
+      "origin": "conversation_construction",
+      "source_locator": "Handoff C19",
+      "statement": "Finite indexed rule cycle is closed",
+      "domain": "External evaluator, matched state, 16 indices",
+      "limitations": "Not unrestricted code generation",
+      "dependencies": [
+        "C16"
+      ],
+      "mathematical_status": "proved_under_assumptions",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/JOINT_MODELS.md",
+      "implementation_path": "code/core/laws.py",
+      "test_ids": [
+        "code/tests/test_laws.py::test_c19_rule_description_and_c20_invariants"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "C20",
+      "origin": "standard_mathematics",
+      "source_locator": "Handoff C20",
+      "statement": "Invariant retained by induction",
+      "domain": "Self-map preserves chosen invariant",
+      "limitations": "Equal invariants do not classify dynamics",
+      "dependencies": [
+        "C16"
+      ],
+      "mathematical_status": "proved_under_assumptions",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/JOINT_MODELS.md",
+      "implementation_path": "code/core/laws.py",
+      "test_ids": [
+        "code/tests/test_laws.py::test_c19_rule_description_and_c20_invariants"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "C21",
+      "origin": "handoff_followup_construction",
+      "source_locator": "Handoff C21; PDF 3,10-13,18-19",
+      "statement": "Period-two embedding preserves projected subsystem",
+      "domain": "Four-sample cyclic roll, C18, chosen H and projection",
+      "limitations": "No universal closure or operator reduction",
+      "dependencies": [
+        "C18",
+        "C20"
+      ],
+      "mathematical_status": "proved_under_assumptions",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "docs/extensions/JOINT_MODELS.md",
+      "implementation_path": "code/core/laws.py",
+      "test_ids": [
+        "code/tests/test_laws.py::test_c21_joint_subsystem"
+      ],
+      "evidence_revision": "extension-v1",
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "Q01",
+      "statement": "Closure of all original constraints under changing laws",
+      "origin": "conversation_construction",
+      "source_locator": "Handoff section 1 and C21",
+      "domain": "Not specified by the finite models",
+      "limitations": "No independently specified mechanism and empirical test",
+      "dependencies": [
+        "C21"
+      ],
+      "mathematical_status": "unresolved",
+      "computational_status": "not_run",
+      "implementation_status": "not_started",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": null,
+      "implementation_path": null,
+      "test_ids": [],
+      "evidence_revision": null,
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "Q02",
+      "statement": "Reduction of all operations to T and W",
+      "origin": "conversation_construction",
+      "source_locator": "Handoff section 1 and C21",
+      "domain": "Not specified by the finite models",
+      "limitations": "No independently specified mechanism and empirical test",
+      "dependencies": [
+        "C21"
+      ],
+      "mathematical_status": "conjecture",
+      "computational_status": "not_run",
+      "implementation_status": "not_started",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": null,
+      "implementation_path": null,
+      "test_ids": [],
+      "evidence_revision": null,
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "I01",
+      "statement": "Succession as physical time or multiple physical worlds",
+      "origin": "interpretation",
+      "source_locator": "Handoff section 1 and C21",
+      "domain": "Not specified by the finite models",
+      "limitations": "No independently specified mechanism and empirical test",
+      "dependencies": [
+        "C21"
+      ],
+      "mathematical_status": "unresolved",
+      "computational_status": "not_run",
+      "implementation_status": "not_started",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": null,
+      "implementation_path": null,
+      "test_ids": [],
+      "evidence_revision": null,
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "Q03",
+      "statement": "Spontaneous collective structure from interactions",
+      "origin": "conversation_construction",
+      "source_locator": "Handoff section 1 and C21",
+      "domain": "Not specified by the finite models",
+      "limitations": "No independently specified mechanism and empirical test",
+      "dependencies": [
+        "C21"
+      ],
+      "mathematical_status": "unresolved",
+      "computational_status": "not_run",
+      "implementation_status": "not_started",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": null,
+      "implementation_path": null,
+      "test_ids": [],
+      "evidence_revision": null,
+      "owning_paper": "II",
+      "source_revision": "II v1.0"
+    },
+    {
+      "claim_id": "IPT-001",
+      "owning_paper": "III",
+      "source_revision": "III v1.0",
+      "source_locator": "Section 1",
+      "statement": "Autonomy on an image is equivalent to fiber consistency",
+      "origin": "translation_extension",
+      "domain": "Self-maps on declared domains; kernel test only for linear systems",
+      "limitations": "No invertibility or stability implied",
+      "dependencies": [
+        "C08"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/invariant-preserving-translation/manuscript.md",
+      "implementation_path": "code/core/translation.py",
+      "test_ids": [
+        "code/tests/test_translation.py::test_ipt001_fibers"
+      ],
+      "evidence_revision": "translation-v1",
+      "experiment_artifacts": []
+    },
+    {
+      "claim_id": "IPT-002",
+      "owning_paper": "III",
+      "source_revision": "III v1.0",
+      "source_locator": "Section 2",
+      "statement": "Scaled isometries transport strict normalized updates",
+      "origin": "translation_extension",
+      "domain": "Nonzero raw maps intertwining on a closed domain",
+      "limitations": "Boundary gradient can break correspondence",
+      "dependencies": [
+        "A03",
+        "C18"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/invariant-preserving-translation/manuscript.md",
+      "implementation_path": "code/core/translation.py",
+      "test_ids": [
+        "code/tests/test_translation.py::test_ipt002_normalization"
+      ],
+      "evidence_revision": "translation-v1",
+      "experiment_artifacts": []
+    },
+    {
+      "claim_id": "IPT-003",
+      "owning_paper": "III",
+      "source_revision": "III v1.0",
+      "source_locator": "Section 3",
+      "statement": "Joint scaling has a dimensionless orbit coordinate",
+      "origin": "translation_extension",
+      "domain": "Positive times, energies and reference units; differentiability for Euler",
+      "limitations": "Axes and other sign sectors excluded",
+      "dependencies": [
+        "C11"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/invariant-preserving-translation/manuscript.md",
+      "implementation_path": "code/core/translation.py",
+      "test_ids": [
+        "code/tests/test_translation.py::test_ipt003_scale"
+      ],
+      "evidence_revision": "translation-v1",
+      "experiment_artifacts": []
+    },
+    {
+      "claim_id": "IPT-004",
+      "owning_paper": "III",
+      "source_revision": "III v1.0",
+      "source_locator": "Section 4",
+      "statement": "Geometric bound on accumulated error",
+      "origin": "translation_extension",
+      "domain": "Uniform one-step defect and Lipschitz bound on comparison orbit",
+      "limitations": "No uniform constant at cancellation",
+      "dependencies": [
+        "C10"
+      ],
+      "mathematical_status": "conditional_derivation",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/invariant-preserving-translation/manuscript.md",
+      "implementation_path": "code/core/translation.py",
+      "test_ids": [
+        "code/tests/test_translation.py::test_ipt004_residual"
+      ],
+      "evidence_revision": "translation-v1",
+      "experiment_artifacts": []
+    },
+    {
+      "claim_id": "IPT-005",
+      "owning_paper": "III",
+      "source_revision": "III v1.0",
+      "source_locator": "Section 5",
+      "statement": "Geometric CPTP mixture with explicit residual-weight channel",
+      "origin": "translation_extension",
+      "domain": "Finite-dimensional channels and 0 < alpha < 1",
+      "limitations": "Changed definition; naive correction fails positivity",
+      "dependencies": [
+        "A04"
+      ],
+      "mathematical_status": "explicit_construction",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/invariant-preserving-translation/manuscript.md",
+      "implementation_path": "code/core/translation.py",
+      "test_ids": [
+        "code/tests/test_translation.py::test_ipt005_mixture"
+      ],
+      "evidence_revision": "translation-v1",
+      "experiment_artifacts": [
+        "artifacts/translation-v1/manifest.json"
+      ]
+    },
+    {
+      "claim_id": "IPT-006",
+      "owning_paper": "III",
+      "source_revision": "III v1.0",
+      "source_locator": "Section 6",
+      "statement": "Covariant observation has radius k; iterated noise k^n",
+      "origin": "translation_extension",
+      "domain": "Swap circle and matched weights",
+      "limitations": "Inverse not positive; dephasing may erase novelty or break autonomy",
+      "dependencies": [
+        "IPT-005",
+        "C18",
+        "IPT-001"
+      ],
+      "mathematical_status": "explicit_construction",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/invariant-preserving-translation/manuscript.md",
+      "implementation_path": "code/core/translation.py",
+      "test_ids": [
+        "code/tests/test_translation.py::test_ipt006_exact"
+      ],
+      "evidence_revision": "translation-v1",
+      "experiment_artifacts": [
+        "artifacts/translation-v1/manifest.json"
+      ]
+    },
+    {
+      "claim_id": "IPT-007",
+      "owning_paper": "III",
+      "source_revision": "III v1.0",
+      "source_locator": "Section 7",
+      "statement": "Observation preserves C21 subsystem and chosen H expectation",
+      "origin": "translation_extension",
+      "domain": "Four-sample cyclic roll on period-two sector; zero gradient",
+      "limitations": "Not unitary generally; no entropy map",
+      "dependencies": [
+        "C21",
+        "IPT-006",
+        "IPT-002"
+      ],
+      "mathematical_status": "explicit_construction",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/invariant-preserving-translation/manuscript.md",
+      "implementation_path": "code/core/translation.py",
+      "test_ids": [
+        "code/tests/test_translation.py::test_ipt007_joint_and_ipt008_observable"
+      ],
+      "evidence_revision": "translation-v1",
+      "experiment_artifacts": [
+        "artifacts/translation-v1/manifest.json"
+      ]
+    },
+    {
+      "claim_id": "IPT-008",
+      "owning_paper": "III",
+      "source_revision": "III v1.0",
+      "source_locator": "Section 8",
+      "statement": "X expectation survives the chosen representation",
+      "origin": "translation_extension",
+      "domain": "Explicit observable on pair states",
+      "limitations": "Not universal meaning or consciousness",
+      "dependencies": [
+        "IPT-007",
+        "C20"
+      ],
+      "mathematical_status": "explicit_construction",
+      "computational_status": "verified_for_specified_cases",
+      "implementation_status": "implemented",
+      "review_status": "pending_independent_review",
+      "empirical_status": "no_physical_inference",
+      "proof_artifact": "paper/invariant-preserving-translation/manuscript.md",
+      "implementation_path": "code/core/translation.py",
+      "test_ids": [
+        "code/tests/test_translation.py::test_ipt007_joint_and_ipt008_observable"
+      ],
+      "evidence_revision": "translation-v1",
+      "experiment_artifacts": [
+        "artifacts/translation-v1/manifest.json"
+      ]
+    }
+  ]
+}

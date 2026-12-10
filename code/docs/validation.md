@@ -9,11 +9,11 @@ coherent as a paper-code artifact.
 - Paper-facing claims in `data/validation_matrix.csv` have executable checks.
 - The README, paper, registry, and matrix preserve the internal/external proof
   boundary.
-- `W[F] -> F'` self-replication preserves norm, produces a non-identical
+- Each accepted `W[F] -> F'` step preserves norm, produces a non-identical
   successor, remains bounded across finite sequences, and records parent-child
   metrics.
-- Core numerical helpers, value types, physics proxies, and edge cases maintain
-  100% active-core coverage.
+- Core numerical helpers, value types, physics proxies, and edge cases are subject to
+  the active-core statement coverage gate.
 
 ## What Is Not Validated
 
@@ -31,12 +31,7 @@ python validate_all.py
 ./verify.sh --self-replication
 ```
 
-Expected active result:
-
-```text
-238 passed, 0 skipped
-TOTAL 1818 statements, 0 missed, 100%
-```
+See [current measured results](../../data/publication/validation.json) and the [series build guide](../../paper/BUILD.md).
 
 ## Adversarial Review Targets
 

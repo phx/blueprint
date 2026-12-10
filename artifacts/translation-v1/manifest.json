@@ -1,0 +1,23 @@
+{
+  "atol": 1e-12,
+  "claims": [
+    "IPT-005",
+    "IPT-006",
+    "IPT-007",
+    "IPT-008"
+  ],
+  "decimals": 9,
+  "numpy": "2.0.2",
+  "outputs": {
+    "data.json": "d504d871213bb089c4db06b2ba3693c44ef2ac9b2fec155d1d8e427af40792af"
+  },
+  "seed": null,
+  "source_sha256": {
+    "code/core/geometry.py": "751b9a8ff164499c4d93b8f3f71e3ce8a3d7aeb739d57e66ed862a564b91fc1f",
+    "code/core/observations.py": "770d48a6bab272184e9620262df2f9511f0bf66565606835f7994e655327aba6",
+    "code/core/scale_models.py": "d802a2cd22e045fa3c5e6f70001432318ae12c18196d4972b9afe85a76cbf5a8",
+    "code/core/self_replication.py": "c92792c24b5a38b28e6f86feee2df8277bfc1208a884a058296feb380168b6a5",
+    "code/core/translation.py": "12da981067185d25060d32a225f613636ca4c74b364c99222587833bc61439cf",
+    "experiments/translation_run.py": "4de69d885ab1f292ba873b745db5e47c9c8f8c05ef104d85bfc1c34735998114"
+  }
+}

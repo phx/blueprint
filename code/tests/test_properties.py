@@ -1,7 +1,7 @@
 """Property-based tests for field theory implementation."""
 
 import pytest
-from hypothesis import given, settings, strategies as st, HealthCheck
+from hypothesis import example, given, settings, strategies as st, HealthCheck
 import numpy as np
 from sympy import exp, I, pi, sqrt, integrate, conjugate, oo
 from core.field import UnifiedField
@@ -383,6 +383,9 @@ class TestSymmetryProperties:
         suppress_health_check=[HealthCheck.function_scoped_fixture],
         deadline=1000  # Increase timeout for complex computations
     )
+    @example(velocity=-0.9)
+    @example(velocity=0.9*C)
+    @example(velocity=-0.9*C)
     @given(velocities())
     def test_lorentz_invariance_enhanced(self, field, velocity):
         """Test enhanced Lorentz invariance of field equations.
@@ -390,7 +393,9 @@ class TestSymmetryProperties:
         Validation note:
         Field equations must be covariant under proper orthochronous Lorentz transformations.
         """
-        with lorentz_boost(velocity) as boost:
+        # The oracle uses SI velocity; the context takes dimensionless beta.
+        with lorentz_boost(velocity / C) as boost:
+            assert boost.beta == velocity / C
             # Create test state
             psi = field.compute_basis_state(energy=Energy(100.0))
             

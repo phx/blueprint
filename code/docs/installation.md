@@ -40,12 +40,7 @@ cd code
 python -m pytest --cov=core --cov-report=term-missing
 ```
 
-Expected result for the current release:
-
-```text
-238 passed, 0 skipped
-TOTAL 1818 statements, 0 missed, 100% active-core coverage
-```
+See [current measured results](../../data/publication/validation.json) and the [series build guide](../../paper/BUILD.md).
 
 ## Focused Checks
 

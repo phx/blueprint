@@ -1,0 +1,45 @@
+name: Research series
+
+on: [push, pull_request, merge_group]
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: research-publication
+    runs-on: macos-15-intel
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.9.20'
+      - name: Install validation and rendering environment
+        run: |
+          python -m pip install -r tools/publication-requirements.txt
+          brew install poppler
+          cd "$RUNNER_TEMP"
+          curl -fsSL https://ftp.math.utah.edu/pub/tex/historic/systems/mactex/2024/BasicTeX.pkg -o BasicTeX.pkg
+          echo '7e9efca410b33fe96f5a7394d005b1e482994b9d0df05aaf9cf25f5775c440e490144e2465ca48138cfe7a580b521d8c1b07d53db53f8f6b5863967cb6361e28  BasicTeX.pkg' | shasum -a 512 -c -
+          sudo installer -pkg BasicTeX.pkg -target /
+          echo "/Library/TeX/texbin" >> "$GITHUB_PATH"
+          curl -fsSL https://github.com/jgm/pandoc/releases/download/2.19.2/pandoc-2.19.2-macOS.zip -o pandoc.zip
+          echo 'af0cda69e31e42f01ba6adc0aa779d3e5853e6c092beeb420a4fc22712d2110b  pandoc.zip' | shasum -a 256 -c -
+          unzip -q pandoc.zip
+          echo 'f18eccc3f0e0607fbd5a62232f0a9b60017774e8906f21e67ee5cb84792fd5ce  pandoc-2.19.2/bin/pandoc' | shasum -a 256 -c -
+          echo "$RUNNER_TEMP/pandoc-2.19.2/bin" >> "$GITHUB_PATH"
+      - name: Rebuild, run full suite and compare
+        run: python tools/research_publication.py check
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: research-publication-diagnostics
+          path: |
+            tmp/publication/*/*.json
+            tmp/publication/*/*.log
+            tmp/publication/*/*.stdout
+            tmp/publication/*/*.txt
+            tmp/publication/*/*.png
+          if-no-files-found: warn

@@ -3,9 +3,8 @@
 from contextlib import contextmanager
 from dataclasses import dataclass
 import numpy as np
-from typing import Generator, Tuple
+from typing import Generator, Optional, Tuple
 from sympy import pi, sqrt, exp, I
-from core.physics_constants import C, HBAR, X, T, Z_MASS
 from core.errors import PhysicsError
 from core.types import FieldConfig, NumericValue, WaveFunction, Energy
 
@@ -63,7 +62,7 @@ def gauge_phase(min_val: float = 0.0, max_val: float = 2*pi) -> Generator[float,
         pass 
 
 @contextmanager
-def lorentz_boost(min_velocity: float = -0.9, max_velocity: float = 0.9) -> Generator[LorentzBoost, None, None]:
+def lorentz_boost(min_velocity: float = -0.9, max_velocity: Optional[float] = None) -> Generator[LorentzBoost, None, None]:
     """
     Context manager for Lorentz boosts.
     
@@ -71,8 +70,9 @@ def lorentz_boost(min_velocity: float = -0.9, max_velocity: float = 0.9) -> Gene
     Ensures proper validation and relativistic constraints.
     
     Args:
-        min_velocity: Minimum velocity in units of c (default: -0.9)
-        max_velocity: Maximum velocity in units of c (default: 0.9)
+        min_velocity: Fixed beta in units of c, or the lower bound of a range.
+        max_velocity: If supplied, sample between the two beta bounds.
+            Convert SI speeds to beta at the caller, never by inspecting their value.
         
     Yields:
         tuple[float, float]: (beta, gamma) where:
@@ -88,15 +88,15 @@ def lorentz_boost(min_velocity: float = -0.9, max_velocity: float = 0.9) -> Gene
         ...     t_prime = gamma * (t - beta*x/c)
     """
     try:
-        if max_velocity == 0.9 and min_velocity != -0.9 and -1.0 < min_velocity < 1.0:
-            beta = float(min_velocity) / C
-        elif max_velocity == 0.9 and -0.99 <= min_velocity <= 0.99:
+        if max_velocity is None:
             beta = float(min_velocity)
         else:
+            if not -1 < min_velocity <= max_velocity < 1:
+                raise PhysicsError("Invalid beta interval")
             beta = min_velocity + (max_velocity - min_velocity) * np.random.random()
         
         # Validate velocity
-        if abs(beta) >= 1:
+        if not -1 < beta < 1:
             raise PhysicsError(f"Superluminal velocity: {beta}c")
             
         # Compute gamma factor

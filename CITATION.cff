@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite the specific paper version, claim ID and validation snapshot used."
+title: "The Divine Blueprint research series"
+authors:
+  - family-names: Austin
+    given-names: James Robert
+repository-code: "https://github.com/phx/blueprint"
+abstract: "The Divine Blueprint, Recursive Generative Ontology, and Invariant-Preserving Translation. James Robert Austin via The Elohim Network."

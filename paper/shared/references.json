@@ -1,0 +1,22 @@
+{
+  "watrous": [
+    "Watrous (2018)",
+    "Watrous, J. (2018). The Theory of Quantum Information. Cambridge University Press, chapters 2, 3 and 5.",
+    "https://cs.uwaterloo.ca/~watrous/TQI/"
+  ],
+  "rotation": [
+    "Turer (2019)",
+    "Turer, G. (2019). Dynamical Systems on the Circle. University of Chicago REU, Theorem 3.1.",
+    "https://math.uchicago.edu/~may/REU2019/REUPapers/Turer.pdf"
+  ],
+  "walk": [
+    "Cheung and Godsil (2011)",
+    "Cheung, W.-C. and Godsil, C. (2011). Perfect state transfer in cubelike graphs. arXiv:1010.4721v2.",
+    "https://arxiv.org/abs/1010.4721"
+  ],
+  "tomography": [
+    "Nielsen et al. (2021)",
+    "Nielsen, E., Gamble, J. K., Rudinger, K., Scholten, T., Young, K. and Blume-Kohout, R. (2021). Gate set tomography. Quantum 5, 557. arXiv:2009.07301.",
+    "https://arxiv.org/abs/2009.07301"
+  ]
+}

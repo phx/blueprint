@@ -527,6 +527,13 @@ def test_context_transform_and_version_edges(tmp_path):
             pass
     with lorentz_boost(-0.9) as edge_boost:
         assert edge_boost.beta == -0.9
+    with lorentz_boost(0.5) as fixed:
+        assert fixed.beta == 0.5
+    with lorentz_boost(0.5, 0.9) as sampled:
+        assert 0.5 <= sampled.beta <= 0.9
+    with pytest.raises(PhysicsError):
+        with lorentz_boost(1.0):
+            pass
     with quantum_state(energy=2.0) as (state, norm):
         assert state.quantum_numbers["E"].value == 2.0
         assert norm == 10.0

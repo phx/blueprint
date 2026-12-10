@@ -43,18 +43,9 @@ The active core must maintain the configured `100%` coverage gate. Coverage repo
 
 ### Coverage Configuration
 - Minimum coverage threshold: 100% for `core`
-- HTML reports generated in htmlcov/
-- Excluded patterns:
-  - `__repr__` methods
-  - Debug logging
-  - Platform-specific code
-
-### Coverage Reports
-Coverage reports show:
-- Line coverage
-- Branch coverage
-- Function coverage
-- Module coverage
+- Local HTML: ../tmp/coverage-html/ from code/.
+- Statement coverage with [configured exclusions](../.coveragerc), not branch coverage.
+- [Publication builds](../../paper/BUILD.md) run in isolated trees. Focused results never refresh papers.
 
 ## Test Fixtures
 

@@ -1,0 +1,24 @@
+{
+  "outputs": {
+    "INVARIANT_PRESERVING_TRANSLATION.pdf": "08c76696462c1fc08323f5a83ad9e83ca3eedf48f47a5b4b1291f212e9842390",
+    "README.md": "112b1d907a8377f40e354dd494f6b83ab4d744d2a28ca6f3356fd2040fa5fb7e",
+    "RECURSIVE_GENERATIVE_ONTOLOGY.pdf": "273e7f1dbf8c2cdee18f18b9423a6e2947ea9f3764ea616ec8ad5f72c9480a49",
+    "THE_DIVINE_BLUEPRINT.pdf": "4b51a58fd068c179372eb2321cfd1304d45cfb9ca1f9e20aa9a78ae995e3fffc",
+    "TLDR-ELI5.pdf": "0d7bc428ea4745edfac0ffa86d1f05229b64a32ba7ef2b860a413c5d5f15da6c",
+    "data/publication/validation.json": "72684cee909e3ccf26746eddea4929ce824e353641e663d51857340411ceb69b",
+    "docs/papers/INVARIANT_PRESERVING_TRANSLATION.md": "60998a32382a23a8838e98dc94076aee731254bb50f513f1d8ba37440cbf1c25",
+    "docs/papers/INVARIANT_PRESERVING_TRANSLATION.pdf": "08c76696462c1fc08323f5a83ad9e83ca3eedf48f47a5b4b1291f212e9842390",
+    "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.md": "af81ae649e11d76bcc6da0f9583d90bf631ad5df738221cb5a52917774a8a44b",
+    "docs/papers/RECURSIVE_GENERATIVE_ONTOLOGY.pdf": "273e7f1dbf8c2cdee18f18b9423a6e2947ea9f3764ea616ec8ad5f72c9480a49",
+    "docs/papers/THE_DIVINE_BLUEPRINT.pdf": "4b51a58fd068c179372eb2321cfd1304d45cfb9ca1f9e20aa9a78ae995e3fffc",
+    "docs/papers/TLDR-ELI5.build.json": "d1002e8f9af358ebb4734e5e405b0ed05cc686ba5e0eca7e67bf31a03adcbd60",
+    "docs/papers/TLDR-ELI5.md": "3ad54cda671dc57d8ee5010a806d7868a3ac573ead33faedccfe98fae3c7eb19",
+    "docs/papers/TLDR-ELI5.pdf": "0d7bc428ea4745edfac0ffa86d1f05229b64a32ba7ef2b860a413c5d5f15da6c",
+    "paper/README.md": "fc9c5eac4547f95dfbfcbb207a23567909d0248b9075e145fe7f5c0d408cc727",
+    "paper/generated/validation.md": "559137679d98b346b7358a1b99219420463f3fb694106af3bbe01eabe66a5b98",
+    "paper/generated/validation.tex": "d9828dc295114eeada7b515ef7a0c552f198f45ff301a7d90dfa030dc8e8e44d"
+  },
+  "publication_input_digest": "35c836f1c05d2801e5f9886d5dc4dc44109911fa1a3924217a9920a7e4654005",
+  "schema_version": 1,
+  "snapshot_id": "11373e70bce3f033530628ec6964c6ec1a18b165bea6f2cce3acd54f57e02909"
+}

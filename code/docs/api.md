@@ -45,3 +45,13 @@ print(replication.metrics)
 - `tests/test_self_replication.py` verifies `W[F] -> F'`.
 
 Use those files before relying on any individual helper as a standalone API.
+
+## Finite research extensions
+
+Use `core.self_replication.equation18` for classified steps and
+`core.geometry` for ray comparisons. `core.observations.reconstruct` fits
+linear readouts. `core.translation.observed_update` applies it to dynamics;
+`geometric_channel` needs level zero, subsequent Kraus families and a
+residual family. `cyclic_observation` is the one-shift mixture; only on
+the swap sector is it also the infinite geometric sum. For domains and
+negative controls see [Paper III](../../docs/papers/INVARIANT_PRESERVING_TRANSLATION.md).

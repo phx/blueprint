@@ -34,6 +34,6 @@ python validate_all.py
   affect normal validation.
 - Treat numerical warnings as review targets even when tests pass.
 
-The current full suite passes with 100% active-core coverage. One integration
+See the [measured snapshot](../../data/publication/validation.json). One integration
 test can emit a SciPy subdivision warning; that warning is not a failure, but it
 is a useful numerical hardening target.

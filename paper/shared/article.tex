@@ -1,0 +1,19 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1.14in]{geometry}
+\usepackage{amsmath,amssymb,hyperref}
+\AddToHook{env/verbatim/begin}{\small}
+% Use the typewriter glyph, not a drawn rule, in copyable file paths.
+\DeclareTextCommand{\textunderscore}{OT1}{\texttt{\char95}}
+\hypersetup{hidelinks,pdftitle={@@TITLE@@},pdfauthor={@@AUTHOR@@}}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.42em}
+\setlength{\emergencystretch}{2em}
+\setcounter{secnumdepth}{0}
+\renewcommand{\labelitemi}{$\bullet$}
+\clubpenalty=10000
+\widowpenalty=10000
+\raggedbottom
+\begin{document}
+@@BODY@@
+\end{document}

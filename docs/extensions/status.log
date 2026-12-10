@@ -1,0 +1,109 @@
+2026-12-09 | baseline | master 9c8e4970438bc9ccf23bfe076ee6d9a73030763c
+Before edits: only ?? RESEARCH_NOTES.md, left intact. No project AGENTS.md,
+START-HERE or roadmap found. README and code/pytest.ini govern the gate.
+macOS 26.5.2 x86_64, existing .venv Python 3.9.20, numpy 2.0.2, scipy 1.13.1,
+sympy 1.14.0, matplotlib 3.9.4, pytest 8.4.2, pytest-cov 7.1.0, coverage 7.10.7.
+From code/: ../.venv/bin/python -m pytest -q --tb=short
+Observed exit 0: 263 passed, 0 skipped, 1 warning in 64.28 s; 1840 core statements,
+0 missed, 100.00%. SciPy IntegrationWarning at 50 subdivisions in
+TestPhysicsWorkflow::test_cross_section_calculation; convergence not established.
+Historical PDF p.1 and validation table: 259 passed, 0 skipped, 1840/0, 100.00%.
+Older code/docs/testing_guide.md quotes 238/1818; neither is a new measurement.
+P00 | SOURCE_AUDIT.md, THE_DIVINE_BLUEPRINT.corrected.md, test_transcription.py.
+Rebuild and page comparison commands in SOURCE_AUDIT. Verified 57 numbered
+and one unnumbered display. Prior Markdown absent; no direct diff. Focused
+test first caught omitted spacing in (1); restored, 1 passed.
+All focused runs below use (from code/) ../.venv/bin/python -m pytest --no-cov
+-q --tb=short followed by tests/test_NAME.py for each name listed.
+P01-02 | FORMAL_SPEC.md, core/self_replication.py, test_equation18.py;
+SOURCE_RESULTS.md, test_source_results.py (A01-A07). Exact A03, including
+d=3 negative control. Before fix, replicate_field([1,-1,0], alpha=2/3,
+novelty=0, phase=0) accepted overlap 5.55e-17. Updated path refuses it.
+Focused equation18 self_replication adversarial_review adversarial_claim_edges: 22 passed.
+P03-04 | core/geometry.py, DERIVATIONS.md, test_state_extensions.py:
+C01-C05, C17-C18. Exact triangular ranks and circle matrix identities;
+numerical 64-step traces at four angles. Focused state_extensions: 8 passed.
+Full baseline command: 294 passed, 1 warning; 1933 statements, 1 missed,
+99.95%, exit 1. Added fault-injection regression for geometry.py:27.
+Full baseline command rerun: 295 passed, 1 warning in 58.44s, 1933/0, exit 0.
+The independent source audit subsequently added two more controls: focused
+source_results 19 passed. See SOURCE_RESULTS.md for initial oracle and input
+type failures. All subsequent full runs include the two additional tests.
+
+P05 | core/observations.py, test_observations.py, JOINT_MODELS.md C06-C09.
+Focused observations 4 passed. Factorized kets not closed under a single roll;
+kernel inclusion and joint rank checked exactly. Four histories, two rays.
+Next: contraction vs projection and conditional information bounds.
+P06 | core/scale_models.py, test_scale_models.py, JOINT_MODELS.md C10-C12.
+Focused scale_models 4 passed. Affine and scale controls exact, log tails
+numerical. No conversion from area to accessible entropy. Next: finite laws.
+P07-08 | core/laws.py, test_laws.py, JOINT_MODELS.md C13-C16,C19-C21.
+Focused laws 5 passed, 1 failed (structural equality of unsimplified SymPy
+expressions). Simplified the exact difference; all 6 passed. C16 strict only
+on restricted curve, C21 four-sample embedding preserves chosen expectation,
+not all sectors. Next: integrate independent review, then run finite experiments.
+P01-04 review | fixed four conditioning/precision cases in core/geometry.py
+and core/self_replication.py (RESULTS.md), including false acceptance of a
+dyadic orthogonal example with numpy.float32 phase. Added exact gradient
+cancellation and required all 64 steps. Focused equation18 state_extensions:
+16 passed. No formal proof assistant or independent expert certification.
+
+P09 | experiments/extension_run.py, artifacts/extension-v1/{controls.png,
+data.json,manifest.json}, test_extension_evidence.py, RESULTS.md. All C groups;
+see results table for analytical, exact and finite outcomes separately.
+From root: env MPLCONFIGDIR=/private/tmp/blueprint-audit.i6BIJd .venv/bin/python
+experiments/extension_run.py artifacts/extension-v1
+Same invocation with outputs /private/tmp/blueprint-audit.i6BIJd/{trial,check,postfix}
+(one directory per invocation). Trial preceded final plot layout. Final and
+check exited 0, identical JSON and PNG hashes. Focused extension_evidence 2 passed.
+Next: final integration and reviewable draft.
+
+P10 | README.md, PRIOR_ART.md, companion_paper.md, data/extension_claims.json,
+ROADMAP.md, this log. A01-A07 and C01-C21 recorded; I01,Q01-Q03 open.
+Full baseline command: exit 1, 314 passed, 1 failed, 1 warning in 64.72s
+despite 100% coverage. Hypothesis velocity=-0.9 reproduced ambiguous units.
+core/contexts.py now uses beta for every single positional value, explicitly
+sampled beta for intervals; SI test converts by C. Original gamma oracle
+and threshold retained. Added permanent SI and relativistic signed controls.
+Focused command with standard prefix (above) and these targets: 10 passed:
+tests/test_properties.py::TestSymmetryProperties::test_lorentz_invariance_enhanced
+tests/test_core_coverage_edges.py::test_context_transform_and_version_edges
+tests/test_documentation_traceability.py
+Postfix experiment exited 0: data and plot byte-identical; refreshed manifest
+from that run (only contexts.py hash changed). Final full run from code/:
+../.venv/bin/python -m pytest -q --tb=short
+Exit 0: 315 passed, 0 skipped, 1 warning in 63.31s, 2047 core statements,
+0 missed, 100.00%. Same SciPy integration warning. git diff --check clean.
+
+RESUME: P10 draft ready for review, not publication. No P11 adapter requested.
+Next bounded question: new ledger row for an explicitly revised (38) on the
+C21 embedded domain. Test dephasing in a chosen H eigenbasis vs fixed-coordinate
+dephasing for trace, CP, projected support, expectation and loss of purity.
+Do not feed a mixed density into the vector W without new semantics.
+Open: missing prior Markdown for direct diff; A04 source intent; independent
+expert review, broader prior-art search and physical mappings. Do not promote
+the new control to an original-paper statement.
+
+2026-12-09 PUB-01: master 9c8e497, modified README/core/tests and untracked
+P00-P10, RESEARCH_NOTES and experiments retained. No root instructions.
+From code: ../.venv/bin/python -m pytest -q --tb=short, exit 0; 315 passed,
+0 skipped in 63.34s, 2047 core statements, zero missed. SciPy IntegrationWarning
+(maximum 50 subdivisions in test_cross_section_calculation) persists. Not a
+convergence guarantee. Nested code/.github workflow targets main, not active
+at repository root. Existing pre-commit files preserved. No tracked ignored
+caches; tmp/ includes source extracts, retained. PUB-02: archived July pair
+after hash and printed-date check; moved untracked companion into Paper II.
+
+PUB-03/04: structured phase and coverage capture; retained all numbered
+relations; narrowed A01-A07 and promoted C01-C21. Test transcription:
+historical and current display comparisons passed. PUB-05/06: seven focused
+translation tests passed; IPT-001..008 proof and evidence links in registry.
+translation_run.py --new artifacts/translation-v1 then --check succeeded.
+Intermediate staged suite 323 passed; first render blocked on overflow
+and later preview font cache. No intermediate publication promoted.
+PUB-07: five isolated publication regressions passed. Local pre-push installed,
+root research-publication workflow prepared; existing nested workflow retained.
+PUB-08: current run and hashes belong only in data/publication; inspect the
+completion marker and rerun check for readiness, not a historical log count.
+Next bounded study: assess convergence of the existing cross-section quadrature
+against an independent integral and explicit tolerances before using it.

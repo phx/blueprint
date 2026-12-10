@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+cd "$(git rev-parse --show-toplevel)"
+python=.venv/bin/python
+if [ ! -x "$python" ]; then
+    python=python3
+fi
+exec "$python" tools/research_publication.py pre-push

@@ -12,12 +12,7 @@ python validate_all.py
 
 ## Current Gate
 
-The active suite is expected to report:
-
-```text
-238 passed, 0 skipped
-TOTAL 1818 statements, 0 missed, 100%
-```
+See [current measured results](../../data/publication/validation.json) and the [series build guide](../../paper/BUILD.md).
 
 The coverage gate is configured in `pytest.ini` with `--cov-fail-under=100`.
 

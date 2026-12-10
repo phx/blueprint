@@ -3,6 +3,9 @@
 This folder explains The Divine Blueprint at different school reading levels,
 from kindergarten through grade 12.
 
+For a longer illustrated tour of all three papers, see
+[TLDR-ELI5](../TLDR-ELI5.pdf) or its [text edition](../docs/papers/TLDR-ELI5.md).
+
 The same core idea appears in every file:
 
 ```text
@@ -53,3 +56,7 @@ It is not proven yet.
 ```
 
 That is the intended public stance.
+
+A pattern can keep the same size and still change too much to count as a
+close match. And sometimes two different patterns look the same from one
+seat. See the [three papers](../paper/README.md) for examples and limits.

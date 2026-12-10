@@ -5,6 +5,9 @@ ORIGINAL.pdf
 .venv/
 venv/
 
+RESEARCH_NOTES.md
+AGENTS.md
+
 # Local untracked notes
 supplementary/
 
@@ -24,3 +27,10 @@ htmlcov/
 __pycache__/
 *.py[cod]
 *.bak
+.benchmarks/
+/paper/*.aux
+/paper/*.out
+/paper/*.log
+/paper/*.fls
+/paper/*.toc
+/paper/*.synctex.gz
